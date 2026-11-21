@@ -1,19 +1,19 @@
 {
-  "syncedAt": "2026-11-20T19:17:46.692Z",
+  "syncedAt": "2026-11-21T18:18:22.224Z",
   "weekStart": "2026-11-16",
   "name": "Andrés",
   "job": "Explorador",
   "level": 8,
-  "toNext": 479,
-  "streak": 2,
+  "toNext": 229,
+  "streak": 0,
   "pet": {
     "state": "pet",
     "name": "Chispa",
     "line": "Dragón de forja",
     "stage": "Cría",
     "level": 2,
-    "mood": "Contenta",
-    "bond": 110,
+    "mood": "Radiante",
+    "bond": 173,
     "floor": 0,
     "next": 250,
     "gift": "+3 % de daño por actividad",
@@ -23,26 +23,26 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "16.537",
-      "pct": 0.441,
-      "tick": 0.714,
+      "value": "22.814",
+      "pct": 0.608,
+      "tick": 0.857,
       "status": "Atrasada",
       "kind": "bad"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "106 min",
-      "pct": 0.707,
-      "tick": 0.714,
-      "status": "Un poco atrás",
-      "kind": "warn"
+      "value": "187 min",
+      "pct": 1,
+      "tick": 0.857,
+      "status": "Cumplida",
+      "kind": "ok"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "6,1 h",
-      "pct": 0.812,
+      "value": "6,4 h",
+      "pct": 0.859,
       "tick": null,
       "status": "Por debajo",
       "kind": "bad"
@@ -50,7 +50,7 @@
     {
       "key": "heart",
       "label": "Corazón",
-      "value": "67 lpm",
+      "value": "68 lpm",
       "pct": 1,
       "tick": null,
       "status": "Bajando",
@@ -58,34 +58,34 @@
     }
   ],
   "xp": {
-    "value": 4321,
+    "value": 4571,
     "next": 4800
   },
-  "hp": 806,
-  "mp": 761,
+  "hp": 855,
+  "mp": 804,
   "wins": 10,
   "week": {
-    "steps": 16537,
+    "steps": 22814,
     "stepsGoal": 37500,
-    "activeMin": 106,
+    "activeMin": 187,
     "activeGoal": 150,
-    "sleepH": 6.1,
+    "sleepH": 6.4,
     "sleepGoal": 7.5,
-    "days": 5,
+    "days": 6,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-11-20",
-    "steps": 151,
-    "sleepMin": 362,
-    "activeMin": 0,
-    "restingHr": 68
+    "date": "2026-11-21",
+    "steps": 1392,
+    "sleepMin": 491,
+    "activeMin": 14,
+    "restingHr": 69
   },
   "boss": {
     "name": "Polilla de Medianoche",
     "title": "Piso 1 de 4",
     "act": "Cripta del Desvelo",
-    "hp": 446,
+    "hp": 80,
     "maxHp": 600,
     "status": "derrotado"
   },
@@ -96,16 +96,16 @@
   },
   "age": {
     "real": 31,
-    "phys": 35.6
+    "phys": 35.2
   },
   "sage": {
-    "greeting": "Saludos, aventurero. Derrotaste a la Polilla de Medianoche y tu pulso en reposo se ha calmado frente a la semana pasada, pero tu descanso y tus pasos han flaqueado. Afilemos la espada para la próxima jornada.",
+    "greeting": "Bien hallado, aventurero: la Polilla de Medianoche cayó ante tu espada, y tus 187 minutos activos superaron la meta. Pero cuidado: el sueño se te escapó entre semana y algunos días tus botas apenas pisaron el camino.",
     "tip": {
-      "title": "Constancia para el corazón",
-      "action": "Reparte 150 minutos activos en 3 sesiones de unos 50 minutos (por ejemplo, lunes, miércoles y viernes) a ritmo moderado: caminar rápido, bici o trote suave en el que puedas hablar."
+      "title": "Corazón sereno, paso constante",
+      "action": "Reparte los 150 minutos activos en 5 sesiones de unos 30 minutos de caminata rápida o bici suave, sin concentrarlos en 2 o 3 días. Si notas que tu FC en reposo sube de forma marcada varios días seguidos, consulta a un profesional."
     },
-    "mission": "Misión opcional, «La Senda del Alba»: elige un día del fin de semana para una caminata de 60 minutos al aire libre (unos 6.000 pasos de una vez) y esa noche acuéstate sin pantallas en la última hora."
+    "mission": "Misión opcional «El Sábado del Caminante»: el próximo sábado, tu día más quieto de esta semana con 1.392 pasos, sal a una ruta a pie de al menos 45 minutos (un mercado, un parque o un barrio nuevo) y supera los 6.000 pasos."
   },
-  "chapter": "La caída del Devorador y el aleteo en la Cripta",
-  "generatedAt": "2026-11-20T19:18:36.851Z"
+  "chapter": "La caída de Carmesí y el aleteo en la Cripta del Desvelo",
+  "generatedAt": "2026-11-21T18:19:20.242Z"
 }
