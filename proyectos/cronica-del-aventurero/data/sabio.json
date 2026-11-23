@@ -137,6 +137,29 @@
       "mision": "Misión del Domingo Errante: el próximo domingo, sal a caminar al menos 60 minutos por un camino que no conozcas (un parque, un barrio nuevo o un sendero) y vuelve a casa antes del atardecer para acostarte a tu hora.",
       "generatedAt": "2026-11-22T18:42:51.894Z",
       "model": "claude-opus-5-5"
+    },
+    "2026-11-23": {
+      "saludo": "Saludos, aventurero. La semana apenas comienza: un solo día de crónica, pocos pasos y el Monje Insomne aún reza con 521 PV. Hay tiempo de sobra para darle la vuelta.",
+      "consejos": [
+        {
+          "titulo": "Forja un corazón sereno",
+          "accion": "Haz 5 sesiones de 30 minutos de caminata rápida o bici suave, a un ritmo que te permita hablar sin jadear. Eso suma los 150 minutos activos de tu meta.",
+          "porque": "Tu pulso en reposo es el factor que más años suma a tu edad fisiológica (+3,5). El ejercicio aeróbico constante es la vía más directa para mejorarlo. Si notas que sube mucho de forma sostenida, consulta a un profesional."
+        },
+        {
+          "titulo": "Recupera el ritmo de marcha",
+          "accion": "Apunta a unos 5.200 pasos diarios para llegar a 36.000 en la semana. Añade dos paseos de 15 minutos, por ejemplo tras comer y al final de la tarde.",
+          "porque": "El primer día registraste solo 1.806 pasos y 0 minutos activos, muy lejos de tus 31.815 pasos de la semana pasada. Tu media diaria baja también suma casi 2 años."
+        },
+        {
+          "titulo": "Ancla tu hora de dormir",
+          "accion": "Fija una misma hora para acostarte y levantarte todos los días, sin variar más de 30 minutos, y adelanta la hora de acostarte unos 20 minutos para rozar las 7,5 h.",
+          "porque": "Anoche dormiste 6,8 h, por debajo de la meta. Además, la irregularidad de tu sueño te suma casi un año extra."
+        }
+      ],
+      "mision": "Asalto al Monje Insomne: durante 5 noches apaga las pantallas 30 minutos antes de acostarte y dedica ese rato a leer o estirarte. Cada noche cumplida es un golpe certero a sus PV.",
+      "generatedAt": "2026-11-23T22:57:30.956Z",
+      "model": "claude-opus-5-5"
     }
   }
 }

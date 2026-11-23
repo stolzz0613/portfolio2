@@ -320,6 +320,14 @@
       "status": "derrotado",
       "createdAt": 1795372991685,
       "model": "claude-opus-5-5"
+    },
+    "2026-11-23": {
+      "titulo": "La Vigilia del Monje Insomne",
+      "texto": "En el segundo piso de la Cripta del Desvelo, donde las velas nunca se consumen y el silencio pesa como losa, Andrés, Explorador de nivel 8, halló al Monje Insomne arrodillado ante un altar de piedra negra. Sus labios no cesaban de murmurar plegarias, y cada sílaba robaba un poco del sueño de quien osara escucharlas.\n\nEl lunes, apenas despuntado el día, Andrés cargó con Embestida. El golpe resonó entre las columnas y arrancó 93 PV al monje, que se tambaleó sin interrumpir su rezo. Chispa, el dragón de forja, chisporroteó sobre el hombro de su amo, dejando brasas en el aire frío. Fue el único choque de la semana hasta ahora: un solo día de crónica registrada, apenas algo más de mil ochocientos pasos de marcha, poco más que unos cuantos corredores de la cripta, y ningún combate sostenido que avivara la llama.\n\nLas plegarias del Monje Insomne hicieron su trabajo. Las vigilias de Andrés se acortaron, y su descanso de guerrero quedó por debajo de las siete horas que su cuerpo reclama. Aun así, su corazón latía sereno en el reposo, firme como el de quien sabe que la batalla no ha terminado, aunque su brazo vacile.\n\nAhora el monje alza la mirada por primera vez, con 521 PV aún sosteniendo su penitencia eterna. Sus ojos, enrojecidos por siglos sin cerrar los párpados, se clavan en Andrés. Chispa gruñe y despliega las alas. La semana no ha concluido, y en la penumbra de la cripta el Explorador aprieta la empuñadura: la próxima embestida decidirá si el rezo del desvelo se quiebra o si la noche sigue reclamando su tributo.",
+      "resumen": "Semana del 2026-11-23: Andrés, Explorador de nivel 8, golpeó con Embestida el lunes y arrebató 93 PV al Monje Insomne en el piso 2 de 4 de la Cripta del Desvelo, pero con apenas un día de marcha, sin combate y un descanso corto, el monje sigue en pie con 521 PV mientras Chispa aguarda a su lado.",
+      "status": "combate",
+      "createdAt": 1795474662414,
+      "model": "claude-opus-5-5"
     }
   }
 }

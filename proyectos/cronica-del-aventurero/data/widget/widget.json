@@ -1,48 +1,48 @@
 {
-  "syncedAt": "2026-11-22T18:42:16.712Z",
-  "weekStart": "2026-11-16",
+  "syncedAt": "2026-11-23T22:57:01.455Z",
+  "weekStart": "2026-11-23",
   "name": "Andrés",
   "job": "Explorador",
   "level": 8,
-  "toNext": 72,
-  "streak": 1,
+  "toNext": 32,
+  "streak": 0,
   "pet": {
     "state": "pet",
     "name": "Chispa",
     "line": "Dragón de forja",
     "stage": "Cría",
-    "level": 2,
-    "mood": "Radiante",
-    "bond": 189,
+    "level": 3,
+    "mood": "Tranquila",
+    "bond": 220,
     "floor": 0,
     "next": 250,
-    "gift": "+3 % de daño por actividad",
+    "gift": "+4,5 % de daño por actividad",
     "giftOn": false
   },
   "missions": [
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "29.674",
-      "pct": 0.791,
-      "tick": 1,
+      "value": "1806",
+      "pct": 0.05,
+      "tick": 0.143,
       "status": "Atrasada",
       "kind": "bad"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "219 min",
-      "pct": 1,
-      "tick": 1,
-      "status": "Cumplida",
-      "kind": "ok"
+      "value": "0 min",
+      "pct": 0,
+      "tick": 0.143,
+      "status": "Atrasada",
+      "kind": "bad"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "6,7 h",
-      "pct": 0.89,
+      "value": "6,8 h",
+      "pct": 0.902,
       "tick": null,
       "status": "Por debajo",
       "kind": "bad"
@@ -50,7 +50,7 @@
     {
       "key": "heart",
       "label": "Corazón",
-      "value": "68 lpm",
+      "value": "67 lpm",
       "pct": 1,
       "tick": null,
       "status": "Bajando",
@@ -58,36 +58,36 @@
     }
   ],
   "xp": {
-    "value": 4728,
+    "value": 4768,
     "next": 4800
   },
-  "hp": 893,
-  "mp": 834,
+  "hp": 417,
+  "mp": 845,
   "wins": 10,
   "week": {
-    "steps": 29674,
-    "stepsGoal": 37500,
-    "activeMin": 219,
+    "steps": 1806,
+    "stepsGoal": 36000,
+    "activeMin": 0,
     "activeGoal": 150,
-    "sleepH": 6.7,
+    "sleepH": 6.8,
     "sleepGoal": 7.5,
-    "days": 7,
+    "days": 1,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-11-22",
-    "steps": 1768,
-    "sleepMin": 485,
+    "date": "2026-11-23",
+    "steps": 1806,
+    "sleepMin": 406,
     "activeMin": 0,
-    "restingHr": 70
+    "restingHr": 67
   },
   "boss": {
     "name": "Monje Insomne",
     "title": "Piso 2 de 4",
     "act": "Cripta del Desvelo",
-    "hp": 545,
+    "hp": 521,
     "maxHp": 800,
-    "status": "derrotado"
+    "status": "combate"
   },
   "dungeon": {
     "name": "Cripta del Desvelo",
@@ -96,16 +96,16 @@
   },
   "age": {
     "real": 31,
-    "phys": 35
+    "phys": 34.9
   },
   "sage": {
-    "greeting": "Has derrotado al Monje Insomne, aventurero, y tu corazón late más sereno que la semana pasada. Aun así, tus noches de entre semana fueron cortas y algunos días apenas te moviste de la posada.",
+    "greeting": "Saludos, aventurero. La semana apenas comienza: un solo día de crónica, pocos pasos y el Monje Insomne aún reza con 521 PV. Hay tiempo de sobra para darle la vuelta.",
     "tip": {
-      "title": "Calma para tu corazón",
-      "action": "Reparte tus 150 minutos activos en al menos 5 días, con sesiones de 30 minutos de paseo rápido o ejercicio suave. Mide tu pulso cada mañana al despertar, antes de levantarte."
+      "title": "Forja un corazón sereno",
+      "action": "Haz 5 sesiones de 30 minutos de caminata rápida o bici suave, a un ritmo que te permita hablar sin jadear. Eso suma los 150 minutos activos de tu meta."
     },
-    "mission": "Misión del Domingo Errante: el próximo domingo, sal a caminar al menos 60 minutos por un camino que no conozcas (un parque, un barrio nuevo o un sendero) y vuelve a casa antes del atardecer para acostarte a tu hora."
+    "mission": "Asalto al Monje Insomne: durante 5 noches apaga las pantallas 30 minutos antes de acostarte y dedica ese rato a leer o estirarte. Cada noche cumplida es un golpe certero a sus PV."
   },
-  "chapter": "La caída de Carmesí y el umbral de la Cripta del Desvelo",
-  "generatedAt": "2026-11-22T18:43:14.533Z"
+  "chapter": "La Vigilia del Monje Insomne",
+  "generatedAt": "2026-11-23T22:57:45.050Z"
 }
