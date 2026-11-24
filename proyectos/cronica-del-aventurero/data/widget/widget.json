@@ -1,21 +1,21 @@
 {
-  "syncedAt": "2026-11-23T22:57:01.455Z",
+  "syncedAt": "2026-11-24T21:35:10.923Z",
   "weekStart": "2026-11-23",
   "name": "Andrés",
   "job": "Explorador",
-  "level": 8,
-  "toNext": 32,
+  "level": 9,
+  "toNext": 5386,
   "streak": 0,
   "pet": {
     "state": "pet",
-    "name": "Chispa",
+    "name": "Tizón",
     "line": "Dragón de forja",
-    "stage": "Cría",
+    "stage": "Joven",
     "level": 3,
     "mood": "Tranquila",
-    "bond": 220,
-    "floor": 0,
-    "next": 250,
+    "bond": 279,
+    "floor": 250,
+    "next": 800,
     "gift": "+4,5 % de daño por actividad",
     "giftOn": false
   },
@@ -23,9 +23,9 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "1806",
-      "pct": 0.05,
-      "tick": 0.143,
+      "value": "3957",
+      "pct": 0.11,
+      "tick": 0.286,
       "status": "Atrasada",
       "kind": "bad"
     },
@@ -34,15 +34,15 @@
       "label": "Actividad",
       "value": "0 min",
       "pct": 0,
-      "tick": 0.143,
+      "tick": 0.286,
       "status": "Atrasada",
       "kind": "bad"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "6,8 h",
-      "pct": 0.902,
+      "value": "6,2 h",
+      "pct": 0.827,
       "tick": null,
       "status": "Por debajo",
       "kind": "bad"
@@ -58,26 +58,26 @@
     }
   ],
   "xp": {
-    "value": 4768,
-    "next": 4800
+    "value": 14,
+    "next": 5400
   },
-  "hp": 417,
-  "mp": 845,
+  "hp": 403,
+  "mp": 774,
   "wins": 10,
   "week": {
-    "steps": 1806,
+    "steps": 3957,
     "stepsGoal": 36000,
     "activeMin": 0,
     "activeGoal": 150,
-    "sleepH": 6.8,
+    "sleepH": 6.2,
     "sleepGoal": 7.5,
-    "days": 1,
+    "days": 2,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-11-23",
-    "steps": 1806,
-    "sleepMin": 406,
+    "date": "2026-11-24",
+    "steps": 1090,
+    "sleepMin": 318,
     "activeMin": 0,
     "restingHr": 67
   },
@@ -85,7 +85,7 @@
     "name": "Monje Insomne",
     "title": "Piso 2 de 4",
     "act": "Cripta del Desvelo",
-    "hp": 521,
+    "hp": 408,
     "maxHp": 800,
     "status": "combate"
   },
@@ -96,16 +96,16 @@
   },
   "age": {
     "real": 31,
-    "phys": 34.9
+    "phys": 35.4
   },
   "sage": {
-    "greeting": "Saludos, aventurero. La semana apenas comienza: un solo día de crónica, pocos pasos y el Monje Insomne aún reza con 521 PV. Hay tiempo de sobra para darle la vuelta.",
+    "greeting": "Aventurero, el Monje Insomne aún conserva 408 de sus 800 PV y la última noche te robó horas de descanso. Empezaste la semana con pasos cortos, pero quedan cinco días y el camino sigue abierto.",
     "tip": {
       "title": "Forja un corazón sereno",
-      "action": "Haz 5 sesiones de 30 minutos de caminata rápida o bici suave, a un ritmo que te permita hablar sin jadear. Eso suma los 150 minutos activos de tu meta."
+      "action": "Haz 30 minutos de actividad moderada (caminata rápida, bici suave o trote ligero) en cada uno de los 5 días que quedan. Así sumarás los 150 minutos de la meta semanal."
     },
-    "mission": "Asalto al Monje Insomne: durante 5 noches apaga las pantallas 30 minutos antes de acostarte y dedica ese rato a leer o estirarte. Cada noche cumplida es un golpe certero a sus PV."
+    "mission": "Asalto al Monje Insomne: encadena 3 noches seguidas durmiendo al menos 7,5 horas y acostándote siempre a la misma hora. Si lo logras, el monje caerá antes del alba."
   },
-  "chapter": "La Vigilia del Monje Insomne",
-  "generatedAt": "2026-11-23T22:57:45.050Z"
+  "chapter": "Las vigilias del Monje Insomne",
+  "generatedAt": "2026-11-24T21:36:01.342Z"
 }
