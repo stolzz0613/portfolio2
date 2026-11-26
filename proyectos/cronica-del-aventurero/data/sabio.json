@@ -139,26 +139,26 @@
       "model": "claude-opus-5-5"
     },
     "2026-11-23": {
-      "saludo": "Aventurero, has cruzado tres días de esta semana con paso corto y noches desiguales, y el Monje Insomne aún resiste con 130 PV. Tu corazón late algo más sereno que la semana pasada; es buena señal, así que no aflojes ahora.",
+      "saludo": "Aventurero, el Monje Insomne se tambalea con solo 27 PV, pero tus noches cortas de 5 horas aún le dan aliento. Esta semana tus pasos y tu actividad se quedaron dormidos: es hora de despertar las piernas y acostar la mente.",
       "consejos": [
         {
-          "titulo": "Templa tu corazón caminando",
-          "accion": "Completa 150 min activos: 5 sesiones de 30 min de caminata rápida o bici suave (por ejemplo, de lunes a viernes). Anótalas al terminar.",
-          "porque": "Tu FC en reposo es el factor que más suma a tu edad fisiológica (+3,4 años), y la actividad aeróbica regular ayuda a mejorarla. Llevas 36 min en 3 días, frente a 219 min la semana pasada."
+          "titulo": "Fortalece tu corazón",
+          "accion": "Haz 5 sesiones de 30 minutos (150 min en total) de cardio suave: caminata rápida, bici o trote ligero, a un ritmo que te permita hablar sin jadear. Anótalas al terminar cada una.",
+          "porque": "Tu FC en reposo es el factor que más años suma a tu edad fisiológica (+3,4). Ha bajado un poco (de 67,7 a 66,5 lpm), pero esta semana solo hiciste 36 min activos, frente a los 219 de la anterior. Si notaras que sube de forma sostenida, consulta a un profesional."
         },
         {
-          "titulo": "Pasos tras cada comida",
-          "accion": "Apunta a unos 5.200 pasos diarios (36.000 a la semana): camina 10 min después de comer y otros 10 después de cenar.",
-          "porque": "Hubo días de solo 1.775 y 2.867 pasos. Tu media de 4.855 pasos al día suma +2,1 años, y estás cerca de la meta."
+          "titulo": "Ningún día bajo 4.000",
+          "accion": "Camina unos 5.200 pasos al día para llegar a 36.000 en la semana. Añade 10 minutos de paseo después de comer y de cenar, y usa esos paseos también como parte de tus sesiones activas.",
+          "porque": "Llevas 11.370 pasos en 4 días, y hubo jornadas de 502 y 1.775 pasos. El 25 de noviembre llegaste a 6.226: ya sabes hacerlo."
         },
         {
-          "titulo": "Hora fija de descanso",
-          "accion": "Elige una hora para acostarte que te dé 7,5 h de sueño y respétala cada noche con un margen de ±30 min. Pon una alarma 30 min antes para empezar a desconectar.",
-          "porque": "Tus noches variaron de 5,3 h a 8,3 h (desviación de 1,25 h). Esa irregularidad suma +0,8 años, y tu media de 6,91 h queda por debajo de la meta de 7,5 h."
+          "titulo": "Hora fija de dormir",
+          "accion": "Elige una hora de acostarte y otra de levantarte que te den 7,5 h en la cama, y respétalas todos los días con un margen de ±30 minutos, también el fin de semana. Apaga las pantallas 30 minutos antes.",
+          "porque": "Tu sueño medio fue de 6,64 h, con mucha irregularidad: hubo noches de 5,3 h y otras de 8,3 h, con una desviación de 1,18 h. La irregularidad también suma años a tu edad fisiológica."
         }
       ],
-      "mision": "Derrota al Monje Insomne: durante 5 noches seguidas, acuéstate a tu hora fija sin pantallas en los 30 minutos previos. Si en las próximas semanas notas que tu pulso en reposo sube de forma clara y sostenida, consulta a un profesional de salud.",
-      "generatedAt": "2026-11-25T20:44:26.158Z",
+      "mision": "Golpe final al Monje Insomne: encadena 3 noches seguidas acostándote a la misma hora, con al menos 7 h de sueño cada una, y al día siguiente camina 15 minutos bajo la luz de la mañana.",
+      "generatedAt": "2026-11-26T20:36:07.336Z",
       "model": "claude-opus-5-5"
     }
   }
