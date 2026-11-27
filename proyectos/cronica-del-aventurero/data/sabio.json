@@ -139,26 +139,26 @@
       "model": "claude-opus-5-5"
     },
     "2026-11-23": {
-      "saludo": "Aventurero, el Monje Insomne se tambalea con solo 27 PV, pero tus noches cortas de 5 horas aún le dan aliento. Esta semana tus pasos y tu actividad se quedaron dormidos: es hora de despertar las piernas y acostar la mente.",
+      "saludo": "Aventurero, el Lamento de las Tres aún conserva 748 PV, pero tu corazón ya late más tranquilo que la semana pasada (66,4 lpm frente a 67,7). Afila la constancia: este jefe cae con días regulares, no con hazañas sueltas.",
       "consejos": [
         {
-          "titulo": "Fortalece tu corazón",
-          "accion": "Haz 5 sesiones de 30 minutos (150 min en total) de cardio suave: caminata rápida, bici o trote ligero, a un ritmo que te permita hablar sin jadear. Anótalas al terminar cada una.",
-          "porque": "Tu FC en reposo es el factor que más años suma a tu edad fisiológica (+3,4). Ha bajado un poco (de 67,7 a 66,5 lpm), pero esta semana solo hiciste 36 min activos, frente a los 219 de la anterior. Si notaras que sube de forma sostenida, consulta a un profesional."
+          "titulo": "Cardio suave para tu corazón",
+          "accion": "Haz 4 sesiones de 30-40 min de caminata rápida o bici a ritmo en que puedas hablar pero respires más rápido, por ejemplo lunes, miércoles, viernes y domingo. Así alcanzas los 150 min activos de la semana.",
+          "porque": "La FC en reposo es el factor que más años suma (+3,3), y esta semana bajaste a 112 min activos tras 219 la anterior. La actividad aeróbica regular ayuda a bajarla con el tiempo. Si notas que sube mucho y sin motivo, consúltalo con un profesional."
         },
         {
           "titulo": "Ningún día bajo 4.000",
-          "accion": "Camina unos 5.200 pasos al día para llegar a 36.000 en la semana. Añade 10 minutos de paseo después de comer y de cenar, y usa esos paseos también como parte de tus sesiones activas.",
-          "porque": "Llevas 11.370 pasos en 4 días, y hubo jornadas de 502 y 1.775 pasos. El 25 de noviembre llegaste a 6.226: ya sabes hacerlo."
+          "accion": "Busca unos 5.200 pasos diarios (36.000 a la semana) y nunca bajes de 4.000. Añade dos paseos de 10 min, uno tras la comida y otro tras la cena.",
+          "porque": "Hubo días de 649 y 1.775 pasos frente a otros de casi 6.000. Esa irregularidad te dejó en 17.255 pasos en 5 días, y los pasos suman +2,3 años."
         },
         {
-          "titulo": "Hora fija de dormir",
-          "accion": "Elige una hora de acostarte y otra de levantarte que te den 7,5 h en la cama, y respétalas todos los días con un margen de ±30 minutos, también el fin de semana. Apaga las pantallas 30 minutos antes.",
-          "porque": "Tu sueño medio fue de 6,64 h, con mucha irregularidad: hubo noches de 5,3 h y otras de 8,3 h, con una desviación de 1,18 h. La irregularidad también suma años a tu edad fisiológica."
+          "titulo": "Hora fija de despertar",
+          "accion": "Levántate a la misma hora todos los días, con un margen de 30 min, y acuéstate 7 h 45 min antes para lograr 7,5 h de media. Apaga pantallas 30 min antes de dormir.",
+          "porque": "Tu sueño osciló entre 5,3 y 8,3 h (desviación casi 1 h), y esa irregularidad suma +0,8 años. Dormir con regularidad también resta fuerza al Lamento de las Tres."
         }
       ],
-      "mision": "Golpe final al Monje Insomne: encadena 3 noches seguidas acostándote a la misma hora, con al menos 7 h de sueño cada una, y al día siguiente camina 15 minutos bajo la luz de la mañana.",
-      "generatedAt": "2026-11-26T20:36:07.336Z",
+      "mision": "Misión opcional «Paseo del Alba»: un día del fin de semana, haz una caminata de 45 min al aire libre por la mañana, poco después de despertar. Suma pasos, minutos activos y luz natural para anclar tu reloj de sueño.",
+      "generatedAt": "2026-11-27T20:23:11.385Z",
       "model": "claude-opus-5-5"
     }
   }

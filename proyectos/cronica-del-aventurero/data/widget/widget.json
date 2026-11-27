@@ -1,48 +1,48 @@
 {
-  "syncedAt": "2026-11-26T20:35:33.994Z",
+  "syncedAt": "2026-11-27T20:22:33.237Z",
   "weekStart": "2026-11-23",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 5215,
-  "streak": 1,
+  "toNext": 4979,
+  "streak": 2,
   "pet": {
     "state": "pet",
     "name": "Tizón",
     "line": "Dragón de forja",
     "stage": "Joven",
-    "level": 3,
-    "mood": "Contenta",
-    "bond": 294,
+    "level": 4,
+    "mood": "Radiante",
+    "bond": 372,
     "floor": 250,
     "next": 800,
-    "gift": "+4,5 % de daño por actividad",
+    "gift": "+6 % de daño por actividad",
     "giftOn": false
   },
   "missions": [
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "11.370",
-      "pct": 0.316,
-      "tick": 0.571,
+      "value": "17.255",
+      "pct": 0.479,
+      "tick": 0.714,
       "status": "Atrasada",
       "kind": "bad"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "36 min",
-      "pct": 0.24,
-      "tick": 0.571,
-      "status": "Atrasada",
-      "kind": "bad"
+      "value": "112 min",
+      "pct": 0.747,
+      "tick": 0.714,
+      "status": "A buen ritmo",
+      "kind": "ok"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "6,6 h",
-      "pct": 0.885,
+      "value": "7,0 h",
+      "pct": 0.927,
       "tick": null,
       "status": "Por debajo",
       "kind": "bad"
@@ -50,7 +50,7 @@
     {
       "key": "heart",
       "label": "Corazón",
-      "value": "67 lpm",
+      "value": "66 lpm",
       "pct": 1,
       "tick": null,
       "status": "Bajando",
@@ -58,54 +58,54 @@
     }
   ],
   "xp": {
-    "value": 185,
+    "value": 421,
     "next": 5400
   },
-  "hp": 619,
-  "mp": 829,
+  "hp": 865,
+  "mp": 868,
   "wins": 10,
   "week": {
-    "steps": 11370,
+    "steps": 17255,
     "stepsGoal": 36000,
-    "activeMin": 36,
+    "activeMin": 112,
     "activeGoal": 150,
-    "sleepH": 6.6,
+    "sleepH": 7,
     "sleepGoal": 7.5,
-    "days": 4,
+    "days": 5,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-11-26",
-    "steps": 502,
-    "sleepMin": 349,
+    "date": "2026-11-27",
+    "steps": 649,
+    "sleepMin": 432,
     "activeMin": 0,
-    "restingHr": 66
+    "restingHr": 67
   },
   "boss": {
-    "name": "Monje Insomne",
-    "title": "Piso 2 de 4",
+    "name": "Lamento de las Tres",
+    "title": "Piso 3 de 4",
     "act": "Cripta del Desvelo",
-    "hp": 27,
-    "maxHp": 800,
+    "hp": 748,
+    "maxHp": 1000,
     "status": "combate"
   },
   "dungeon": {
     "name": "Cripta del Desvelo",
-    "floor": 2,
+    "floor": 3,
     "floors": 4
   },
   "age": {
     "real": 31,
-    "phys": 35.6
+    "phys": 35.4
   },
   "sage": {
-    "greeting": "Aventurero, el Monje Insomne se tambalea con solo 27 PV, pero tus noches cortas de 5 horas aún le dan aliento. Esta semana tus pasos y tu actividad se quedaron dormidos: es hora de despertar las piernas y acostar la mente.",
+    "greeting": "Aventurero, el Lamento de las Tres aún conserva 748 PV, pero tu corazón ya late más tranquilo que la semana pasada (66,4 lpm frente a 67,7). Afila la constancia: este jefe cae con días regulares, no con hazañas sueltas.",
     "tip": {
-      "title": "Fortalece tu corazón",
-      "action": "Haz 5 sesiones de 30 minutos (150 min en total) de cardio suave: caminata rápida, bici o trote ligero, a un ritmo que te permita hablar sin jadear. Anótalas al terminar cada una."
+      "title": "Cardio suave para tu corazón",
+      "action": "Haz 4 sesiones de 30-40 min de caminata rápida o bici a ritmo en que puedas hablar pero respires más rápido, por ejemplo lunes, miércoles, viernes y domingo. Así alcanzas los 150 min activos de la semana."
     },
-    "mission": "Golpe final al Monje Insomne: encadena 3 noches seguidas acostándote a la misma hora, con al menos 7 h de sueño cada una, y al día siguiente camina 15 minutos bajo la luz de la mañana."
+    "mission": "Misión opcional «Paseo del Alba»: un día del fin de semana, haz una caminata de 45 min al aire libre por la mañana, poco después de despertar. Suma pasos, minutos activos y luz natural para anclar tu reloj de sueño."
   },
-  "chapter": "Las vigilias del Monje Insomne",
-  "generatedAt": "2026-11-26T20:36:23.917Z"
+  "chapter": "El Lamento de las Tres",
+  "generatedAt": "2026-11-27T20:23:35.023Z"
 }
