@@ -86,8 +86,8 @@ const PrivacyPage = () => (
       </p>
       <p>
         Cloud Firestore, also from Firebase, stores only the author's data: the game choices, which are public
-        because the page shows them, and the guide progress and the build recommender's chapter and parties, which
-        only the author's account can read. The boxes a visitor ticks in the guide, and the chapter and party a
+        because the page shows them, and the guide progress and the build recommender's chapter, parties and planned
+        abilities, which only the author's account can read. The boxes a visitor ticks in the guide, and the chapter and party a
         visitor picks in the build recommender, are saved in that visitor's own browser and are never sent anywhere.
         They can be removed with "Borrar todo el progreso", "Restablecer recomendación" or by clearing the
         browser's data.
