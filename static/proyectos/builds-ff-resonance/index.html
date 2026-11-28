@@ -93,6 +93,13 @@ small, .small { font-size: 13px; }
 .facts { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 22px; }
 .fact b { display: block; font: 700 30px/1 var(--font-display); font-variant-numeric: lining-nums tabular-nums; }
 .fact span { font-size: 13px; color: var(--muted); }
+.sync { margin-top: 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; font-size: 13px; color: var(--muted); }
+.save { display: flex; align-items: center; gap: 8px; }
+.save::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); flex: none; }
+.save[data-mode="account"]::before { background: var(--r-Medic); }
+.access { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; }
+.access:empty { display: none; }
+.access button { border: 0; background: none; padding: 6px 0; color: var(--crimson); font: 600 13px var(--font-body); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .cast { position: relative; height: 380px; align-self: stretch; }
 .cast img { position: absolute; bottom: -24px; height: 400px; width: auto; filter: drop-shadow(0 8px 18px rgba(40, 10, 10, .18)); }
 .cast img:nth-child(1) { right: 34%; height: 360px; }
@@ -307,6 +314,7 @@ footer ul { padding-left: 18px; margin: 8px 0 14px; }
       <h1>¿En qué <em>capítulo</em> vas?</h1>
       <p>Elige tu capítulo y tu grupo. Te sugiero qué Visión equipar a cada personaje, qué habilidades aprender y qué equipo comprar con lo que ya está disponible a esa altura de la historia.</p>
       <div class="facts" id="facts"></div>
+      <div class="sync"><div class="save" id="save" data-mode="local">Guardado en este navegador</div><div class="access" id="access"></div></div>
     </div>
     <div class="cast" id="cast" aria-hidden="true"></div>
   </div>
@@ -357,22 +365,264 @@ footer ul { padding-left: 18px; margin: 8px 0 14px; }
   const chLabel = (n) => (n === 9 ? 'post-juego' : `cap. ${n}`);
 
   // ---------------------------------------------------------------- persistence
+  // Every choice is saved in this browser at once. A choice is addressed by a path: "stage",
+  // "parties/3" (the party for chapter 3) or "swaps/3:rain" (Rain's Vision in chapter 3); null
+  // deletes it. For the owner, changed paths also go to a private Firestore document, one field at a
+  // time, so a tab left open on another device can't overwrite what was changed here.
+  let unsent = new Map();   // Firebase: paths the account hasn't confirmed yet
+  let linked = false;       // Firebase: this browser's choices already joined the account
+
   function load() {
-    try {
-      const saved = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
-      if (saved.stage >= 1 && saved.stage <= 9) state.stage = saved.stage;
-      if (saved.parties && typeof saved.parties === 'object') state.parties = saved.parties;
-      if (saved.swap && typeof saved.swap === 'object') state.swap = saved.swap;
-    } catch (e) { /* storage unavailable: defaults are fine */ }
+    let saved = {};
+    try { saved = JSON.parse(localStorage.getItem(STORE_KEY) || '{}') || {}; } catch (e) { /* storage unavailable: defaults are fine */ }
+    if (saved.stage >= 1 && saved.stage <= 9) state.stage = saved.stage;
+    if (saved.parties && typeof saved.parties === 'object') state.parties = saved.parties;
+    if (saved.swap && typeof saved.swap === 'object') state.swap = saved.swap;
+    if (saved.unsent && typeof saved.unsent === 'object') unsent = new Map(Object.entries(saved.unsent));
+    linked = Boolean(saved.linked);
+    // A shared link opens on its chapter and party, as if they had been picked here.
     const m = location.hash.match(/cap=(\d)/);
-    if (m) state.stage = Math.min(9, Math.max(1, +m[1]));
+    if (m) change('stage', Math.min(9, Math.max(1, +m[1])));
     const g = location.hash.match(/grupo=([a-z,-]+)/);
-    if (g) state.parties[state.stage] = g[1].split(',');
+    const slugs = g ? g[1].split(',').filter((s) => C.some((c) => c.slug === s)).slice(0, 4) : [];
+    if (slugs.length) change(`parties/${state.stage}`, slugs);
   }
   function save() {
-    try { localStorage.setItem(STORE_KEY, JSON.stringify({ stage: state.stage, parties: state.parties, swap: state.swap })); } catch (e) { /* ignore */ }
-    const hash = `#cap=${state.stage}&grupo=${party().join(',')}`;
+    try {
+      localStorage.setItem(STORE_KEY, JSON.stringify({ stage: state.stage, parties: state.parties, swap: state.swap, unsent: Object.fromEntries(unsent), linked }));
+    } catch (e) { /* ignore */ }
+    const chosen = state.parties[state.stage];
+    const hash = `#cap=${state.stage}${chosen ? `&grupo=${chosen.join(',')}` : ''}`;
     if (location.hash !== hash) history.replaceState(null, '', hash);
+  }
+  function prefGet(path) {
+    const [field, key] = path.split('/');
+    if (field === 'stage') return state.stage;
+    return (field === 'parties' ? state.parties : state.swap)[key] ?? null;
+  }
+  function prefSet(path, value) {
+    const [field, key] = path.split('/');
+    if (field === 'stage') { if (value >= 1 && value <= 9) state.stage = value; return; }
+    const obj = field === 'parties' ? state.parties : state.swap;
+    if (value == null) delete obj[key];
+    else obj[key] = value;
+  }
+  function change(path, value) {
+    const next = value ?? null;
+    if (JSON.stringify(prefGet(path)) === JSON.stringify(next)) return;
+    prefSet(path, next);
+    if (linked) unsent.set(path, next);
+    scheduleSync();
+  }
+
+  // ---------------------------------------------------------------- Firebase: the owner's choices on every device
+  // Visitors never load the SDK. Same project and owner account as the Crónica and the Pokémon guide.
+  const FIREBASE = { apiKey: 'AIzaSyAy5mhuq49I1GMi7McXM-CUVN6YWkXmgjY', authDomain: 'aventura-c28cf.firebaseapp.com', projectId: 'aventura-c28cf', appId: '1:952281027331:web:d9d9628dfa27098cec0f36' };
+  const FIREBASE_SDK = 'https://www.gstatic.com/firebasejs/13.1.0/';
+  const FIRESTORE = `https://firestore.googleapis.com/v1/projects/${FIREBASE.projectId}/databases/(default)/documents`;
+  const PLAN_DOC = `projects/${FIREBASE.projectId}/databases/(default)/documents/builds/plan`;
+  const OWNER_KEY = 'cronica.dueno'; // shared with the Crónica and the guide: same site, same account
+  const session = { state: 'out', owner: false, user: null, auth: null, sdk: null };
+  let syncing = false, syncAgain = false, wantPull = false, lastPull = 0, timer = null;
+
+  const rememberedOwner = () => { try { return localStorage.getItem(OWNER_KEY) === '1'; } catch (e) { return false; } };
+  const rememberOwner = (on) => { try { if (on) localStorage.setItem(OWNER_KEY, '1'); else localStorage.removeItem(OWNER_KEY); } catch (e) { /* ignore */ } };
+  const authHeader = async () => ({ Authorization: `Bearer ${await session.user.getIdToken()}` });
+  // "parties/3" -> parties.`3`: map keys are quoted because they start with a digit or hold ":" and "-".
+  const fieldPath = (path) => path.split('/').map((part, i) => (i ? `\`${part}\`` : part)).join('.');
+  function toValue(v) {
+    if (typeof v === 'number') return { integerValue: String(v) };
+    if (Array.isArray(v)) return { arrayValue: { values: v.map((s) => ({ stringValue: s })) } };
+    return { stringValue: String(v) };
+  }
+
+  function setSave(mode, text) {
+    const el = $('#save');
+    el.dataset.mode = mode;
+    el.textContent = text;
+  }
+  // The choices in the account. Reading them is also how the page learns if this is the owner: the
+  // rules answer 403 to any other account.
+  async function readPlan() {
+    const res = await fetch(`${FIRESTORE}/builds/plan`, { cache: 'no-store', headers: await authHeader(), signal: AbortSignal.timeout(8000) });
+    if (res.status === 404) return null;
+    if (!res.ok) throw Object.assign(new Error('firestore'), { status: res.status });
+    const f = (await res.json()).fields || {};
+    const map = (field, read) => Object.fromEntries(Object.entries(field?.mapValue?.fields || {}).map(([k, v]) => [k, read(v)]));
+    return {
+      stage: f.stage ? Number(f.stage.integerValue) : null,
+      parties: map(f.parties, (v) => (v.arrayValue?.values || []).map((x) => x.stringValue)),
+      swaps: map(f.swaps, (v) => v.stringValue),
+    };
+  }
+  // The account's copy, with the changes still on their way up replayed on top.
+  function applyPlan(remote) {
+    const before = JSON.stringify([state.stage, state.parties, state.swap]);
+    if (remote) {
+      if (remote.stage >= 1 && remote.stage <= 9) state.stage = remote.stage;
+      state.parties = remote.parties;
+      state.swap = remote.swaps;
+    }
+    for (const [path, value] of unsent) prefSet(path, value);
+    if (JSON.stringify([state.stage, state.parties, state.swap]) !== before) render();
+    else save();
+  }
+  async function pushChanges() {
+    const batch = new Map(unsent);
+    const fields = {};
+    for (const [path, value] of batch) {
+      if (value == null) continue; // in the mask but not in the fields: Firestore deletes it
+      const [field, key] = path.split('/');
+      if (!key) { fields[field] = toValue(value); continue; }
+      fields[field] = fields[field] || { mapValue: { fields: {} } };
+      fields[field].mapValue.fields[key] = toValue(value);
+    }
+    const body = JSON.stringify({ writes: [{
+      update: { name: PLAN_DOC, fields },
+      updateMask: { fieldPaths: [...batch.keys()].map(fieldPath) },
+      updateTransforms: [{ fieldPath: 'updatedAt', setToServerValue: 'REQUEST_TIME' }],
+    }] });
+    const res = await fetch(`${FIRESTORE}:commit`, {
+      method: 'POST',
+      headers: { ...await authHeader(), 'Content-Type': 'application/json' },
+      body,
+      keepalive: body.length < 60000, // lets a last change finish while the tab closes
+      signal: AbortSignal.timeout(10000),
+    });
+    if (!res.ok) throw Object.assign(new Error('firestore'), { status: res.status });
+    for (const [path, value] of batch) if (JSON.stringify(unsent.get(path)) === JSON.stringify(value)) unsent.delete(path);
+    save();
+  }
+  // One at a time, and changes before reading, so a read can't undo what is on its way up.
+  async function sync(pull = false) {
+    if (!session.owner) return;
+    wantPull = wantPull || pull === true;
+    if (syncing) { syncAgain = true; return; }
+    syncing = true;
+    try {
+      do {
+        syncAgain = false;
+        if (unsent.size) await pushChanges();
+        if (wantPull) {
+          wantPull = false;
+          lastPull = Date.now();
+          applyPlan(await readPlan());
+        }
+      } while (syncAgain || unsent.size);
+      setSave('account', 'Guardado en tu cuenta');
+    } catch (e) {
+      if (session.owner) setSave('local', 'Sin conexión: guardado en este navegador');
+    } finally {
+      syncing = false;
+    }
+  }
+  function scheduleSync() {
+    if (!session.owner) return;
+    setSave('account', 'Guardando…');
+    clearTimeout(timer);
+    timer = setTimeout(() => { timer = null; sync(); }, 600);
+  }
+  function flushSync() {
+    if (!timer) return;
+    clearTimeout(timer);
+    timer = null;
+    sync();
+  }
+  // Back on this tab: bring what changed on the other devices.
+  function refresh() {
+    if (session.owner) { if (Date.now() - lastPull > 5000) sync(true); else if (unsent.size) sync(); }
+    else if (session.state === 'out' && rememberedOwner()) openSession();
+  }
+
+  // Signing in. The SDK loads on the first tap, and "Continuar con Google" is a second tap on purpose:
+  // browsers block a popup that doesn't open straight from a click, and the download would break that.
+  function setAccess(next) {
+    session.state = next;
+    session.owner = next === 'owner';
+    const button = (text, onclick) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = text;
+      b.addEventListener('click', onclick);
+      return b;
+    };
+    const note = (text) => Object.assign(document.createElement('span'), { textContent: text });
+    const views = {
+      out: () => [button('¿Eres Andrés? Entra para sincronizar', openSession)],
+      loading: () => [note('Conectando…')],
+      ready: () => [button('Continuar con Google', signIn)],
+      owner: () => [button('Salir', closeSession)],
+      denied: () => [note('Esta cuenta no puede sincronizar.'), button('Salir', closeSession)],
+    };
+    $('#access').replaceChildren(...views[next]());
+  }
+  async function openSession() {
+    setAccess('loading');
+    try {
+      if (!session.sdk) {
+        const [app, auth] = await Promise.all([import(`${FIREBASE_SDK}firebase-app.js`), import(`${FIREBASE_SDK}firebase-auth.js`)]);
+        session.auth = auth.getAuth(app.initializeApp(FIREBASE));
+        session.sdk = auth;
+        await session.auth.authStateReady();
+      }
+      if (session.auth.currentUser) await settleSession(session.auth.currentUser);
+      else setAccess('ready');
+    } catch (e) {
+      setAccess('out');
+      setSave('local', 'Sin conexión: guardado en este navegador');
+    }
+  }
+  async function settleSession(user) {
+    session.user = user;
+    let remote;
+    try {
+      remote = await readPlan();
+    } catch (e) {
+      if (e.status !== 403) throw e;
+      setAccess('denied');
+      return;
+    }
+    rememberOwner(true);
+    if (!linked) {
+      // The first sign-in on a device keeps the account's choices and adds the ones it lacks.
+      linked = true;
+      const missing = [];
+      if (!remote || remote.stage == null) missing.push(['stage', state.stage]);
+      Object.entries(state.parties).forEach(([k, v]) => { if (!remote || !(k in remote.parties)) missing.push([`parties/${k}`, v]); });
+      Object.entries(state.swap).forEach(([k, v]) => { if (!remote || !(k in remote.swaps)) missing.push([`swaps/${k}`, v]); });
+      unsent = new Map([...missing, ...unsent]);
+    }
+    lastPull = Date.now();
+    applyPlan(remote);
+    setAccess('owner');
+    await sync();
+  }
+  async function signIn() {
+    setAccess('loading');
+    try {
+      const { user } = await session.sdk.signInWithPopup(session.auth, new session.sdk.GoogleAuthProvider());
+      await settleSession(user);
+    } catch (e) {
+      setAccess('ready');
+      if (e.code === 'auth/popup-blocked') setSave('local', 'El navegador bloqueó la ventana de Google');
+      else if (e.code !== 'auth/popup-closed-by-user' && e.code !== 'auth/cancelled-popup-request') setSave('local', 'No se pudo entrar: guardado en este navegador');
+    }
+  }
+  async function closeSession() {
+    flushSync();
+    await session.sdk.signOut(session.auth);
+    session.user = null;
+    rememberOwner(false);
+    setAccess('out');
+    setSave('local', 'Guardado en este navegador');
+  }
+  function startSession() {
+    setAccess('out');
+    if (rememberedOwner()) openSession();
+    document.addEventListener('visibilitychange', () => { if (document.hidden) flushSync(); else refresh(); });
+    window.addEventListener('pagehide', flushSync);
+    window.addEventListener('focus', refresh);
+    window.addEventListener('online', refresh);
   }
 
   // ---------------------------------------------------------------- recommendation logic
@@ -533,7 +783,7 @@ footer ul { padding-left: 18px; margin: 8px 0 14px; }
       b.setAttribute('aria-pressed', String(n === state.stage));
       b.innerHTML = n === 9 ? `<b>Post-juego</b><span>Lv 55+</span>` : `<b>Cap. ${n}</b><span>Lv ${ch.bossLv[0]}–${ch.bossLv[1]}</span>`;
       b.title = n === 9 ? 'Post-juego' : `Capítulo ${n}: ${ch.title}`;
-      b.addEventListener('click', () => { state.stage = n; render(); });
+      b.addEventListener('click', () => { change('stage', n); render(); });
       rail.appendChild(b);
     }
     // keep the selected chapter visible inside the rail without scrolling the page
@@ -826,16 +1076,15 @@ footer ul { padding-left: 18px; margin: 8px 0 14px; }
       if (p.includes(s)) p = p.filter((x) => x !== s);
       else if (p.length < 4) p.push(s);
       else { p.shift(); p.push(s); }
-      if (p.length) state.parties[state.stage] = p;
-      else delete state.parties[state.stage];
+      change(`parties/${state.stage}`, p.length ? p : null);
       return render();
     }
     if (t.hasAttribute('data-reset')) {
-      delete state.parties[state.stage];
-      Object.keys(state.swap).filter((k) => k.startsWith(`${state.stage}:`)).forEach((k) => delete state.swap[k]);
+      change(`parties/${state.stage}`, null);
+      Object.keys(state.swap).filter((k) => k.startsWith(`${state.stage}:`)).forEach((k) => change(`swaps/${k}`, null));
       return render();
     }
-    if (t.dataset.swap) { state.swap[`${state.stage}:${t.dataset.swap}`] = t.dataset.v; return render(); }
+    if (t.dataset.swap) { change(`swaps/${state.stage}:${t.dataset.swap}`, t.dataset.v); return render(); }
     if (t.dataset.role) { state.role = t.dataset.role; return render(); }
   });
   $('#dlg').addEventListener('click', (e) => { if (e.target.id === 'dlg') e.target.close(); });
@@ -846,6 +1095,7 @@ footer ul { padding-left: 18px; margin: 8px 0 14px; }
     renderFacts();
     renderSources();
     render();
+    startSession();
   }).catch(() => { $('#app').innerHTML = '<p class="loading">No se pudieron cargar los datos. Recarga la página.</p>'; });
 })();
 </script>

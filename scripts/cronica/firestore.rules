@@ -1,4 +1,5 @@
-// Security rules for "Crónica del Aventurero" and the Pokémon guide (Firebase project aventura-c28cf).
+// Security rules for "Crónica del Aventurero", the Pokémon guide and the FF Resonance build
+// recommender (Firebase project aventura-c28cf).
 // Paste them in the Firebase console: Firestore Database > Rules. Everything not listed is denied.
 //
 // OWNER_UID is the owner's account id. It isn't a secret, and the page shows it the first time that
@@ -32,6 +33,20 @@ service cloud.firestore {
         && request.resource.data.keys().hasOnly(["checked", "updatedAt"])
         && request.resource.data.checked is list
         && request.resource.data.checked.size() <= 5000;
+    }
+
+    // The build recommender's chapter, party per chapter and chosen Visions are private too. The page
+    // writes one field at a time, so the rules check the whole document after each write.
+    match /builds/plan {
+      allow read: if isOwner();
+      allow create, update: if isOwner()
+        && request.resource.data.keys().hasOnly(["stage", "parties", "swaps", "updatedAt"])
+        && (!("stage" in request.resource.data)
+            || (request.resource.data.stage is int && request.resource.data.stage >= 1 && request.resource.data.stage <= 9))
+        && (!("parties" in request.resource.data)
+            || (request.resource.data.parties is map && request.resource.data.parties.size() <= 9))
+        && (!("swaps" in request.resource.data)
+            || (request.resource.data.swaps is map && request.resource.data.swaps.size() <= 100));
     }
   }
 }

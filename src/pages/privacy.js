@@ -5,7 +5,7 @@ import '../styles/p-legal.scss'
 
 const componentName = 'p-legal'
 const CONTACT = 'andres0613@utp.edu.co'
-const UPDATED = 'November 5, 2026'
+const UPDATED = 'November 28, 2026'
 
 const PrivacyPage = () => (
   <main className={`${componentName}`}>
@@ -20,7 +20,7 @@ const PrivacyPage = () => (
         published at <a href='https://www.andresb.dev/proyectos/cronica-del-aventurero/'>andresb.dev/proyectos/cronica-del-aventurero</a>,
         accesses, uses, stores and shares data from Google APIs. It turns daily health and fitness numbers
         into an RPG: levels, stats, weekly goals and advice. It also covers the Google sign-in on the project
-        pages of andresb.dev, including the <strong>Guía de Pokémon Platino</strong>.
+        pages of andresb.dev, including the <strong>Guía de Pokémon Platino</strong> and <strong>Builds de FF Resonance</strong>.
       </p>
 
       <h2>Who uses the app</h2>
@@ -65,8 +65,9 @@ const PrivacyPage = () => (
 
       <h2>Sign-in with Google</h2>
       <p>
-        Crónica del Aventurero and the Guía de Pokémon Platino show a Google sign-in button meant for the author,
-        who uses it to save game choices and guide progress. Reading these pages doesn't require signing in.
+        Crónica del Aventurero, the Guía de Pokémon Platino and Builds de FF Resonance show a Google sign-in button
+        meant for the author, who uses it to save game choices, guide progress and build choices. Reading these pages
+        doesn't require signing in.
       </p>
       <p>
         Completing that sign-in creates an account record in Firebase Authentication, a Google service, even if
@@ -85,9 +86,11 @@ const PrivacyPage = () => (
       </p>
       <p>
         Cloud Firestore, also from Firebase, stores only the author's data: the game choices, which are public
-        because the page shows them, and the guide progress, which only the author's account can read. The boxes a
-        visitor ticks in the guide are saved in that visitor's own browser and are never sent anywhere. They can be
-        removed with "Borrar todo el progreso" or by clearing the browser's data.
+        because the page shows them, and the guide progress and the build recommender's chapter and parties, which
+        only the author's account can read. The boxes a visitor ticks in the guide, and the chapter and party a
+        visitor picks in the build recommender, are saved in that visitor's own browser and are never sent anywhere.
+        They can be removed with "Borrar todo el progreso", "Restablecer recomendación" or by clearing the
+        browser's data.
       </p>
 
       <h2>Limited Use</h2>
@@ -135,14 +138,14 @@ const PrivacyPage = () => (
         myaccount.google.com/permissions.
       </p>
       <p>
-        Para ver el sitio no hace falta iniciar sesión. El botón de Google de la Crónica y de la Guía de Pokémon
-        Platino es para el autor, que lo usa para guardar sus elecciones y su progreso en Firebase, un servicio de
-        Google. Quien complete ese inicio de sesión deja en Firebase Authentication un registro con el correo, el
+        Para ver el sitio no hace falta iniciar sesión. El botón de Google de la Crónica, de la Guía de Pokémon
+        Platino y de Builds de FF Resonance es para el autor, que lo usa para guardar sus elecciones, su progreso y
+        sus builds en Firebase, un servicio de Google. Quien complete ese inicio de sesión deja en Firebase Authentication un registro con el correo, el
         nombre, el enlace a la foto de perfil y las fechas de acceso de su cuenta de Google, aunque no sea el autor.
         Firebase también usa la dirección IP y el navegador por seguridad, conserva las IP registradas unas semanas
         y trata estos datos en Estados Unidos. Ese registro solo sirve para comprobar si la cuenta es la del autor:
         las demás cuentas no pueden guardar, leer ni cambiar nada, y el registro se puede borrar a pedido. Lo que un
-        visitante marca en la guía se queda en su navegador. Contacto: <a href={`mailto:${CONTACT}`}>{CONTACT}</a>.
+        visitante marca en la guía o elige en el recomendador de builds se queda en su navegador. Contacto: <a href={`mailto:${CONTACT}`}>{CONTACT}</a>.
       </p>
     </article>
   </main>
