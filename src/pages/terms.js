@@ -5,7 +5,7 @@ import '../styles/p-legal.scss'
 
 const componentName = 'p-legal'
 const CONTACT = 'andres0613@utp.edu.co'
-const UPDATED = 'November 5, 2026'
+const UPDATED = 'November 28, 2026'
 
 const TermsPage = () => (
   <main className={`${componentName}`}>
@@ -17,7 +17,8 @@ const TermsPage = () => (
 
       <p>
         These terms apply to andresb.dev and to the projects published on it, including <strong>Crónica del
-        Aventurero</strong> and the <strong>Guía de Pokémon Platino</strong>, personal projects by Andrés Bustos.
+        Aventurero</strong>, the <strong>Guía de Pokémon Platino</strong> and <strong>Builds de FF Resonance</strong>,
+        personal projects by Andrés Bustos.
         By using the site you accept these terms.
       </p>
 
@@ -26,7 +27,8 @@ const TermsPage = () => (
         andresb.dev is a personal portfolio. Crónica del Aventurero is a personal, non-commercial app that shows
         its author's own health and fitness data, read from his Google account through the Google Health API, as
         an RPG. It is offered free of charge and "as is". Visitors don't need an account: they can view the
-        published pages, and the Pokémon guide saves their ticks in their own browser. The Google sign-in on the
+        published pages, the Pokémon guide saves their ticks in their own browser, and the build recommender saves
+        their chapter and party there too. The Google sign-in on the
         project pages is for the author alone. Other accounts can complete it, but can't save or change anything.
       </p>
 
@@ -48,7 +50,8 @@ const TermsPage = () => (
       <p>
         Don't try to disrupt the site, access it in ways other than through its public pages, or use its content
         to harm or harass anyone. Pokémon names and other trademarks belong to their owners; the Pokémon guide is
-        an unofficial fan project. The icons and bosses in Crónica del Aventurero come from Game Icons
+        an unofficial fan project. Final Fantasy Resonance names and art belong to Square Enix; the build recommender
+        is an unofficial fan project and its data comes from community sources. The icons and bosses in Crónica del Aventurero come from Game Icons
         (game-icons.net, by Lorc, Delapouite and contributors), under CC BY 3.0. Its characters, pets and
         eggs were generated for the page.
       </p>
