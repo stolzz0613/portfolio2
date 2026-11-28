@@ -89,6 +89,11 @@ export const experience = [
 
 export const projects = [
   {
+    slug: 'builds-ff-resonance',
+    title: 'Builds de FF Resonance',
+    text: 'Build recommender for Final Fantasy Resonance: pick your chapter and party to get the Visions, skills and gear available at that point in the story.',
+  },
+  {
     slug: 'impostor',
     title: 'Impostor',
     text: 'Pass-the-phone party game: everyone sees the secret word except the impostor. 345 words known in Colombia, round timer and accusations.',

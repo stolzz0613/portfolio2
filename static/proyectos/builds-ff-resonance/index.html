@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Builds de FF Resonance</title>
+<meta name="description" content="Recomendador de builds para Final Fantasy Resonance: visiones, habilidades y equipo según el capítulo en el que vas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* Layout: a paper-white header with the party's portraits over a crimson wash, a sticky chapter
+   rail, then the chapter brief (bosses, what opens), the party builds, and the Vision catalog. */
+:root {
+  --bg: #f4f1ec;
+  --surface: #fffdf9;
+  --surface-2: #efe9e0;
+  --ink: #1f1b18;
+  --muted: #6a6158;
+  --faint: #8d847a;
+  --line: #e1d9cd;
+  --crimson: #a3172d;
+  --crimson-soft: #f6e3e5;
+  --crimson-solid: #a3172d;
+  --gold: #946f22;
+  --gold-soft: #f4ead3;
+  --focus: #2a5bd7;
+  --shadow: 0 1px 2px rgba(40, 20, 10, .06), 0 6px 20px rgba(40, 20, 10, .06);
+  --wash: radial-gradient(60% 70% at 70% 55%, rgba(163, 23, 45, .20), transparent 70%),
+          radial-gradient(40% 50% at 92% 25%, rgba(148, 111, 34, .14), transparent 70%);
+  /* elements */
+  --el-Fire: #c2410c; --el-Ice: #2b7bb9; --el-Thunder: #a17a00; --el-Water: #1d5fa8;
+  --el-Wind: #2f8a5b; --el-Earth: #8a5a2b; --el-Light: #a8841a; --el-Dark: #6b3fa0;
+  /* roles */
+  --r-Sentinel: #2f5f8f; --r-Breaker: #b45309; --r-Medic: #2f7d4f; --r-Commando: #a3172d;
+  --r-Saboteur: #6b3fa0; --r-Synergist: #0f766e;
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius: 10px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #131115; --surface: #1c191e; --surface-2: #26222a; --ink: #ede7de; --muted: #a79e94;
+    --faint: #857c73; --line: #332d36; --crimson: #e2576c; --crimson-soft: #3a1c23; --crimson-solid: #b02a42; --gold: #d8b45c;
+    --gold-soft: #33291a; --focus: #8eb0ff; --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+    --wash: radial-gradient(60% 70% at 70% 55%, rgba(226, 87, 108, .22), transparent 70%),
+            radial-gradient(40% 50% at 92% 25%, rgba(216, 180, 92, .14), transparent 70%);
+    --el-Fire: #f0773f; --el-Ice: #6cb4ec; --el-Thunder: #e3bf3a; --el-Water: #5d9be6;
+    --el-Wind: #5cc48c; --el-Earth: #c79562; --el-Light: #e8c860; --el-Dark: #b28be6;
+    --r-Sentinel: #79a7d6; --r-Breaker: #f0a04b; --r-Medic: #6cc790; --r-Commando: #ef6f82;
+    --r-Saboteur: #b28be6; --r-Synergist: #4fc7b8;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #131115; --surface: #1c191e; --surface-2: #26222a; --ink: #ede7de; --muted: #a79e94;
+  --faint: #857c73; --line: #332d36; --crimson: #e2576c; --crimson-soft: #3a1c23; --crimson-solid: #b02a42; --gold: #d8b45c;
+  --gold-soft: #33291a; --focus: #8eb0ff; --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+  --wash: radial-gradient(60% 70% at 70% 55%, rgba(226, 87, 108, .22), transparent 70%),
+          radial-gradient(40% 50% at 92% 25%, rgba(216, 180, 92, .14), transparent 70%);
+  --el-Fire: #f0773f; --el-Ice: #6cb4ec; --el-Thunder: #e3bf3a; --el-Water: #5d9be6;
+  --el-Wind: #5cc48c; --el-Earth: #c79562; --el-Light: #e8c860; --el-Dark: #b28be6;
+  --r-Sentinel: #79a7d6; --r-Breaker: #f0a04b; --r-Medic: #6cc790; --r-Commando: #ef6f82;
+  --r-Saboteur: #b28be6; --r-Synergist: #4fc7b8;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--font-body); overflow-x: hidden; }
+img { max-width: 100%; display: block; }
+a { color: var(--crimson); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
+h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 700; line-height: 1.1; margin: 0; text-wrap: balance; }
+.wrap { max-width: 1200px; margin: 0 auto; padding-inline: 16px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--crimson); }
+.muted { color: var(--muted); }
+small, .small { font-size: 13px; }
+
+/* ---------- Header ---------- */
+.hero { position: relative; background: var(--surface); border-bottom: 1px solid var(--line); overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: 0; background: var(--wash); pointer-events: none; }
+.hero-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 24px; align-items: end; min-height: 380px; }
+.hero-copy { padding-block: 40px 36px; }
+.back { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; color: var(--muted); text-decoration: none; margin-bottom: 22px; }
+.back:hover { color: var(--crimson); }
+.hero h1 { font-size: clamp(40px, 6vw, 68px); letter-spacing: -.01em; margin-top: 8px; }
+.hero h1 em { font-style: italic; font-weight: 500; color: var(--crimson); }
+.hero p { max-width: 54ch; color: var(--muted); font-size: 17px; margin: 14px 0 0; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 22px; }
+.fact b { display: block; font: 700 30px/1 var(--font-display); font-variant-numeric: lining-nums tabular-nums; }
+.fact span { font-size: 13px; color: var(--muted); }
+.cast { position: relative; height: 380px; align-self: stretch; }
+.cast img { position: absolute; bottom: -24px; height: 400px; width: auto; filter: drop-shadow(0 8px 18px rgba(40, 10, 10, .18)); }
+.cast img:nth-child(1) { right: 34%; height: 360px; }
+.cast img:nth-child(2) { right: 15%; z-index: 2; height: 410px; }
+.cast img:nth-child(3) { right: -2%; height: 370px; }
+
+/* ---------- Chapter rail ---------- */
+.rail { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.rail-inner { display: flex; gap: 6px; overflow-x: auto; padding-block: 10px; scrollbar-width: thin; }
+.rail-label { flex: none; align-self: center; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); padding-right: 6px; }
+.ch-btn { flex: none; display: grid; gap: 1px; text-align: left; min-width: 104px; padding: 7px 11px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; transition: border-color .15s, background .15s; }
+.ch-btn:hover { border-color: var(--crimson); }
+.ch-btn b { font: 700 15px/1.1 var(--font-body); }
+.ch-btn span { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.ch-btn[aria-pressed="true"] { background: var(--crimson-solid); border-color: var(--crimson-solid); color: #fff; }
+.ch-btn[aria-pressed="true"] span { color: rgba(255, 255, 255, .82); }
+
+/* ---------- Sections ---------- */
+main { padding-block: 28px 64px; display: grid; gap: 44px; }
+.sec-head { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; justify-content: space-between; margin-bottom: 16px; }
+.sec-head h2 { font-size: clamp(28px, 3.6vw, 38px); }
+.sec-head p { margin: 4px 0 0; color: var(--muted); max-width: 70ch; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+
+/* chapter brief */
+.brief { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 20px; }
+.brief-main { padding: 22px; }
+.brief-title { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; }
+.brief-title h2 { font-size: clamp(30px, 4vw, 42px); }
+.brief-title .region { color: var(--muted); }
+.levels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 16px; }
+.level { background: var(--surface-2); border-radius: 8px; padding: 10px 12px; }
+.level b { display: block; font: 700 24px/1.1 var(--font-display); font-variant-numeric: lining-nums tabular-nums; }
+.level span { font-size: 13px; color: var(--muted); }
+.brief-side { padding: 18px; display: grid; gap: 16px; align-content: start; }
+.brief-side h3 { font-size: 20px; margin-bottom: 8px; }
+.new-list { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.new-list li { display: flex; gap: 10px; align-items: center; font-size: 14px; }
+.new-list img { width: 36px; height: 38px; object-fit: contain; flex: none; }
+.new-list .tag { margin-left: auto; }
+.awaken { font-size: 14px; color: var(--muted); }
+.awaken b { color: var(--ink); }
+.pips { display: inline-flex; gap: 3px; vertical-align: middle; margin-left: 6px; }
+.pips i { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid var(--gold); }
+.pips i.on { background: var(--gold); }
+
+.bosses { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; margin-top: 18px; }
+.boss { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 4px 12px; padding: 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.boss img { width: 64px; height: 64px; object-fit: contain; grid-row: span 2; background: var(--surface-2); border-radius: 8px; }
+.boss h4 { font: 700 16px/1.2 var(--font-body); }
+.boss .meta { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.boss .plan { grid-column: 1 / -1; font-size: 14px; color: var(--muted); margin: 6px 0 0; }
+.boss .chips { grid-column: 1 / -1; }
+
+/* chips */
+.chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 5px; padding: 2px 8px; border-radius: 99px; font-size: 12.5px; font-weight: 600; background: var(--surface-2); color: var(--ink); white-space: nowrap; }
+.chip.el::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+.chip.weak { background: color-mix(in srgb, var(--c) 16%, transparent); color: var(--c); }
+.chip.res { background: transparent; border: 1px dashed var(--line); color: var(--muted); font-weight: 600; }
+.chip.why { background: var(--gold-soft); color: var(--gold); }
+.chip.src { background: transparent; border: 1px solid var(--line); color: var(--muted); font-weight: 600; }
+.role { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 700; color: var(--rc); text-transform: uppercase; letter-spacing: .06em; }
+.role::before { content: ""; width: 9px; height: 9px; transform: rotate(45deg); background: var(--rc); }
+.tag { font-size: 12px; font-weight: 700; color: var(--crimson); background: var(--crimson-soft); padding: 1px 7px; border-radius: 99px; white-space: nowrap; }
+
+/* ---------- Party picker ---------- */
+.picker { display: flex; flex-wrap: wrap; gap: 8px; }
+.pick { display: flex; align-items: center; gap: 8px; padding: 5px 12px 5px 5px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); font: 600 14px var(--font-body); color: var(--ink); cursor: pointer; }
+.pick img { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; object-position: top; background: var(--surface-2); }
+.pick[aria-pressed="true"] { border-color: var(--crimson); background: var(--crimson-soft); }
+.pick:disabled { opacity: .45; cursor: not-allowed; }
+.pick small { color: var(--muted); font-weight: 400; }
+.party-note { font-size: 14px; color: var(--muted); margin: 10px 0 0; max-width: 80ch; }
+.btn-link { border: 0; background: none; padding: 0; font: inherit; color: var(--crimson); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+/* ---------- Build cards ---------- */
+.builds { display: grid; gap: 18px; margin-top: 18px; }
+.build { display: grid; grid-template-columns: 170px minmax(0, 1fr); overflow: hidden; }
+.portrait { position: relative; background: var(--surface-2); background-image: var(--wash); border-right: 1px solid var(--line); }
+.portrait img { position: sticky; top: 72px; width: 100%; height: auto; padding: 18px 8px 0; }
+.build-body { padding: 20px 22px 22px; display: grid; gap: 18px; }
+.build-head { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; }
+.build-head h3 { font-size: 34px; }
+.build-head .kit { font-size: 14px; color: var(--muted); }
+.build-summary { margin: 6px 0 0; color: var(--muted); max-width: 75ch; }
+.stats { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-top: 12px; max-width: 560px; }
+.stat span { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+.stat span b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.bar { height: 6px; background: var(--surface-2); border-radius: 99px; overflow: hidden; margin-top: 3px; }
+.bar i { display: block; height: 100%; background: var(--ink); opacity: .7; border-radius: 99px; }
+.bar i.top { background: var(--crimson); opacity: 1; }
+.cols { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr) minmax(0, 1fr); gap: 18px; }
+.col h4 { font: 700 12px/1 var(--font-body); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; display: flex; justify-content: space-between; gap: 8px; }
+.col h4 .tag { letter-spacing: 0; text-transform: none; }
+.vision-main { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 4px 12px; align-items: start; }
+.vision-main img { width: 72px; height: 76px; object-fit: contain; grid-row: span 3; }
+.vision-main .name { font: 700 22px/1.1 var(--font-display); }
+.vision-main .name button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
+.vision-main .name button:hover { color: var(--crimson); }
+.vision-main .why-text { grid-column: 1 / -1; font-size: 14px; color: var(--muted); margin: 6px 0 0; }
+.vision-main .chips { grid-column: 1 / -1; }
+.reson { font-size: 14px; margin-top: 10px; padding: 8px 10px; background: var(--surface-2); border-radius: 8px; }
+.reson b { font-weight: 700; }
+.alts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.alt { display: flex; align-items: center; gap: 6px; padding: 3px 10px 3px 3px; border-radius: 99px; border: 1px solid var(--line); background: var(--surface); font: 600 13px var(--font-body); color: var(--ink); cursor: pointer; }
+.alt img { width: 26px; height: 27px; object-fit: contain; }
+.alt:hover { border-color: var(--crimson); }
+.alt[aria-pressed="true"] { border-color: var(--crimson); background: var(--crimson-soft); }
+.list { margin: 0; padding: 0; list-style: none; display: grid; gap: 7px; }
+.list li { font-size: 14px; line-height: 1.4; }
+.list .nm { font-weight: 700; }
+.list .d { display: block; color: var(--muted); font-size: 13px; }
+.list .key .nm { color: var(--crimson); }
+.lv { font-size: 12px; color: var(--faint); font-variant-numeric: tabular-nums; margin-left: 4px; }
+.subh { font-size: 13px; font-weight: 700; margin: 14px 0 6px; color: var(--ink); }
+.subh:first-child { margin-top: 0; }
+.gear { display: grid; gap: 10px; }
+.gear-item { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 10px; align-items: start; }
+.gear-item img { width: 34px; height: 34px; background: var(--surface-2); border-radius: 6px; padding: 3px; }
+.gear-item > div { display: grid; gap: 1px; min-width: 0; }
+.gear-item .slot { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--faint); }
+.gear-item .nm { font-weight: 700; font-size: 15px; }
+.gear-item .nums { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.gear-item .where { font-size: 13px; color: var(--muted); }
+.gear-item .fx { font-size: 13px; color: var(--gold); white-space: pre-line; }
+.list .d, .reson .muted, td .muted { white-space: pre-line; }
+.upgrade { font-size: 13px; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 8px; }
+.tips { margin: 0; padding-left: 18px; font-size: 14px; color: var(--muted); display: grid; gap: 4px; }
+details.more summary { cursor: pointer; font-size: 13px; font-weight: 600; color: var(--crimson); margin-top: 8px; list-style: none; }
+details.more summary::-webkit-details-marker { display: none; }
+details.more summary::before { content: "+ "; }
+details.more[open] summary::before { content: "− "; }
+.warn { font-size: 13px; color: var(--crimson); }
+
+/* ---------- Vision catalog ---------- */
+.filters { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; background: var(--surface-2); padding: 3px; border-radius: 9px; }
+.seg button { border: 0; background: transparent; color: var(--muted); font: 600 14px var(--font-body); padding: 6px 11px; border-radius: 7px; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.12); }
+.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin-top: 16px; }
+.vcard { display: grid; justify-items: center; gap: 4px; padding: 14px 10px 12px; text-align: center; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; transition: border-color .15s, transform .15s; }
+.vcard:hover { border-color: var(--crimson); transform: translateY(-2px); }
+.vcard img { width: 80px; height: 84px; object-fit: contain; }
+.vcard b { font: 700 19px/1.1 var(--font-display); }
+.vcard .small { color: var(--muted); }
+.vcard.locked { opacity: .5; }
+.vcard.locked img { filter: grayscale(1); }
+
+/* ---------- Dialog ---------- */
+dialog { width: min(860px, calc(100vw - 24px)); max-height: calc(100dvh - 32px); padding: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); box-shadow: 0 24px 64px rgba(0,0,0,.35); }
+dialog::backdrop { background: rgba(15, 10, 12, .55); }
+.dlg-head { display: grid; grid-template-columns: 96px minmax(0, 1fr) auto; gap: 4px 16px; align-items: center; padding: 20px 22px; border-bottom: 1px solid var(--line); background-image: var(--wash); }
+.dlg-head img { width: 96px; height: 100px; object-fit: contain; grid-row: span 3; }
+.dlg-head .wide { grid-column: 2 / -1; }
+.dlg-head h2 { font-size: 36px; }
+.close { grid-row: 1; grid-column: 3; align-self: start; border: 1px solid var(--line); background: var(--surface); color: var(--ink); width: 36px; height: 36px; border-radius: 50%; font-size: 20px; line-height: 1; cursor: pointer; }
+.dlg-body { padding: 18px 22px 24px; display: grid; gap: 20px; }
+.dlg-body h3 { font-size: 22px; margin-bottom: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tiers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.tier { border: 1px solid var(--line); border-radius: 8px; padding: 12px; }
+.tier h4 { font: 700 15px var(--font-body); display: flex; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+.tier h4 span { font-weight: 400; font-size: 13px; color: var(--muted); }
+.tier.locked { opacity: .55; }
+
+/* ---------- Footer ---------- */
+footer { border-top: 1px solid var(--line); padding-block: 28px 40px; color: var(--muted); font-size: 14px; }
+footer h2 { font-size: 24px; color: var(--ink); margin-bottom: 10px; }
+footer ul { padding-left: 18px; margin: 8px 0 14px; }
+.loading { padding: 60px 0; text-align: center; color: var(--muted); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1020px) {
+  .cols { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .cols .col-vision { grid-column: 1 / -1; }
+  .brief { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .hero-copy { padding-block: 24px 6px; }
+  .cast { height: 230px; }
+  .cast img:nth-child(1) { right: 52%; height: 220px; bottom: -14px; }
+  .cast img:nth-child(2) { right: 26%; height: 250px; bottom: -14px; }
+  .cast img:nth-child(3) { right: 2%; height: 225px; bottom: -14px; }
+  .build { grid-template-columns: minmax(0, 1fr); }
+  .portrait { height: 170px; overflow: hidden; border-right: 0; border-bottom: 1px solid var(--line); }
+  .portrait img { position: absolute; top: 6px; left: 50%; transform: translateX(-50%); width: auto; height: 460px; max-width: none; padding: 0; }
+  .cols { grid-template-columns: minmax(0, 1fr); }
+  .stats { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+  .levels { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .level b { font-size: 20px; }
+  .tiers { grid-template-columns: minmax(0, 1fr); }
+  .dlg-head { grid-template-columns: 64px minmax(0, 1fr) auto; padding: 16px; }
+  .dlg-head img { width: 64px; height: 68px; }
+  .dlg-head h2 { font-size: 28px; }
+  .dlg-body { padding: 14px 16px 20px; }
+  .build-body { padding: 16px; }
+  .build-head h3 { font-size: 30px; }
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <a class="back" href="/#projects">← Portafolio</a>
+      <div class="eyebrow">Final Fantasy Resonance · recomendador de builds</div>
+      <h1>¿En qué <em>capítulo</em> vas?</h1>
+      <p>Elige tu capítulo y tu grupo. Te sugiero qué Visión equipar a cada personaje, qué habilidades aprender y qué equipo comprar con lo que ya está disponible a esa altura de la historia.</p>
+      <div class="facts" id="facts"></div>
+    </div>
+    <div class="cast" id="cast" aria-hidden="true"></div>
+  </div>
+</header>
+
+<nav class="rail" aria-label="Capítulo">
+  <div class="wrap rail-inner" id="rail"><span class="rail-label">Capítulo</span></div>
+</nav>
+
+<main class="wrap" id="app">
+  <p class="loading">Cargando datos…</p>
+</main>
+
+<footer>
+  <div class="wrap" id="sources"></div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-title"></dialog>
+
+<script>
+(() => {
+  const ROLE = { Sentinel: 'Centinela', Breaker: 'Rompedor', Medic: 'Médico', Commando: 'Comando', Saboteur: 'Saboteador', Synergist: 'Sinergista' };
+  const ROLE_DESC = { Sentinel: 'protege al grupo', Breaker: 'vacía la barra de Stagger', Medic: 'cura y revive', Commando: 'hace el daño', Saboteur: 'debilita al enemigo', Synergist: 'potencia al grupo' };
+  const EL = { Fire: 'Fuego', Ice: 'Hielo', Thunder: 'Rayo', Water: 'Agua', Wind: 'Viento', Earth: 'Tierra', Light: 'Luz', Dark: 'Oscuridad' };
+  const ATK = { Physical: 'físico', Magic: 'mágico' };
+  const WEAPON = { Greatsword: 'Mandoble', Katana: 'Katana', Bow: 'Arco', Hammer: 'Martillo', Grimoire: 'Grimorio', Gun: 'Rifle', Rod: 'Vara', Whip: 'Látigo' };
+  const ARMOR = { 'Heavy Armor': 'armadura pesada', 'Light Armor': 'armadura ligera', Robe: 'túnica' };
+  const STAT = { Strength: 'Fue', Magic: 'Mag', Stamina: 'Res', Spirit: 'Esp', Speed: 'Vel' };
+  const STAT_LONG = { Strength: 'Fuerza', Magic: 'Magia', Stamina: 'Resistencia', Spirit: 'Espíritu', Speed: 'Velocidad' };
+  // Highest Awakening you can realistically reach by each stage (magicite availability).
+  const AWAKEN = { 1: 1, 2: 2, 3: 2, 4: 2, 5: 2, 6: 3, 7: 3, 8: 3, 9: 4 };
+  const MAGICITE = ['', 'sin magicita', 'Magicite Shard', 'Magicite', 'Magicite Cryst'];
+  const POST = { n: 9, title: 'Post-juego', region: 'Coliseo y Cámara de Armas', enemyLv: [55, 99], bossLv: [50, 99] };
+  const STORE_KEY = 'ffr-builds-v1';
+
+  let D, V, C, I;
+  // parties and vision swaps are remembered per chapter (keys "3", "3:rain")
+  const state = { stage: 1, parties: {}, swap: {}, role: 'all' };
+
+  const $ = (s, el = document) => el.querySelector(s);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const fmt = (n) => Number(n).toLocaleString('es-CO');
+  const roleTag = (r) => `<span class="role" style="--rc:var(--r-${r})">${ROLE[r]}</span>`;
+  const elChip = (e, cls = '') => `<span class="chip el ${cls}" style="--c:var(--el-${e})">${EL[e] || e}</span>`;
+  const stageInfo = (n) => (n === 9 ? POST : D.chapters[n - 1]);
+  const targetLv = (n) => stageInfo(n).bossLv[1];
+  const stageName = (n) => (n === 9 ? 'el post-juego' : `el capítulo ${n}`);
+  const chLabel = (n) => (n === 9 ? 'post-juego' : `cap. ${n}`);
+
+  // ---------------------------------------------------------------- persistence
+  function load() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
+      if (saved.stage >= 1 && saved.stage <= 9) state.stage = saved.stage;
+      if (saved.parties && typeof saved.parties === 'object') state.parties = saved.parties;
+      if (saved.swap && typeof saved.swap === 'object') state.swap = saved.swap;
+    } catch (e) { /* storage unavailable: defaults are fine */ }
+    const m = location.hash.match(/cap=(\d)/);
+    if (m) state.stage = Math.min(9, Math.max(1, +m[1]));
+    const g = location.hash.match(/grupo=([a-z,-]+)/);
+    if (g) state.parties[state.stage] = g[1].split(',');
+  }
+  function save() {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify({ stage: state.stage, parties: state.parties, swap: state.swap })); } catch (e) { /* ignore */ }
+    const hash = `#cap=${state.stage}&grupo=${party().join(',')}`;
+    if (location.hash !== hash) history.replaceState(null, '', hash);
+  }
+
+  // ---------------------------------------------------------------- recommendation logic
+  const available = (n) => C.filter((c) => c.join <= n);
+  function defaultParty(n) {
+    const key = Object.keys(D.party).filter((k) => /^\d$/.test(k) && +k <= n).sort().pop();
+    return D.party[key].slice();
+  }
+  function party() {
+    const ok = new Set(available(state.stage).map((c) => c.slug));
+    let p = (state.parties[state.stage] || []).filter((s) => ok.has(s));
+    if (!p.length) p = defaultParty(state.stage);
+    return p.slice(0, 4);
+  }
+  function stageBosses(n) {
+    return n === 9 ? [] : D.bosses.filter((b) => b.ch === n);
+  }
+  function visionElements(v, cap) {
+    const out = new Set();
+    v.awakening.slice(0, cap).flat().forEach((s) => (s.el || []).forEach((e) => out.add(e)));
+    v.resonance.forEach((s) => (s.el || []).forEach((e) => out.add(e)));
+    return out;
+  }
+  function pickFor(c, v, n) {
+    return c.build.visions.find((p) => p.v === v.slug && p.from <= n && (!p.to || n <= p.to));
+  }
+  function scoreVision(c, v, n) {
+    if (v.ch > n) return null;
+    let score = 0;
+    const why = [];
+    if (v.role === c.role) { score += 40; why.push('Mismo rol'); }
+    const m = v.moves || {};
+    const total = (m.Strength || 0) + (m.Magic || 0) + (m.Sanctity || 0) + (m.Heals || 0) || 1;
+    let fit;
+    if (c.role === 'Medic') fit = ((m.Heals || 0) * 1.2 + (m.Sanctity || 0) + (m.Magic || 0) * 0.4) / total;
+    else fit = ((c.attack === 'Physical' ? m.Strength : m.Magic) || 0) / total;
+    score += Math.min(fit, 1) * 30;
+    const statName = c.attack === 'Physical' ? 'Strength' : 'Magic';
+    if (c.role === 'Medic' && m.Heals) why.push(`${m.Heals} curaciones`);
+    else if (m[statName] && fit >= 0.6) why.push(`${m[statName]} movimientos de ${STAT_LONG[statName]}`);
+    // An explicit pick from the guides outweighs the role heuristic; an alternative only nudges it.
+    const pick = pickFor(c, v, n);
+    if (pick) { score += pick.tier === 'main' ? 70 : 20; why.push(pick.tier === 'main' ? 'Recomendada en guías' : 'Alternativa en guías'); }
+    const els = visionElements(v, AWAKEN[n]);
+    const hits = stageBosses(n).filter((b) => !b.phase2 && b.weak.some((w) => els.has(w)));
+    const dps = ['Commando', 'Breaker', 'Saboteur', 'Synergist'].includes(c.role);
+    score += Math.min(hits.length, 4) * (dps ? 3 : 1);
+    return { v, score, why, pick, hits };
+  }
+  function assignVisions(slugs, n) {
+    const chars = slugs.map((s) => C.find((c) => c.slug === s));
+    const pairs = [];
+    chars.forEach((c) => V.forEach((v) => { const s = scoreVision(c, v, n); if (s) pairs.push({ c, ...s }); }));
+    pairs.sort((a, b) => b.score - a.score);
+    const out = {};
+    const usedV = new Set();
+    // manual swaps first
+    chars.forEach((c) => {
+      const want = state.swap[`${n}:${c.slug}`];
+      const p = want && pairs.find((x) => x.c === c && x.v.slug === want);
+      if (p) { out[c.slug] = p; usedV.add(p.v.slug); }
+    });
+    for (const p of pairs) {
+      if (out[p.c.slug] || usedV.has(p.v.slug)) continue;
+      out[p.c.slug] = p; usedV.add(p.v.slug);
+    }
+    chars.forEach((c) => {
+      out[c.slug].alts = pairs.filter((p) => p.c === c && p.v !== out[c.slug].v).slice(0, 3);
+    });
+    return out;
+  }
+  const weaponKey = (c) => (c.attack === 'Physical' ? 'patk' : 'matk');
+  function weaponScore(c, i) { return (i[weaponKey(c)] || 0) + (c.role === 'Medic' ? (i.sanct || 0) * 0.5 : 0); }
+  function armorScore(c, i) {
+    const p = i.pdef || 0, m = i.mdef || 0, hp = (i.hp || 0) / 8, sp = i.spd || 0, s = i.sanct || 0;
+    switch (c.role) {
+      case 'Sentinel': return p * 1.1 + m * 0.8 + hp + sp * 0.2;
+      case 'Medic': return m + p * 0.6 + s * 1.2 + hp * 0.5 + sp * 0.4;
+      case 'Breaker': case 'Commando':
+        return c.attack === 'Physical' ? p + m * 0.7 + hp * 0.6 + sp * 0.8 : m + p * 0.6 + sp * 0.8 + s * 0.2;
+      default: return m + p * 0.6 + sp * 0.8 + s * 0.2;
+    }
+  }
+  // One copy only: chest, quest and Chamber of Arms gear that no shop sells by this chapter.
+  const isUnique = (i, n) => !(i.shopCh && i.shopCh <= n) && i.where !== 'Equipo inicial';
+  function bestGear(c, n, slot, taken = new Set()) {
+    const fits = (i) => (slot === 'Weapon' ? i.type === c.weapon : c.armor.includes(i.type));
+    const cand = I.filter((i) => i.slot === slot && i.ch && i.ch <= n && fits(i) && !(isUnique(i, n) && taken.has(i.name)));
+    const fn = slot === 'Weapon' ? weaponScore : armorScore;
+    const curated = (slot === 'Weapon' ? c.build.weapons : c.build.armor).map((nm) => cand.find((i) => i.name === nm)).filter(Boolean);
+    const ranked = cand.slice().sort((a, b) => fn(c, b) - fn(c, a));
+    const top = curated[0] && fn(c, curated[0]) >= fn(c, ranked[0]) * 0.85 ? curated[0] : ranked[0];
+    const later = I.filter((i) => i.slot === slot && i.ch && i.ch > n && fits(i) && (!top || fn(c, i) > fn(c, top) * 1.08))
+      .sort((a, b) => a.ch - b.ch || fn(c, b) - fn(c, a))[0];
+    return { top, later };
+  }
+  function assignArmor(slugs, n) {
+    // the tank chooses first, then the party in order
+    const order = slugs.slice().sort((a, b) => (C.find((c) => c.slug === b).role === 'Sentinel') - (C.find((c) => c.slug === a).role === 'Sentinel'));
+    const taken = new Set();
+    const out = {};
+    order.forEach((s) => {
+      const g = bestGear(C.find((c) => c.slug === s), n, 'Armor', taken);
+      if (g.top && isUnique(g.top, n)) taken.add(g.top.name);
+      out[s] = g;
+    });
+    return out;
+  }
+  function accessories(slugs, n) {
+    const out = {};
+    const owners = {};
+    slugs.forEach((s) => { const c = C.find((x) => x.slug === s); I.forEach((i) => { if (i.slot === 'Accessory' && (i.where || '').includes(`(${c.name})`)) owners[i.name] = s; }); });
+    const used = new Set();
+    slugs.forEach((s) => {
+      const c = C.find((x) => x.slug === s);
+      const list = c.build.accessories.map((nm) => I.find((i) => i.name === nm)).filter((i) => i && i.ch && i.ch <= n);
+      const mine = [];
+      for (const i of list) {
+        const unique = isUnique(i, n);
+        if (unique && owners[i.name] && owners[i.name] !== s) continue;
+        if (unique && used.has(i.name)) continue;
+        if (unique) used.add(i.name);
+        mine.push(i);
+        if (mine.length === 2) break;
+      }
+      out[s] = mine;
+    });
+    return out;
+  }
+  function statsAt(c, lv) {
+    const pts = [1, 30, 60, 99];
+    const out = {};
+    for (const [k, arr] of Object.entries(c.stats)) {
+      let i = pts.findIndex((p) => p >= lv);
+      if (i <= 0) { out[k] = arr[0]; continue; }
+      const t = (lv - pts[i - 1]) / (pts[i] - pts[i - 1]);
+      out[k] = Math.round(arr[i - 1] + (arr[i] - arr[i - 1]) * t);
+    }
+    return out;
+  }
+
+  // ---------------------------------------------------------------- rendering
+  function renderFacts() {
+    $('#facts').innerHTML = [
+      [V.length, 'Visiones'], [C.length, 'personajes'], [D.bosses.length, 'jefes de historia'], [I.filter((i) => i.ch).length, 'piezas de equipo ubicadas'],
+    ].map(([n, l]) => `<div class="fact"><b>${n}</b><span>${l}</span></div>`).join('');
+    const cast = ['lasswell', 'rain', 'fina'].map((s) => C.find((c) => c.slug === s));
+    $('#cast').innerHTML = cast.map((c) => `<img src="${c.img}" alt="" width="260" height="720">`).join('');
+  }
+  function renderRail() {
+    const rail = $('#rail');
+    rail.querySelectorAll('.ch-btn').forEach((b) => b.remove());
+    for (let n = 1; n <= 9; n++) {
+      const ch = stageInfo(n);
+      const b = document.createElement('button');
+      b.className = 'ch-btn';
+      b.type = 'button';
+      b.setAttribute('aria-pressed', String(n === state.stage));
+      b.innerHTML = n === 9 ? `<b>Post-juego</b><span>Lv 55+</span>` : `<b>Cap. ${n}</b><span>Lv ${ch.bossLv[0]}–${ch.bossLv[1]}</span>`;
+      b.title = n === 9 ? 'Post-juego' : `Capítulo ${n}: ${ch.title}`;
+      b.addEventListener('click', () => { state.stage = n; render(); });
+      rail.appendChild(b);
+    }
+    // keep the selected chapter visible inside the rail without scrolling the page
+    const on = rail.querySelector('[aria-pressed="true"]');
+    if (on) rail.scrollLeft = on.offsetLeft - (rail.clientWidth - on.offsetWidth) / 2;
+  }
+
+  function briefHTML(n) {
+    const ch = stageInfo(n);
+    const bosses = stageBosses(n);
+    const newV = V.filter((v) => (n === 9 ? false : v.ch === n));
+    const newC = C.filter((c) => c.join === n);
+    const quests = D.quests.filter((q) => (n === 9 ? q.ch >= 7 : q.ch === n));
+    const cap = AWAKEN[n];
+    const pips = [1, 2, 3, 4].map((i) => `<i class="${i <= cap ? 'on' : ''}"></i>`).join('');
+    const title = n === 9 ? `<h2>Post-juego</h2><span class="region">Coliseo y Cámara de Armas</span>`
+      : `<h2>Capítulo ${n} · ${esc(ch.title)}</h2><span class="region">${esc(ch.region)}</span>`;
+    const levels = n === 9
+      ? `<div class="level"><b>50</b><span>pruebas de la Cámara de Armas</span></div>
+         <div class="level"><b>70</b><span>nivel para las armas +</span></div>
+         <div class="level"><b>55–99</b><span>ligas Gladiator y Champion</span></div>`
+      : `<div class="level"><b>${ch.bossLv[1]}</b><span>nivel objetivo (jefe más alto)</span></div>
+         <div class="level"><b>${ch.enemyLv[0]}–${ch.enemyLv[1]}</b><span>enemigos comunes</span></div>
+         <div class="level"><b>${bosses.length}</b><span>jefes de historia</span></div>`;
+    const bossCards = n === 9 ? postGameHTML() : `<div class="bosses">${bosses.map(bossHTML).join('')}</div>`;
+    const side = [];
+    if (newC.length) side.push(`<div><h3>Se une al grupo</h3><ul class="new-list">${newC.map((c) => `<li><img src="${c.img}" alt="" style="object-position:top;object-fit:cover;border-radius:50%;width:36px;height:36px">${esc(c.name)} ${roleTag(c.role)}</li>`).join('')}</ul></div>`);
+    if (newV.length) side.push(`<div><h3>Visiones nuevas</h3><ul class="new-list">${newV.map((v) => `<li><img src="${v.img}" alt="">${visionLink(v)}<span class="tag">${howTag(v)}</span></li>`).join('')}</ul></div>`);
+    if (quests.length) side.push(`<div><h3>${n === 9 ? 'Misiones que mejoran tu build' : 'Misiones que se abren'}</h3><ul class="new-list">${quests.map((q) => `<li style="display:block"><b>${esc(q.name)}</b>${n === 9 ? ` <span class="lv">cap. ${q.ch}</span>` : ''}<span class="d muted small" style="display:block">${esc(q.reward)}</span></li>`).join('')}</ul></div>`);
+    side.push(`<div class="awaken"><b>Despertar alcanzable:</b> ${cap} de 4 <span class="pips">${pips}</span><br>${awakenNote(n)}</div>`);
+    return `<section aria-labelledby="brief-h">
+      <div class="brief">
+        <div class="card brief-main">
+          <div class="brief-title" id="brief-h">${title}</div>
+          <div class="levels">${levels}</div>
+          ${bossCards}
+        </div>
+        <aside class="card brief-side">${side.join('')}</aside>
+      </div>
+    </section>`;
+  }
+  function awakenNote(n) {
+    if (n === 1) return 'Usa las visiones en su estado base; los Magicite Shard llegan después.';
+    if (n <= 5) return 'Gasta tus Magicite Shard (cofres y Coliseo Fledgling, Lv 25–32) en tus 1–2 visiones principales.';
+    if (n <= 8) return 'La Brawler League del Coliseo (Lv 40–48) da Magicite para el tercer despertar.';
+    return 'La Gladiator League (Lv 55+) da Magicite Cryst para el despertar final.';
+  }
+  function bossHTML(b) {
+    const weak = b.weak.map((w) => elChip(w, 'weak')).join('');
+    const res = b.resist ? `<span class="chip res">${esc(resistEs(b.resist))}</span>` : '';
+    return `<article class="boss">
+      <img src="${b.img}" alt="" loading="lazy" width="64" height="64">
+      <h4>${esc(b.name)}${b.phase2 ? ' <span class="lv">fase 2</span>' : ''}</h4>
+      <div class="meta">Lv ${b.lv} · ${fmt(b.hp)} HP · Stagger ${fmt(b.stagger)}</div>
+      <div class="chips">${weak ? `<span class="small muted">Débil:</span>${weak}` : '<span class="small muted">Sin debilidades</span>'}${res}</div>
+      ${b.plan ? `<p class="plan">${esc(b.plan)}</p>` : ''}
+    </article>`;
+  }
+  function resistEs(r) {
+    return r.replace(/^Halved: /, 'Resiste: ').replace(/^Immune: /, 'Inmune: ').replace(/\b(Fire|Ice|Thunder|Water|Wind|Earth|Light|Dark)\b/g, (e) => EL[e]);
+  }
+  function postGameHTML() {
+    return `<div class="bosses">
+      <article class="boss" style="grid-template-columns:1fr"><h4>Cámara de Armas</h4><p class="plan">Lleva cada pieza antigua a su altar y vence la prueba Lv 50 para despertar su Arma Legendaria (Ragnarok, Sasuke's Blade, Artemis Bow…). La prueba definitiva Lv 75 da la versión + cuando el personaje llega a Lv 70.</p></article>
+      <article class="boss" style="grid-template-columns:1fr"><h4>Coliseo</h4><p class="plan">Gladiator League (Lv 55–70): Magicite Cryst, Reflect Ring, Barrier Ring y Protect Ring. Champion League (Lv 75–99): Super Ribbon, Lorica Sancta y Omega Badge.</p></article>
+      <article class="boss" style="grid-template-columns:1fr"><h4>Forja de Aileen</h4><p class="plan">Desde Forger of Wills, Aileen forja un arma por personaje con 1 Adamantite cada una (Colosseum, Merchant Ship, cajas de Fragmentos de Tablilla).</p></article>
+    </div>`;
+  }
+
+  function partyHTML(n) {
+    const avail = available(n);
+    const p = party();
+    const chips = C.map((c) => {
+      const on = p.includes(c.slug);
+      const can = c.join <= n;
+      return `<button class="pick" type="button" data-pick="${c.slug}" aria-pressed="${on}" ${can ? '' : 'disabled'} title="${can ? '' : `Se une en el capítulo ${c.join}`}">
+        <img src="${c.img}" alt="">${esc(c.name)}${can ? '' : ` <small>cap. ${c.join}</small>`}</button>`;
+    }).join('');
+    const note = avail.length > 4 ? `${esc(D.party.partyNote)} Elige hasta 4.` : `En ${stageName(n)} tienes ${avail.length} personajes disponibles.`;
+    return `<section aria-labelledby="party-h">
+      <div class="sec-head"><div><h2 id="party-h">Tu grupo y sus builds</h2>
+      <p>Cada Visión se asigna a un solo personaje. Toca una alternativa para cambiarla.</p></div></div>
+      <div class="picker" role="group" aria-label="Personajes del grupo">${chips}</div>
+      <p class="party-note">${note} <button class="btn-link" type="button" data-reset>Restablecer recomendación</button></p>
+      <div class="builds" id="builds"></div>
+    </section>`;
+  }
+
+  function buildsHTML(n) {
+    const slugs = party();
+    const visions = assignVisions(slugs, n);
+    const acc = accessories(slugs, n);
+    const armor = assignArmor(slugs, n);
+    return slugs.map((s) => buildHTML(C.find((c) => c.slug === s), visions[s], acc[s], armor[s], n)).join('');
+  }
+
+  function buildHTML(c, pick, acc, a, n) {
+    const lv = targetLv(n);
+    const st = statsAt(c, Math.min(lv, 99));
+    const topStat = Object.entries(st).sort((a, b) => b[1] - a[1])[0][0];
+    const stats = Object.entries(STAT).map(([k, l]) => `<div class="stat"><span>${l}<b>${st[k]}</b></span><div class="bar"><i class="${k === topStat ? 'top' : ''}" style="width:${Math.min(100, st[k] / 6)}%"></i></div></div>`).join('');
+    const v = pick.v;
+    const cap = AWAKEN[n];
+    const p = pickFor(c, v, n);
+    const why = pick.why.map((w) => `<span class="chip why">${esc(w)}</span>`).join('');
+    const hitChips = pick.hits.slice(0, 4).map((b) => `<span class="chip">Golpea débil de ${esc(b.name)}</span>`).join('');
+    const reason = p ? p.why : autoReason(c, v);
+    const alts = pick.alts.map((a) => `<button class="alt" type="button" data-swap="${c.slug}" data-v="${a.v.slug}" aria-pressed="false"><img src="${a.v.img}" alt="">${esc(a.v.name)}</button>`).join('');
+    const resonance = v.resonance[0];
+
+    // skills
+    const learned = c.skills.filter((s) => s.lv <= lv);
+    const keySet = new Set(c.build.skills);
+    const key = learned.filter((s) => keySet.has(s.name));
+    const extra = c.slug === 'lid' ? Object.entries(D.extraSkills).map(([name, desc]) => ({ name, desc, lv: null })) : [];
+    const keyList = key.concat(n >= 2 ? extra.filter((e) => keySet.has(e.name)) : []);
+    const rest = learned.filter((s) => !keySet.has(s.name));
+    const nextSkill = c.skills.find((s) => s.lv > lv && keySet.has(s.name));
+    const vSkills = v.awakening.slice(0, cap).flatMap((t, i) => t.map((s) => ({ ...s, tier: i + 1 })));
+    const weakSet = new Set(stageBosses(n).flatMap((b) => b.weak));
+    const vKey = vSkills.filter((s) => (s.el || []).some((e) => weakSet.has(e))).slice(0, 4);
+    const vPass = vSkills.filter((s) => !s.mp && !vKey.includes(s)).slice(0, 4);
+    const mastery = c.build.mastery.filter((m) => V.find((x) => x.slug === m.v).ch <= n);
+
+    const skillLi = (s, cls = '') => `<li class="${cls}"><span class="nm">${esc(s.name)}</span>${s.lv ? `<span class="lv">Lv ${s.lv}</span>` : ''}${s.desc ? `<span class="d">${esc(s.desc)}</span>` : ''}</li>`;
+    const vLi = (s) => `<li><span class="nm">${esc(s.name)}</span><span class="lv">D${s.tier}${s.mp ? ` · ${s.mp} MP` : ''}</span>${(s.el || []).map((e) => elChip(e, weakSet.has(e) ? 'weak' : '')).join('')}<span class="d">${esc(s.desc)}</span></li>`;
+
+    // gear
+    const w = bestGear(c, n, 'Weapon');
+    const gearItem = (slot, i, isWeapon) => i ? `<div class="gear-item">
+        <img src="${i.img}" alt="" width="34" height="34" loading="lazy">
+        <div>
+          <span class="slot">${slot}</span>
+          <span class="nm">${esc(i.name)}</span>
+          <span class="nums">${gearNums(i, isWeapon)}</span>
+          <span class="where">${esc(i.where || '')}${i.price ? ` · ${fmt(i.price)} gil` : ''}</span>
+          ${i.effect ? `<span class="fx">${esc(i.effect)}</span>` : ''}
+        </div>
+      </div>` : '';
+    const accItems = acc.map((i, k) => `<div class="gear-item">
+        <img src="${i.img}" alt="" width="34" height="34" loading="lazy">
+        <div>
+          <span class="slot">${k ? 'Accesorio alternativo' : 'Accesorio'}</span>
+          <span class="nm">${esc(i.name)}</span>
+          <span class="where">${esc(i.where || '')}${i.price ? ` · ${fmt(i.price)} gil` : ''}</span>
+          ${i.effect ? `<span class="fx">${esc(i.effect)}</span>` : ''}
+        </div>
+      </div>`).join('') || '<p class="small muted">Todavía no hay un accesorio clave para este rol; usa el que traiga más HP.</p>';
+    const upgrade = w.later ? `<div class="upgrade">Próxima mejora de arma: <b>${esc(w.later.name)}</b> (${chLabel(w.later.ch)}, ${esc(w.later.where || '')})</div>` : '';
+    const forgeNote = c.build.weaponNote && w.top && c.build.weaponNote.startsWith(w.top.name) ? `<p class="small muted" style="margin:0">${esc(c.build.weaponNote)}</p>` : '';
+
+    return `<article class="card build" aria-labelledby="b-${c.slug}">
+      <div class="portrait"><img src="${c.img}" alt="${esc(c.name)}" loading="lazy" width="260" height="720"></div>
+      <div class="build-body">
+        <div>
+          <div class="build-head"><h3 id="b-${c.slug}">${esc(c.name)}</h3>${roleTag(c.role)}<span class="kit">${WEAPON[c.weapon]} · ${c.armor.map((x) => ARMOR[x]).join(' / ')} · ataque ${ATK[c.attack]}</span></div>
+          <p class="build-summary">${esc(c.build.summary)}</p>
+          <div class="stats" aria-label="Estadísticas base aproximadas a nivel ${lv}">${stats}</div>
+          <div class="small muted" style="margin-top:4px">Estadísticas base aproximadas a Lv ${lv}, sin equipo ni visión. Elección de diálogo: ${esc(c.build.statChoice)}.</div>
+        </div>
+        <div class="cols">
+          <div class="col col-vision">
+            <h4>Visión ${p && p.tier === 'main' ? '<span class="tag">recomendada</span>' : ''}</h4>
+            <div class="vision-main">
+              <img src="${v.img}" alt="" width="72" height="76">
+              <div class="name"><button type="button" data-vision="${v.slug}">${esc(v.name)}</button></div>
+              <div>${roleTag(v.role)} <span class="small muted">${v.attack ? `ataque ${ATK[v.attack]}` : 'apoyo'}${v.origin ? ` · ${esc(v.origin)}` : ''}</span></div>
+              <div class="small muted">${esc(v.how)}</div>
+              <p class="why-text">${esc(reason)}</p>
+              <div class="chips">${why}${hitChips}</div>
+            </div>
+            ${resonance ? `<div class="reson"><b>Resonancia · ${esc(resonance.name)}</b> <span class="muted">${esc(resonance.desc)}</span></div>` : ''}
+            ${alts ? `<div class="subh">Alternativas disponibles</div><div class="alts">${alts}</div>` : ''}
+          </div>
+          <div class="col">
+            <h4>Habilidades <span class="tag">Lv ${lv}</span></h4>
+            <div class="subh">Del personaje</div>
+            <ul class="list">${keyList.map((s) => skillLi(s, 'key')).join('') || '<li class="muted">—</li>'}</ul>
+            ${nextSkill ? `<p class="small muted" style="margin:6px 0 0">Siguiente clave: <b>${esc(nextSkill.name)}</b> a Lv ${nextSkill.lv}.</p>` : ''}
+            ${rest.length ? `<details class="more"><summary>${rest.length} habilidades más aprendidas</summary><ul class="list" style="margin-top:8px">${rest.map((s) => skillLi(s)).join('')}</ul></details>` : ''}
+            <div class="subh">De ${esc(v.name)} <span class="lv">hasta despertar ${cap}</span></div>
+            <ul class="list">${vKey.map(vLi).join('')}${vPass.map(vLi).join('')}</ul>
+            ${mastery.length ? `<div class="subh">Maestría para aprender (se queda para siempre)</div>
+            <ul class="list">${mastery.map((m) => `<li><span class="nm">${esc(m.name)}</span><span class="lv">${esc(V.find((x) => x.slug === m.v).name)} MR ${m.r}</span><span class="d">${esc(m.desc)}</span></li>`).join('')}</ul>` : ''}
+          </div>
+          <div class="col">
+            <h4>Equipo <span class="tag">hasta ${chLabel(n)}</span></h4>
+            <div class="gear">
+              ${gearItem('Arma', w.top, true)}
+              ${forgeNote}
+              ${gearItem('Armadura', a.top, false)}
+              ${accItems}
+              ${upgrade}
+            </div>
+            ${c.build.tips.length ? `<div class="subh">Consejos</div><ul class="tips">${c.build.tips.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
+          </div>
+        </div>
+      </div>
+    </article>`;
+  }
+  function gearNums(i, isWeapon) {
+    const parts = isWeapon ? [`ATQ ${i.patk || 0}`, `MAG ${i.matk || 0}`] : [`DEF ${i.pdef || 0}`, `DEF M ${i.mdef || 0}`];
+    if (i.sanct) parts.push(`Santidad ${i.sanct}`);
+    if (i.hp) parts.push(`HP +${i.hp}`);
+    if (i.spd) parts.push(`Vel ${i.spd > 0 ? '+' : ''}${i.spd}`);
+    return parts.join(' · ');
+  }
+  function howTag(v) {
+    const kinds = [['Misión', 'misión'], ['Jefe', 'jefe'], ['Historia', 'historia']];
+    const hit = kinds.find(([prefix]) => v.how.startsWith(prefix));
+    return hit ? hit[1] : 'santuario';
+  }
+  function autoReason(c, v) {
+    const r = v.role === c.role ? `Comparte el rol de ${ROLE[c.role]} de ${c.name}.` : `${ROLE[v.role]} que ${ROLE_DESC[v.role]}.`;
+    const m = v.moves || {};
+    const stat = c.attack === 'Physical' ? 'Strength' : 'Magic';
+    return m[stat] ? `${r} ${m[stat]} de sus movimientos usan ${STAT_LONG[stat]}.` : r;
+  }
+
+  function visionsHTML(n) {
+    const roles = ['all', 'Sentinel', 'Breaker', 'Medic', 'Commando', 'Saboteur'];
+    return `<section aria-labelledby="vis-h">
+      <div class="sec-head"><div><h2 id="vis-h">Las 26 Visiones</h2>
+      <p>En gris, las que todavía no puedes conseguir en ${stageName(n)}. Abre una para ver su Resonancia, sus rangos de maestría y sus despertares.</p></div>
+      <div class="filters"><div class="seg" role="group" aria-label="Filtrar por rol">${roles.map((r) => `<button type="button" data-role="${r}" aria-pressed="${state.role === r}">${r === 'all' ? 'Todas' : ROLE[r]}</button>`).join('')}</div></div></div>
+      <div class="vgrid">${V.filter((v) => state.role === 'all' || v.role === state.role).sort((a, b) => a.ch - b.ch || a.name.localeCompare(b.name)).map((v) => `
+        <button type="button" class="vcard ${v.ch > n ? 'locked' : ''}" data-vision="${v.slug}">
+          <img src="${v.img}" alt="" loading="lazy" width="80" height="84"><b>${esc(v.name)}</b>${roleTag(v.role)}
+          <span class="small">${v.ch > n ? `Desde el ${chLabel(v.ch)}` : `Disponible · ${chLabel(v.ch)}`}</span>
+        </button>`).join('')}</div>
+    </section>`;
+  }
+  const visionLink = (v) => `<button class="btn-link" style="color:inherit;text-decoration:none;font-weight:600" type="button" data-vision="${v.slug}">${esc(v.name)}</button>`;
+
+  function openVision(slug) {
+    const v = V.find((x) => x.slug === slug);
+    const n = state.stage;
+    const cap = AWAKEN[n];
+    const dlg = $('#dlg');
+    const mr = v.mr.map((r) => `<tr><td class="num">${r.r}</td><td class="num">${fmt(r.mrp)}</td><td>${r.rewards.map((w) => `<b>${esc(w.name)}</b>${w.desc ? ` <span class="muted">${esc(w.desc)}</span>` : ''}`).join('<br>')}</td></tr>`).join('');
+    const tiers = v.awakening.map((t, i) => `<div class="tier ${i + 1 > cap ? 'locked' : ''}"><h4>Despertar ${i + 1}<span>${i ? MAGICITE[i + 1] : 'base, al equiparla'}</span></h4>
+      <ul class="list">${t.map((s) => `<li><span class="nm">${esc(s.name)}</span>${s.mp ? `<span class="lv">${s.mp} MP</span>` : ''}${(s.el || []).map((e) => elChip(e)).join('')}<span class="d">${esc(s.desc)}</span></li>`).join('')}</ul></div>`).join('');
+    const fits = C.filter((c) => c.role === v.role).map((c) => c.name);
+    dlg.innerHTML = `<div class="dlg-head">
+        <img src="${v.img}" alt="">
+        <div><div class="eyebrow">${v.origin ? esc(v.origin) : 'Final Fantasy Resonance'}</div><h2 id="dlg-title">${esc(v.name)}</h2></div>
+        <button class="close" type="button" aria-label="Cerrar" data-close>×</button>
+        <div class="wide">${roleTag(v.role)} <span class="small muted">${v.attack ? `ataque ${ATK[v.attack]}` : 'apoyo'} · ${esc(v.how)}</span></div>
+        <div class="wide small muted">${fits.length ? `Mismo rol que ${fits.join(', ')}.` : 'Ningún personaje comparte su rol.'} Movimientos: ${Object.entries(v.moves).map(([k, x]) => `${{ Strength: 'Fuerza', Magic: 'Magia', Sanctity: 'Santidad', Heals: 'curaciones' }[k]} ${x}`).join(' · ') || '—'}</div>
+      </div>
+      <div class="dlg-body">
+        ${v.resonance.map((r) => `<div class="reson"><b>Resonancia · ${esc(r.name)}</b>${r.hits ? ` <span class="lv">${r.hits} golpes</span>` : ''} <span class="muted">${esc(r.desc)}</span></div>`).join('')}
+        <div><h3>Despertares</h3><p class="small muted" style="margin:0 0 10px">En ${stageName(n)} puedes llegar al despertar ${cap}. Las habilidades de despertar solo funcionan con la visión equipada.</p><div class="tiers">${tiers}</div></div>
+        <div><h3>Rangos de maestría</h3><p class="small muted" style="margin:0 0 10px">Cada personaje gana su propio rango con cada visión. Lo aprendido por maestría se conserva al cambiar de visión (dentro de tu límite de AP).</p>
+        <table><thead><tr><th>MR</th><th>MRP total</th><th>Recompensa</th></tr></thead><tbody>${mr}</tbody></table></div>
+      </div>`;
+    dlg.showModal();
+  }
+
+  function renderSources() {
+    const s = D.sources;
+    $('#sources').innerHTML = `<h2>Fuentes y notas</h2>
+      <p>Los datos (visiones, habilidades, jefes, niveles, tiendas y cofres) vienen de la base de datos de <a href="https://meowdb.com/db/final-fantasy-resonance" rel="noopener">MeowDB</a>, revisada el ${esc(D.updated)}. Las builds combinan estas guías:</p>
+      <ul>${Object.values(s).map((x) => `<li><a href="${x.url}" rel="noopener">${esc(x.name)}</a></li>`).join('')}</ul>
+      <p>Los nombres de habilidades, objetos y visiones están en inglés, como en la base de datos. El equipo de cofres del capítulo 1 no está incluido; el resto se ubica en el primer capítulo en que lo vende una tienda o aparece en un cofre. Las recomendaciones son un punto de partida: cambia de visión cuando un jefe resista tus elementos.</p>
+      <p>Proyecto de fan sin relación con Square Enix. Final Fantasy Resonance y sus imágenes © Square Enix.</p>`;
+  }
+
+  function render() {
+    save();
+    renderRail();
+    const n = state.stage;
+    $('#app').innerHTML = briefHTML(n) + partyHTML(n) + visionsHTML(n);
+    $('#builds').innerHTML = buildsHTML(n);
+    // reflect manual swaps
+    party().forEach((s) => {
+      const want = state.swap[`${n}:${s}`];
+      if (want) document.querySelectorAll(`[data-swap="${s}"]`).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.v === want)));
+    });
+  }
+
+  document.addEventListener('click', (e) => {
+    const t = e.target.closest('button, [data-close]');
+    if (!t) return;
+    if (t.dataset.vision) return openVision(t.dataset.vision);
+    if (t.hasAttribute('data-close')) return $('#dlg').close();
+    if (t.dataset.pick) {
+      let p = party();
+      const s = t.dataset.pick;
+      if (p.includes(s)) p = p.filter((x) => x !== s);
+      else if (p.length < 4) p.push(s);
+      else { p.shift(); p.push(s); }
+      if (p.length) state.parties[state.stage] = p;
+      else delete state.parties[state.stage];
+      return render();
+    }
+    if (t.hasAttribute('data-reset')) {
+      delete state.parties[state.stage];
+      Object.keys(state.swap).filter((k) => k.startsWith(`${state.stage}:`)).forEach((k) => delete state.swap[k]);
+      return render();
+    }
+    if (t.dataset.swap) { state.swap[`${state.stage}:${t.dataset.swap}`] = t.dataset.v; return render(); }
+    if (t.dataset.role) { state.role = t.dataset.role; return render(); }
+  });
+  $('#dlg').addEventListener('click', (e) => { if (e.target.id === 'dlg') e.target.close(); });
+
+  fetch('data.json').then((r) => r.json()).then((data) => {
+    D = data; V = data.visions; C = data.characters; I = data.items;
+    load();
+    renderFacts();
+    renderSources();
+    render();
+  }).catch(() => { $('#app').innerHTML = '<p class="loading">No se pudieron cargar los datos. Recarga la página.</p>'; });
+})();
+</script>
+</body>
+</html>
