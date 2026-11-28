@@ -1,0 +1,111 @@
+{
+  "syncedAt": "2026-11-28T19:11:02.811Z",
+  "weekStart": "2026-11-23",
+  "name": "Andrés",
+  "job": "Explorador",
+  "level": 9,
+  "toNext": 4824,
+  "streak": 3,
+  "pet": {
+    "state": "pet",
+    "name": "Tizón",
+    "line": "Dragón de forja",
+    "stage": "Joven",
+    "level": 4,
+    "mood": "Radiante",
+    "bond": 375,
+    "floor": 250,
+    "next": 800,
+    "gift": "+6 % de daño por actividad",
+    "giftOn": false
+  },
+  "missions": [
+    {
+      "key": "steps",
+      "label": "Pasos",
+      "value": "24.128",
+      "pct": 0.67,
+      "tick": 0.857,
+      "status": "Atrasada",
+      "kind": "bad"
+    },
+    {
+      "key": "active",
+      "label": "Actividad",
+      "value": "155 min",
+      "pct": 1,
+      "tick": 0.857,
+      "status": "Cumplida",
+      "kind": "ok"
+    },
+    {
+      "key": "sleep",
+      "label": "Sueño",
+      "value": "7,0 h",
+      "pct": 0.927,
+      "tick": null,
+      "status": "Por debajo",
+      "kind": "bad"
+    },
+    {
+      "key": "heart",
+      "label": "Corazón",
+      "value": "67 lpm",
+      "pct": 1,
+      "tick": null,
+      "status": "Bajando",
+      "kind": "ok"
+    }
+  ],
+  "xp": {
+    "value": 576,
+    "next": 5400
+  },
+  "hp": 902,
+  "mp": 869,
+  "wins": 10,
+  "week": {
+    "steps": 24128,
+    "stepsGoal": 36000,
+    "activeMin": 155,
+    "activeGoal": 150,
+    "sleepH": 7,
+    "sleepGoal": 7.5,
+    "days": 6,
+    "recovery": false
+  },
+  "lastDay": {
+    "date": "2026-11-28",
+    "steps": 1211,
+    "sleepMin": 418,
+    "activeMin": 0,
+    "restingHr": 68
+  },
+  "boss": {
+    "name": "Lamento de las Tres",
+    "title": "Piso 3 de 4",
+    "act": "Cripta del Desvelo",
+    "hp": 419,
+    "maxHp": 1000,
+    "status": "combate"
+  },
+  "dungeon": {
+    "name": "Cripta del Desvelo",
+    "floor": 3,
+    "floors": 4
+  },
+  "age": {
+    "real": 31,
+    "phys": 35.5
+  },
+  "sage": {
+    "greeting": "Aventurero, a mitad de semana despertaste con fuerza: tres días seguidos en movimiento y ya cumpliste tus minutos activos. Pero los días quietos dieron aire al Lamento de las Tres, que aún resiste con 419 PV. Ha llegado la hora de rematarlo.",
+    "tip": {
+      "title": "Cardio suave, pulso sereno",
+      "action": "Reparte tus 150 minutos activos en 5 sesiones de 30 minutos de caminata rápida o bici suave, de lunes a viernes. Debes poder hablar, pero no cantar."
+    },
+    "mission": "Golpe final al Lamento: el sábado, tu día más quieto, haz una salida de 60 minutos caminando o en ruta suave por un lugar que te guste. Si a lo largo de las semanas notas que tu pulso en reposo sube de forma clara y sostenida, consulta con un profesional de la salud."
+  },
+  "chapter": "El Lamento de las Tres Horas",
+  "generatedAt": "2026-11-28T19:12:11.844Z"
+}

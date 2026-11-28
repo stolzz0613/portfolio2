@@ -139,26 +139,26 @@
       "model": "claude-opus-5-5"
     },
     "2026-11-23": {
-      "saludo": "Aventurero, el Lamento de las Tres aún conserva 748 PV, pero tu corazón ya late más tranquilo que la semana pasada (66,4 lpm frente a 67,7). Afila la constancia: este jefe cae con días regulares, no con hazañas sueltas.",
+      "saludo": "Aventurero, a mitad de semana despertaste con fuerza: tres días seguidos en movimiento y ya cumpliste tus minutos activos. Pero los días quietos dieron aire al Lamento de las Tres, que aún resiste con 419 PV. Ha llegado la hora de rematarlo.",
       "consejos": [
         {
-          "titulo": "Cardio suave para tu corazón",
-          "accion": "Haz 4 sesiones de 30-40 min de caminata rápida o bici a ritmo en que puedas hablar pero respires más rápido, por ejemplo lunes, miércoles, viernes y domingo. Así alcanzas los 150 min activos de la semana.",
-          "porque": "La FC en reposo es el factor que más años suma (+3,3), y esta semana bajaste a 112 min activos tras 219 la anterior. La actividad aeróbica regular ayuda a bajarla con el tiempo. Si notas que sube mucho y sin motivo, consúltalo con un profesional."
+          "titulo": "Cardio suave, pulso sereno",
+          "accion": "Reparte tus 150 minutos activos en 5 sesiones de 30 minutos de caminata rápida o bici suave, de lunes a viernes. Debes poder hablar, pero no cantar.",
+          "porque": "El pulso en reposo es el factor que más años te suma. Los días con minutos activos (25 al 27) fue cuando más bajó, y en los días sin actividad volvió a subir."
         },
         {
-          "titulo": "Ningún día bajo 4.000",
-          "accion": "Busca unos 5.200 pasos diarios (36.000 a la semana) y nunca bajes de 4.000. Añade dos paseos de 10 min, uno tras la comida y otro tras la cena.",
-          "porque": "Hubo días de 649 y 1.775 pasos frente a otros de casi 6.000. Esa irregularidad te dejó en 17.255 pasos en 5 días, y los pasos suman +2,3 años."
+          "titulo": "Ningún día bajo mínimos",
+          "accion": "Camina 10 minutos después de comida y cena todos los días, para no bajar nunca de 4000 pasos y acercarte a unos 5200 de media diaria (36000 en la semana).",
+          "porque": "Tus días quietos (23, 24 y 28) se quedaron entre unos 1200 y 2900 pasos y arrastraron tu total a 24128, por debajo de tu nivel habitual."
         },
         {
-          "titulo": "Hora fija de despertar",
-          "accion": "Levántate a la misma hora todos los días, con un margen de 30 min, y acuéstate 7 h 45 min antes para lograr 7,5 h de media. Apaga pantallas 30 min antes de dormir.",
-          "porque": "Tu sueño osciló entre 5,3 y 8,3 h (desviación casi 1 h), y esa irregularidad suma +0,8 años. Dormir con regularidad también resta fuerza al Lamento de las Tres."
+          "titulo": "Horario fijo de descanso",
+          "accion": "Elige una hora de acostarte y de levantarte y mantenla con un margen máximo de 30 minutos, también en fin de semana. Apaga pantallas 30 minutos antes para sumar unas 7,5 h por noche.",
+          "porque": "Tu sueño osciló entre 5,3 y 8,3 h. Esa irregularidad suma años, y la media de 6,96 h aún queda por debajo de la meta de 7,5 h."
         }
       ],
-      "mision": "Misión opcional «Paseo del Alba»: un día del fin de semana, haz una caminata de 45 min al aire libre por la mañana, poco después de despertar. Suma pasos, minutos activos y luz natural para anclar tu reloj de sueño.",
-      "generatedAt": "2026-11-27T20:23:11.385Z",
+      "mision": "Golpe final al Lamento: el sábado, tu día más quieto, haz una salida de 60 minutos caminando o en ruta suave por un lugar que te guste. Si a lo largo de las semanas notas que tu pulso en reposo sube de forma clara y sostenida, consulta con un profesional de la salud.",
+      "generatedAt": "2026-11-28T19:11:52.521Z",
       "model": "claude-opus-5-5"
     }
   }
