@@ -1,0 +1,111 @@
+{
+  "syncedAt": "2026-11-29T19:36:01.327Z",
+  "weekStart": "2026-11-23",
+  "name": "Andrés",
+  "job": "Explorador",
+  "level": 9,
+  "toNext": 4593,
+  "streak": 1,
+  "pet": {
+    "state": "pet",
+    "name": "Tizón",
+    "line": "Dragón de forja",
+    "stage": "Joven",
+    "level": 4,
+    "mood": "Radiante",
+    "bond": 390,
+    "floor": 250,
+    "next": 800,
+    "gift": "+6 % de daño por actividad",
+    "giftOn": false
+  },
+  "missions": [
+    {
+      "key": "steps",
+      "label": "Pasos",
+      "value": "31.769",
+      "pct": 0.882,
+      "tick": 1,
+      "status": "Un poco atrás",
+      "kind": "warn"
+    },
+    {
+      "key": "active",
+      "label": "Actividad",
+      "value": "220 min",
+      "pct": 1,
+      "tick": 1,
+      "status": "Cumplida",
+      "kind": "ok"
+    },
+    {
+      "key": "sleep",
+      "label": "Sueño",
+      "value": "7,2 h",
+      "pct": 0.959,
+      "tick": null,
+      "status": "Casi",
+      "kind": "warn"
+    },
+    {
+      "key": "heart",
+      "label": "Corazón",
+      "value": "67 lpm",
+      "pct": 1,
+      "tick": null,
+      "status": "Bajando",
+      "kind": "ok"
+    }
+  ],
+  "xp": {
+    "value": 807,
+    "next": 5400
+  },
+  "hp": 946,
+  "mp": 899,
+  "wins": 10,
+  "week": {
+    "steps": 31769,
+    "stepsGoal": 36000,
+    "activeMin": 220,
+    "activeGoal": 150,
+    "sleepH": 7.2,
+    "sleepGoal": 7.5,
+    "days": 7,
+    "recovery": false
+  },
+  "lastDay": {
+    "date": "2026-11-29",
+    "steps": 6397,
+    "sleepMin": 518,
+    "activeMin": 65,
+    "restingHr": 67
+  },
+  "boss": {
+    "name": "Reina del Desvelo",
+    "title": "Piso 4 de 4",
+    "act": "Cripta del Desvelo",
+    "hp": 1743,
+    "maxHp": 1800,
+    "status": "combate"
+  },
+  "dungeon": {
+    "name": "Cripta del Desvelo",
+    "floor": 4,
+    "floors": 4
+  },
+  "age": {
+    "real": 31,
+    "phys": 35
+  },
+  "sage": {
+    "greeting": "Saludos, aventurero. La Reina del Desvelo aún conserva 1743 de 1800 PV, pero tus noches ya son más largas que la semana pasada (de 6,7 a 7,2 h de media). Ahora toca golpearla con constancia.",
+    "tip": {
+      "title": "Corazón sereno, cardio suave",
+      "action": "Mantén tus minutos activos, pero repártelos mejor: haz 5 sesiones de unos 30 min de caminata rápida o bici suave, en la que puedas hablar sin ahogarte. Así sumas unos 150 min, tu meta semanal. Que nunca pasen dos días seguidos sin moverte."
+    },
+    "mission": "Misión opcional «La Lámpara Apagada»: durante 7 noches seguidas, deja las pantallas 30 min antes de tu hora fija de dormir y sustitúyelas por lectura o estiramientos suaves. Cada noche cumplida es un golpe certero contra la Reina del Desvelo."
+  },
+  "chapter": "El trono de relojes sin agujas",
+  "generatedAt": "2026-11-29T19:37:12.689Z"
+}
