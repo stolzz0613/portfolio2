@@ -160,6 +160,29 @@
       "mision": "Misión opcional «La Lámpara Apagada»: durante 7 noches seguidas, deja las pantallas 30 min antes de tu hora fija de dormir y sustitúyelas por lectura o estiramientos suaves. Cada noche cumplida es un golpe certero contra la Reina del Desvelo.",
       "generatedAt": "2026-11-29T19:36:51.272Z",
       "model": "claude-opus-5-5"
+    },
+    "2026-11-30": {
+      "saludo": "Saludos, aventurero. La semana apenas comienza y la Reina del Desvelo ya te arrebató una noche corta, pero conserva 1684 PV y su trono tiembla si duermes con disciplina.",
+      "consejos": [
+        {
+          "titulo": "Fortalece tu corazón guerrero",
+          "accion": "Haz 5 sesiones de 30 minutos de caminata rápida o bici suave (150 min en total), a un ritmo en el que puedas hablar pero no cantar. Repártelas, por ejemplo, de lunes a viernes.",
+          "porque": "Tu pulso en reposo es el factor que más años suma a tu edad fisiológica, y el ejercicio aeróbico regular es la mejor arma para bajarlo. Llevas 0 minutos activos este primer día, aunque la semana pasada hiciste 220. Si notas que tu pulso en reposo sigue subiendo semana tras semana, o aparecen mareos o palpitaciones, consulta a un profesional."
+        },
+        {
+          "titulo": "Cinco mil pasos diarios",
+          "accion": "Camina unos 5.000 pasos al día (35.000 en la semana). Suma un paseo de 20 minutos tras comer y usa las escaleras siempre que puedas.",
+          "porque": "Hoy registraste 1887 pasos, lejos del ritmo de unos 5.000 diarios que pide la meta. La semana pasada llegaste a 34.637, así que está a tu alcance."
+        },
+        {
+          "titulo": "Acuéstate a hora fija",
+          "accion": "Fija una hora para acostarte que te dé 7,5 h de sueño y respétala todos los días, también el fin de semana, con un margen de 30 minutos. Deja las pantallas 30 minutos antes.",
+          "porque": "Tu primera noche fue de solo 6 h, por debajo de tu media de 7,2 h y de la meta de 7,5 h. Además, la irregularidad de tu sueño suma años a tu edad fisiológica."
+        }
+      ],
+      "mision": "Misión del Centinela Nocturno: durante 5 noches seguidas, apaga la luz a la misma hora y duerme al menos 7,5 h. Cada noche cumplida es un golpe certero contra la Reina del Desvelo.",
+      "generatedAt": "2026-12-01T00:26:24.828Z",
+      "model": "claude-opus-5-5"
     }
   }
 }

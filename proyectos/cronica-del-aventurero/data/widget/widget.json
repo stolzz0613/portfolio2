@@ -1,91 +1,91 @@
 {
-  "syncedAt": "2026-11-29T19:36:01.327Z",
-  "weekStart": "2026-11-23",
+  "syncedAt": "2026-12-01T00:25:50.830Z",
+  "weekStart": "2026-11-30",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 4593,
+  "toNext": 4546,
   "streak": 1,
   "pet": {
     "state": "pet",
     "name": "Tizón",
     "line": "Dragón de forja",
     "stage": "Joven",
-    "level": 4,
-    "mood": "Radiante",
-    "bond": 390,
+    "level": 5,
+    "mood": "Tranquila",
+    "bond": 421,
     "floor": 250,
     "next": 800,
-    "gift": "+6 % de daño por actividad",
-    "giftOn": false
+    "gift": "+7,5 % de daño por actividad",
+    "giftOn": true
   },
   "missions": [
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "31.769",
-      "pct": 0.882,
-      "tick": 1,
-      "status": "Un poco atrás",
-      "kind": "warn"
+      "value": "1887",
+      "pct": 0.054,
+      "tick": 0.143,
+      "status": "Atrasada",
+      "kind": "bad"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "220 min",
-      "pct": 1,
-      "tick": 1,
-      "status": "Cumplida",
-      "kind": "ok"
+      "value": "0 min",
+      "pct": 0,
+      "tick": 0.143,
+      "status": "Atrasada",
+      "kind": "bad"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "7,2 h",
-      "pct": 0.959,
+      "value": "6,0 h",
+      "pct": 0.8,
       "tick": null,
-      "status": "Casi",
-      "kind": "warn"
+      "status": "Por debajo",
+      "kind": "bad"
     },
     {
       "key": "heart",
       "label": "Corazón",
-      "value": "67 lpm",
-      "pct": 1,
+      "value": "68 lpm",
+      "pct": 0.4,
       "tick": null,
-      "status": "Bajando",
-      "kind": "ok"
+      "status": "Sube un poco",
+      "kind": "warn"
     }
   ],
   "xp": {
-    "value": 807,
+    "value": 854,
     "next": 5400
   },
-  "hp": 946,
-  "mp": 899,
+  "hp": 392,
+  "mp": 749,
   "wins": 10,
   "week": {
-    "steps": 31769,
-    "stepsGoal": 36000,
-    "activeMin": 220,
+    "steps": 1887,
+    "stepsGoal": 35000,
+    "activeMin": 0,
     "activeGoal": 150,
-    "sleepH": 7.2,
+    "sleepH": 6,
     "sleepGoal": 7.5,
-    "days": 7,
+    "days": 1,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-11-29",
-    "steps": 6397,
-    "sleepMin": 518,
-    "activeMin": 65,
-    "restingHr": 67
+    "date": "2026-11-30",
+    "steps": 1887,
+    "sleepMin": 360,
+    "activeMin": 0,
+    "restingHr": 68
   },
   "boss": {
     "name": "Reina del Desvelo",
     "title": "Piso 4 de 4",
     "act": "Cripta del Desvelo",
-    "hp": 1743,
+    "hp": 1684,
     "maxHp": 1800,
     "status": "combate"
   },
@@ -96,16 +96,16 @@
   },
   "age": {
     "real": 31,
-    "phys": 35
+    "phys": 35.1
   },
   "sage": {
-    "greeting": "Saludos, aventurero. La Reina del Desvelo aún conserva 1743 de 1800 PV, pero tus noches ya son más largas que la semana pasada (de 6,7 a 7,2 h de media). Ahora toca golpearla con constancia.",
+    "greeting": "Saludos, aventurero. La semana apenas comienza y la Reina del Desvelo ya te arrebató una noche corta, pero conserva 1684 PV y su trono tiembla si duermes con disciplina.",
     "tip": {
-      "title": "Corazón sereno, cardio suave",
-      "action": "Mantén tus minutos activos, pero repártelos mejor: haz 5 sesiones de unos 30 min de caminata rápida o bici suave, en la que puedas hablar sin ahogarte. Así sumas unos 150 min, tu meta semanal. Que nunca pasen dos días seguidos sin moverte."
+      "title": "Fortalece tu corazón guerrero",
+      "action": "Haz 5 sesiones de 30 minutos de caminata rápida o bici suave (150 min en total), a un ritmo en el que puedas hablar pero no cantar. Repártelas, por ejemplo, de lunes a viernes."
     },
-    "mission": "Misión opcional «La Lámpara Apagada»: durante 7 noches seguidas, deja las pantallas 30 min antes de tu hora fija de dormir y sustitúyelas por lectura o estiramientos suaves. Cada noche cumplida es un golpe certero contra la Reina del Desvelo."
+    "mission": "Misión del Centinela Nocturno: durante 5 noches seguidas, apaga la luz a la misma hora y duerme al menos 7,5 h. Cada noche cumplida es un golpe certero contra la Reina del Desvelo."
   },
-  "chapter": "El trono de relojes sin agujas",
-  "generatedAt": "2026-11-29T19:37:12.689Z"
+  "chapter": "La Soberana de las Noches Cortas",
+  "generatedAt": "2026-12-01T00:26:56.012Z"
 }
