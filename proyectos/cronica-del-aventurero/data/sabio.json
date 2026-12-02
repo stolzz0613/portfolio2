@@ -162,26 +162,26 @@
       "model": "claude-opus-5-5"
     },
     "2026-11-30": {
-      "saludo": "Saludos, aventurero. La semana apenas comienza y la Reina del Desvelo ya te arrebató una noche corta, pero conserva 1684 PV y su trono tiembla si duermes con disciplina.",
+      "saludo": "Saludos, aventurero. La Reina del Desvelo aún conserva 1233 de 1800 PV, pero tu noche de 8.8 h le asestó un buen golpe. Ahora toca mantener el ritmo en lugar de alternar noches cortas y largas.",
       "consejos": [
         {
-          "titulo": "Fortalece tu corazón guerrero",
-          "accion": "Haz 5 sesiones de 30 minutos de caminata rápida o bici suave (150 min en total), a un ritmo en el que puedas hablar pero no cantar. Repártelas, por ejemplo, de lunes a viernes.",
-          "porque": "Tu pulso en reposo es el factor que más años suma a tu edad fisiológica, y el ejercicio aeróbico regular es la mejor arma para bajarlo. Llevas 0 minutos activos este primer día, aunque la semana pasada hiciste 220. Si notas que tu pulso en reposo sigue subiendo semana tras semana, o aparecen mareos o palpitaciones, consulta a un profesional."
+          "titulo": "Forja un corazón sereno",
+          "accion": "Haz 3 sesiones de unos 35 min de cardio suave (caminata rápida, bici o trote ligero) a un ritmo que te permita hablar, por ejemplo el miércoles, el viernes y el domingo. Con eso completarías los 102 min activos que te faltan para la meta de 150.",
+          "porque": "Tu FC en reposo es el factor que más suma a tu edad fisiológica (+3.1 años), y esta semana subió un poco respecto a la anterior (de 66.6 a 68). Si sigue subiendo de forma notable durante varias semanas, consúltalo con un profesional."
         },
         {
-          "titulo": "Cinco mil pasos diarios",
-          "accion": "Camina unos 5.000 pasos al día (35.000 en la semana). Suma un paseo de 20 minutos tras comer y usa las escaleras siempre que puedas.",
-          "porque": "Hoy registraste 1887 pasos, lejos del ritmo de unos 5.000 diarios que pide la meta. La semana pasada llegaste a 34.637, así que está a tu alcance."
+          "titulo": "Pasos diarios constantes",
+          "accion": "Camina unos 5300 pasos cada día durante los 5 días que quedan. Un paseo de 15 min después de comer y otro corto por la tarde suelen bastar para llegar.",
+          "porque": "Llevas 8594 de 35000 pasos, y el primer día te quedaste en 3224. Repartir los pasos de forma uniforme evita tener que recuperar mucho el fin de semana."
         },
         {
-          "titulo": "Acuéstate a hora fija",
-          "accion": "Fija una hora para acostarte que te dé 7,5 h de sueño y respétala todos los días, también el fin de semana, con un margen de 30 minutos. Deja las pantallas 30 minutos antes.",
-          "porque": "Tu primera noche fue de solo 6 h, por debajo de tu media de 7,2 h y de la meta de 7,5 h. Además, la irregularidad de tu sueño suma años a tu edad fisiológica."
+          "titulo": "Hora fija de dormir",
+          "accion": "Elige una hora para acostarte que te permita dormir 7.5 h y respétala cada noche con un margen de 30 min, también el fin de semana.",
+          "porque": "Tus noches oscilaron entre 6.0 h y 8.8 h, y la irregularidad del sueño te suma 0.6 años. Dormir de forma regular es lo que más daño hace a la Reina del Desvelo."
         }
       ],
-      "mision": "Misión del Centinela Nocturno: durante 5 noches seguidas, apaga la luz a la misma hora y duerme al menos 7,5 h. Cada noche cumplida es un golpe certero contra la Reina del Desvelo.",
-      "generatedAt": "2026-12-01T00:26:24.828Z",
+      "mision": "Misión opcional «El Ritual del Ocaso»: durante 5 noches, deja todas las pantallas 30 min antes de acostarte y dedica ese rato a leer o estirarte. Si lo cumplas, la Reina del Desvelo perderá su poder sobre tus noches.",
+      "generatedAt": "2026-12-02T09:32:12.339Z",
       "model": "claude-opus-5-5"
     }
   }
