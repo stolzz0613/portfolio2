@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T09:31:36.623Z",
+  "syncedAt": "2026-12-03T13:55:52.090Z",
   "weekStart": "2026-11-30",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 4358,
-  "streak": 1,
+  "toNext": 4209,
+  "streak": 0,
   "pet": {
     "state": "pet",
     "name": "Tizón",
@@ -13,7 +13,7 @@
     "stage": "Joven",
     "level": 5,
     "mood": "Radiante",
-    "bond": 496,
+    "bond": 453,
     "floor": 250,
     "next": 800,
     "gift": "+7,5 % de daño por actividad",
@@ -23,26 +23,26 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "8594",
-      "pct": 0.246,
-      "tick": 0.286,
+      "value": "18.789",
+      "pct": 0.537,
+      "tick": 0.571,
       "status": "Un poco atrás",
       "kind": "warn"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "48 min",
-      "pct": 0.32,
-      "tick": 0.286,
-      "status": "A buen ritmo",
-      "kind": "ok"
+      "value": "59 min",
+      "pct": 0.393,
+      "tick": 0.571,
+      "status": "Atrasada",
+      "kind": "bad"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "7,4 h",
-      "pct": 0.986,
+      "value": "7,1 h",
+      "pct": 0.944,
       "tick": null,
       "status": "Casi",
       "kind": "warn"
@@ -50,42 +50,42 @@
     {
       "key": "heart",
       "label": "Corazón",
-      "value": "68 lpm",
+      "value": "69 lpm",
       "pct": 0.4,
       "tick": null,
-      "status": "Sube un poco",
-      "kind": "warn"
+      "status": "Subiendo",
+      "kind": "bad"
     }
   ],
   "xp": {
-    "value": 1042,
+    "value": 1191,
     "next": 5400
   },
-  "hp": 947,
-  "mp": 923,
+  "hp": 856,
+  "mp": 884,
   "wins": 10,
   "week": {
-    "steps": 8594,
+    "steps": 18789,
     "stepsGoal": 35000,
-    "activeMin": 48,
+    "activeMin": 59,
     "activeGoal": 150,
-    "sleepH": 7.4,
+    "sleepH": 7.1,
     "sleepGoal": 7.5,
-    "days": 2,
+    "days": 4,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-01",
-    "steps": 5370,
-    "sleepMin": 527,
-    "activeMin": 48,
-    "restingHr": 68
+    "date": "2026-12-03",
+    "steps": 135,
+    "sleepMin": 371,
+    "activeMin": 0,
+    "restingHr": 70
   },
   "boss": {
     "name": "Reina del Desvelo",
     "title": "Piso 4 de 4",
     "act": "Cripta del Desvelo",
-    "hp": 1233,
+    "hp": 512,
     "maxHp": 1800,
     "status": "combate"
   },
@@ -96,16 +96,16 @@
   },
   "age": {
     "real": 31,
-    "phys": 35.3
+    "phys": 35.2
   },
   "sage": {
-    "greeting": "Saludos, aventurero. La Reina del Desvelo aún conserva 1233 de 1800 PV, pero tu noche de 8.8 h le asestó un buen golpe. Ahora toca mantener el ritmo en lugar de alternar noches cortas y largas.",
+    "greeting": "Saludos, aventurero. La Reina del Desvelo se tambalea con 512 PV, pero tus noches de 6 h y aquel día casi inmóvil de 135 pasos le dieron aire. Esta semana podemos rematarla.",
     "tip": {
-      "title": "Forja un corazón sereno",
-      "action": "Haz 3 sesiones de unos 35 min de cardio suave (caminata rápida, bici o trote ligero) a un ritmo que te permita hablar, por ejemplo el miércoles, el viernes y el domingo. Con eso completarías los 102 min activos que te faltan para la meta de 150."
+      "title": "Cardio suave para tu corazón",
+      "action": "Reparte los 150 min activos en 5 sesiones de 30 min (caminata rápida, bici o trote suave), por ejemplo de lunes a viernes, en lugar de concentrarlos en un solo día como el 1 de diciembre."
     },
-    "mission": "Misión opcional «El Ritual del Ocaso»: durante 5 noches, deja todas las pantallas 30 min antes de acostarte y dedica ese rato a leer o estirarte. Si lo cumplas, la Reina del Desvelo perderá su poder sobre tus noches."
+    "mission": "Golpe final a la Reina del Desvelo: consigue 5 noches de la semana acostándote dentro de tu ventana de 30 min y, en al menos 3 de ellas, da un paseo de 10 min después de cenar."
   },
-  "chapter": "La Vigilia ante el Trono del Desvelo",
-  "generatedAt": "2026-12-02T09:32:32.185Z"
+  "chapter": "El trono de las noches cortas",
+  "generatedAt": "2026-12-03T13:56:44.671Z"
 }
