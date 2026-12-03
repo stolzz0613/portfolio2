@@ -162,26 +162,26 @@
       "model": "claude-opus-5-5"
     },
     "2026-11-30": {
-      "saludo": "Saludos, aventurero. La Reina del Desvelo se tambalea con 512 PV, pero tus noches de 6 h y aquel día casi inmóvil de 135 pasos le dieron aire. Esta semana podemos rematarla.",
+      "saludo": "Aventurero, la Reina del Desvelo se tambalea con solo 324 PV, pero tu corazón en reposo late algo más rápido que la semana pasada. Afinemos la estrategia para darle el golpe final.",
       "consejos": [
         {
-          "titulo": "Cardio suave para tu corazón",
-          "accion": "Reparte los 150 min activos en 5 sesiones de 30 min (caminata rápida, bici o trote suave), por ejemplo de lunes a viernes, en lugar de concentrarlos en un solo día como el 1 de diciembre.",
-          "porque": "Tu FC en reposo es el factor que más suma a tu edad fisiológica (+3,1 años) y su media subió de 66,6 a 69,3 lpm respecto a la semana anterior. Si sigue subiendo varias semanas seguidas, consulta a un profesional de la salud."
+          "titulo": "Cardio suave para el corazón",
+          "accion": "Haz 5 sesiones de 30 minutos de actividad aeróbica moderada (caminar rápido, bici o trote suave), por ejemplo de lunes a viernes. Así cubres los 150 minutos de la meta semanal.",
+          "porque": "Tu FC en reposo es el factor que más suma a tu edad fisiológica (+3,1 años) y su media subió de 66,6 a 69,3 lpm respecto a la semana anterior. Si sigue subiendo varias semanas aunque estés activo, consulta a un profesional."
         },
         {
-          "titulo": "Un mínimo diario de pasos",
-          "accion": "Marca un suelo de 5.000 pasos cada día (unos 35.000 en la semana): un paseo de 20 min tras comer y otro al final de la tarde. En los días de trabajo sentado, levántate a caminar 5 min cada hora.",
-          "porque": "Tus días oscilaron entre 8.253 y solo 135 pasos. Con un mínimo diario constante alcanzas la meta sin necesidad de días heroicos."
+          "titulo": "5000 pasos cada día",
+          "accion": "Apunta a unos 5000 pasos diarios: añade un paseo de 15 minutos después de comer y otro corto por la tarde. Así llegarás a los 35000 sin depender de días sueltos.",
+          "porque": "Tus pasos fueron muy irregulares (de 851 a 8253 en un día) y los días de 0 minutos activos coincidieron con los de menos pasos. Tus pasos diarios suman +2,2 años a tu edad fisiológica."
         },
         {
-          "titulo": "Misma hora de dormir",
-          "accion": "Fija una hora de acostarte y respétala con un margen de 30 min todas las noches, apuntando a 7,5 h en la cama. Deja las pantallas 30 min antes.",
-          "porque": "Tu sueño varió entre 6,0 y 8,8 h (desviación de 1,11 h) y la media bajó a 7,08 h. La irregularidad también suma años a tu edad fisiológica."
+          "titulo": "Hora fija para acostarte",
+          "accion": "Elige una hora para acostarte que te permita dormir 7,5 h y mantenla todas las noches, con un margen de 30 minutos. Deja las pantallas 30 minutos antes.",
+          "porque": "Tu sueño osciló entre 6,0 y 8,8 h (desviación de casi 1 hora). Tu media de 7,3 h ya es buena; ahora falta regularidad para alcanzar las 7,5 h."
         }
       ],
-      "mision": "Golpe final a la Reina del Desvelo: consigue 5 noches de la semana acostándote dentro de tu ventana de 30 min y, en al menos 3 de ellas, da un paseo de 10 min después de cenar.",
-      "generatedAt": "2026-12-03T13:56:27.328Z",
+      "mision": "Misión opcional «El Destierro de la Reina»: encadena 5 noches seguidas acostándote a tu hora fija y durmiendo al menos 7 h. Si lo logras, la Reina del Desvelo caerá ante tu constancia.",
+      "generatedAt": "2026-12-03T17:08:50.214Z",
       "model": "claude-opus-5-5"
     }
   }

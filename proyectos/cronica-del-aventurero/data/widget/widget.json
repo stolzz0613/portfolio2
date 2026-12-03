@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T13:55:52.090Z",
+  "syncedAt": "2026-12-03T17:07:40.005Z",
   "weekStart": "2026-11-30",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 4209,
-  "streak": 0,
+  "toNext": 4088,
+  "streak": 2,
   "pet": {
     "state": "pet",
     "name": "Tizón",
@@ -13,7 +13,7 @@
     "stage": "Joven",
     "level": 5,
     "mood": "Radiante",
-    "bond": 453,
+    "bond": 499,
     "floor": 250,
     "next": 800,
     "gift": "+7,5 % de daño por actividad",
@@ -23,8 +23,8 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "18.789",
-      "pct": 0.537,
+      "value": "19.505",
+      "pct": 0.557,
       "tick": 0.571,
       "status": "Un poco atrás",
       "kind": "warn"
@@ -32,17 +32,17 @@
     {
       "key": "active",
       "label": "Actividad",
-      "value": "59 min",
-      "pct": 0.393,
+      "value": "103 min",
+      "pct": 0.687,
       "tick": 0.571,
-      "status": "Atrasada",
-      "kind": "bad"
+      "status": "A buen ritmo",
+      "kind": "ok"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "7,1 h",
-      "pct": 0.944,
+      "value": "7,3 h",
+      "pct": 0.976,
       "tick": null,
       "status": "Casi",
       "kind": "warn"
@@ -58,26 +58,26 @@
     }
   ],
   "xp": {
-    "value": 1191,
+    "value": 1312,
     "next": 5400
   },
-  "hp": 856,
-  "mp": 884,
+  "hp": 983,
+  "mp": 914,
   "wins": 10,
   "week": {
-    "steps": 18789,
+    "steps": 19505,
     "stepsGoal": 35000,
-    "activeMin": 59,
+    "activeMin": 103,
     "activeGoal": 150,
-    "sleepH": 7.1,
+    "sleepH": 7.3,
     "sleepGoal": 7.5,
     "days": 4,
     "recovery": false
   },
   "lastDay": {
     "date": "2026-12-03",
-    "steps": 135,
-    "sleepMin": 371,
+    "steps": 851,
+    "sleepMin": 429,
     "activeMin": 0,
     "restingHr": 70
   },
@@ -85,7 +85,7 @@
     "name": "Reina del Desvelo",
     "title": "Piso 4 de 4",
     "act": "Cripta del Desvelo",
-    "hp": 512,
+    "hp": 324,
     "maxHp": 1800,
     "status": "combate"
   },
@@ -96,16 +96,16 @@
   },
   "age": {
     "real": 31,
-    "phys": 35.2
+    "phys": 35
   },
   "sage": {
-    "greeting": "Saludos, aventurero. La Reina del Desvelo se tambalea con 512 PV, pero tus noches de 6 h y aquel día casi inmóvil de 135 pasos le dieron aire. Esta semana podemos rematarla.",
+    "greeting": "Aventurero, la Reina del Desvelo se tambalea con solo 324 PV, pero tu corazón en reposo late algo más rápido que la semana pasada. Afinemos la estrategia para darle el golpe final.",
     "tip": {
-      "title": "Cardio suave para tu corazón",
-      "action": "Reparte los 150 min activos en 5 sesiones de 30 min (caminata rápida, bici o trote suave), por ejemplo de lunes a viernes, en lugar de concentrarlos en un solo día como el 1 de diciembre."
+      "title": "Cardio suave para el corazón",
+      "action": "Haz 5 sesiones de 30 minutos de actividad aeróbica moderada (caminar rápido, bici o trote suave), por ejemplo de lunes a viernes. Así cubres los 150 minutos de la meta semanal."
     },
-    "mission": "Golpe final a la Reina del Desvelo: consigue 5 noches de la semana acostándote dentro de tu ventana de 30 min y, en al menos 3 de ellas, da un paseo de 10 min después de cenar."
+    "mission": "Misión opcional «El Destierro de la Reina»: encadena 5 noches seguidas acostándote a tu hora fija y durmiendo al menos 7 h. Si lo logras, la Reina del Desvelo caerá ante tu constancia."
   },
-  "chapter": "El trono de las noches cortas",
-  "generatedAt": "2026-12-03T13:56:44.671Z"
+  "chapter": "El Trono de las Noches Cortas",
+  "generatedAt": "2026-12-03T17:09:07.093Z"
 }
