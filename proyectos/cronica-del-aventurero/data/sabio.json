@@ -162,26 +162,26 @@
       "model": "claude-opus-5-5"
     },
     "2026-11-30": {
-      "saludo": "Bien hecho, aventurero: la Rata de Tumba ya no roerá lo que dejaste a medias. Pero el Sabio ve que tu corazón late algo más deprisa en reposo que la semana pasada, y ahí está tu próxima batalla.",
+      "saludo": "La Rata de Tumba ha caído, aventurero: ya no roerá lo que dejaste a medias. Aun así, tu corazón late algo más deprisa en reposo que la semana pasada, y ahí pondremos el ojo.",
       "consejos": [
         {
           "titulo": "Calma el tambor interior",
-          "accion": "Reparte tus 150 min activos en 5 sesiones de 30 min de esfuerzo moderado, como caminar a paso vivo o pedalear suave. Mira tu FC en reposo cada mañana. Si sigue subiendo dos semanas seguidas, consulta a un profesional.",
-          "porque": "La FC en reposo es el factor que más años te suma a la edad fisiológica (+3,1). Además, su media subió de 66,6 a 69,6 lpm respecto a la semana anterior."
+          "accion": "Haz 3 sesiones de 30-40 min de cardio suave (caminar rápido, bici o trote ligero) a un ritmo que te permita conversar. Así sumarás unos 100-120 de tus 150 min activos. Evita la cafeína a partir de media tarde.",
+          "porque": "Tu FC en reposo es el factor que más años suma (+3,0) y su media subió de 66,6 a 69,7 lpm en una semana. Si sigue subiendo varias semanas o notas mareos, palpitaciones o cansancio raro, consulta a un profesional."
         },
         {
-          "titulo": "Ningún día en cero",
-          "accion": "Camina al menos 5.000 pasos cada día para llegar a 35.000 en la semana. En los días flojos, añade dos paseos de 10 min, uno tras la comida y otro tras la cena.",
-          "porque": "Los días 30/11 (3.224 pasos) y 04/12 (1.186 pasos, 0 min activos) hundieron tu total, que se quedó en 26.627 pasos frente a los 34.637 de la semana anterior."
+          "titulo": "Ningún día bajo mínimos",
+          "accion": "Camina al menos 5.000 pasos cada día para llegar a los 35.000 semanales. Los días que vayas por debajo de 4.000 a media tarde, da un paseo de 20 min después de comer o cenar.",
+          "porque": "Tuviste días de 7.000-8.000 pasos, pero el 30/11 (3.224) y el 05/12 (2.323) te hundieron la media. Los pasos suman +2,2 años a tu edad fisiológica."
         },
         {
-          "titulo": "Duerme al mismo compás",
-          "accion": "Fija una hora de acostarte y respétala con un margen de 30 min todas las noches, también el fin de semana, buscando 7,5 h de media. Apaga pantallas 30 min antes.",
-          "porque": "Tu media de 7,55 h es buena, pero oscilaste entre 6,0 y 8,8 h, una desviación de 1 h. Esa irregularidad suma años a tu edad fisiológica."
+          "titulo": "Mismo reloj, cada noche",
+          "accion": "Fija una hora de acostarte y respétala con un margen de ±30 min todos los días, incluido el fin de semana, buscando dormir unas 7,5 h.",
+          "porque": "Tu media fue buena (7,61 h), pero dormiste entre 6,0 h y 8,8 h según el día, con una oscilación de casi 1 h. Esa irregularidad suma años en tu cuenta."
         }
       ],
-      "mision": "Misión opcional «Racha del Centinela»: durante 7 días seguidos haz al menos 20 min activos al día, aunque sea un paseo enérgico. Si no rompes la racha, ningún jefe hallará restos que roer.",
-      "generatedAt": "2026-12-04T20:01:26.099Z",
+      "mision": "Misión del Guardián Constante: que ningún día de la semana termine con 0 min activos. Basta con 10 min de caminata o estiramientos en los días flojos para no dejar huecos que otra rata pueda roer.",
+      "generatedAt": "2026-12-05T19:36:10.531Z",
       "model": "claude-opus-5-5"
     }
   }
