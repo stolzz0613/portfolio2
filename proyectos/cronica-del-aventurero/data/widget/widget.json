@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2026-12-05T19:35:30.937Z",
+  "syncedAt": "2026-12-06T19:32:34.337Z",
   "weekStart": "2026-11-30",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 3799,
+  "toNext": 3744,
   "streak": 0,
   "pet": {
     "state": "pet",
@@ -13,7 +13,7 @@
     "stage": "Joven",
     "level": 6,
     "mood": "Radiante",
-    "bond": 524,
+    "bond": 523,
     "floor": 250,
     "next": 800,
     "gift": "+9 % de daño por actividad",
@@ -23,25 +23,25 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "32.264",
-      "pct": 0.922,
-      "tick": 0.857,
-      "status": "A buen ritmo",
-      "kind": "ok"
+      "value": "34.074",
+      "pct": 0.974,
+      "tick": 1,
+      "status": "Un poco atrás",
+      "kind": "warn"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "159 min",
+      "value": "165 min",
       "pct": 1,
-      "tick": 0.857,
+      "tick": 1,
       "status": "Cumplida",
       "kind": "ok"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "7,6 h",
+      "value": "7,9 h",
       "pct": 1,
       "tick": null,
       "status": "Cumplida",
@@ -58,34 +58,34 @@
     }
   ],
   "xp": {
-    "value": 1601,
+    "value": 1656,
     "next": 5400
   },
-  "hp": 999,
-  "mp": 950,
+  "hp": 990,
+  "mp": 991,
   "wins": 11,
   "week": {
-    "steps": 32264,
+    "steps": 34074,
     "stepsGoal": 35000,
-    "activeMin": 159,
+    "activeMin": 165,
     "activeGoal": 150,
-    "sleepH": 7.6,
+    "sleepH": 7.9,
     "sleepGoal": 7.5,
-    "days": 6,
+    "days": 7,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-05",
-    "steps": 2323,
-    "sleepMin": 472,
-    "activeMin": 10,
+    "date": "2026-12-06",
+    "steps": 870,
+    "sleepMin": 594,
+    "activeMin": 6,
     "restingHr": 70
   },
   "boss": {
     "name": "Rata de Tumba",
     "title": "Piso 1 de 4",
     "act": "Catacumbas del Sendero Roto",
-    "hp": 190,
+    "hp": 42,
     "maxHp": 650,
     "status": "derrotado"
   },
@@ -96,16 +96,16 @@
   },
   "age": {
     "real": 31,
-    "phys": 35.5
+    "phys": 35.6
   },
   "sage": {
-    "greeting": "La Rata de Tumba ha caído, aventurero: ya no roerá lo que dejaste a medias. Aun así, tu corazón late algo más deprisa en reposo que la semana pasada, y ahí pondremos el ojo.",
+    "greeting": "Aventurero, la Rata de Tumba ya no roe tus planes: la derrotaste con 34.074 pasos y 165 minutos activos. Pero el Sabio ve que tu fuerza se apagó tras el jueves; esta semana toca mantener el paso hasta el final.",
     "tip": {
-      "title": "Calma el tambor interior",
-      "action": "Haz 3 sesiones de 30-40 min de cardio suave (caminar rápido, bici o trote ligero) a un ritmo que te permita conversar. Así sumarás unos 100-120 de tus 150 min activos. Evita la cafeína a partir de media tarde."
+      "title": "Calma tu corazón en reposo",
+      "action": "Reparte los 150 min activos en 5 sesiones de 30 min de caminata rápida o bici suave, en las que puedas hablar pero no cantar, de lunes a viernes. Mide tu FC en reposo cada mañana al despertar, antes de levantarte. Si sigue subiendo durante varias semanas, consulta a un profesional."
     },
-    "mission": "Misión del Guardián Constante: que ningún día de la semana termine con 0 min activos. Basta con 10 min de caminata o estiramientos en los días flojos para no dejar huecos que otra rata pueda roer."
+    "mission": "Misión del Guardián Constante: completa 7 días seguidos con al menos 3.500 pasos y acostándote a tu hora fija. Si lo logras, el domingo regálate un paseo largo de 45 min por un lugar que te guste."
   },
   "chapter": "La caída de la Reina del Desvelo",
-  "generatedAt": "2026-12-05T19:36:33.741Z"
+  "generatedAt": "2026-12-06T19:33:43.353Z"
 }

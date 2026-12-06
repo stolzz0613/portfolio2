@@ -162,26 +162,26 @@
       "model": "claude-opus-5-5"
     },
     "2026-11-30": {
-      "saludo": "La Rata de Tumba ha caído, aventurero: ya no roerá lo que dejaste a medias. Aun así, tu corazón late algo más deprisa en reposo que la semana pasada, y ahí pondremos el ojo.",
+      "saludo": "Aventurero, la Rata de Tumba ya no roe tus planes: la derrotaste con 34.074 pasos y 165 minutos activos. Pero el Sabio ve que tu fuerza se apagó tras el jueves; esta semana toca mantener el paso hasta el final.",
       "consejos": [
         {
-          "titulo": "Calma el tambor interior",
-          "accion": "Haz 3 sesiones de 30-40 min de cardio suave (caminar rápido, bici o trote ligero) a un ritmo que te permita conversar. Así sumarás unos 100-120 de tus 150 min activos. Evita la cafeína a partir de media tarde.",
-          "porque": "Tu FC en reposo es el factor que más años suma (+3,0) y su media subió de 66,6 a 69,7 lpm en una semana. Si sigue subiendo varias semanas o notas mareos, palpitaciones o cansancio raro, consulta a un profesional."
+          "titulo": "Calma tu corazón en reposo",
+          "accion": "Reparte los 150 min activos en 5 sesiones de 30 min de caminata rápida o bici suave, en las que puedas hablar pero no cantar, de lunes a viernes. Mide tu FC en reposo cada mañana al despertar, antes de levantarte. Si sigue subiendo durante varias semanas, consulta a un profesional.",
+          "porque": "Tu FC en reposo es el factor que más años suma a tu edad fisiológica (+3,0) y su media subió de 66,6 a 69,7 lpm respecto a la semana anterior, mientras tus minutos activos bajaron de 220 a 165."
         },
         {
-          "titulo": "Ningún día bajo mínimos",
-          "accion": "Camina al menos 5.000 pasos cada día para llegar a los 35.000 semanales. Los días que vayas por debajo de 4.000 a media tarde, da un paseo de 20 min después de comer o cenar.",
-          "porque": "Tuviste días de 7.000-8.000 pasos, pero el 30/11 (3.224) y el 05/12 (2.323) te hundieron la media. Los pasos suman +2,2 años a tu edad fisiológica."
+          "titulo": "Que el fin de semana cuente",
+          "accion": "Apunta a unos 5.000 pasos diarios, sin bajar de 3.500 ningún día. El sábado y el domingo, añade un paseo de 30-40 min por la mañana para que no se te escape la meta de 35.000.",
+          "porque": "De martes a jueves superaste los 6.700 pasos al día, pero el domingo te quedaste en 870 y el sábado en 3.263. Ese bajón final te dejó a solo 926 pasos de la meta."
         },
         {
-          "titulo": "Mismo reloj, cada noche",
-          "accion": "Fija una hora de acostarte y respétala con un margen de ±30 min todos los días, incluido el fin de semana, buscando dormir unas 7,5 h.",
-          "porque": "Tu media fue buena (7,61 h), pero dormiste entre 6,0 h y 8,8 h según el día, con una oscilación de casi 1 h. Esa irregularidad suma años en tu cuenta."
+          "titulo": "Sueño a hora fija",
+          "accion": "Elige una hora de acostarte y una de levantarte, y mantenlas los 7 días con un margen de 30 min, incluido el fin de semana. Apunta a unas 7,5 h por noche, sin bajar de 7 ni pasar de 8,5.",
+          "porque": "Tu media fue buena (7,93 h), pero dormiste desde 6,0 h el lunes hasta 9,9 h el domingo, con una desviación de 1,17 h. Esa irregularidad suma +0,5 años."
         }
       ],
-      "mision": "Misión del Guardián Constante: que ningún día de la semana termine con 0 min activos. Basta con 10 min de caminata o estiramientos en los días flojos para no dejar huecos que otra rata pueda roer.",
-      "generatedAt": "2026-12-05T19:36:10.531Z",
+      "mision": "Misión del Guardián Constante: completa 7 días seguidos con al menos 3.500 pasos y acostándote a tu hora fija. Si lo logras, el domingo regálate un paseo largo de 45 min por un lugar que te guste.",
+      "generatedAt": "2026-12-06T19:33:21.951Z",
       "model": "claude-opus-5-5"
     }
   }
