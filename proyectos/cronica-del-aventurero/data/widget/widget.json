@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-08T00:50:55.753Z",
+  "syncedAt": "2026-12-08T22:40:58.625Z",
   "weekStart": "2026-12-07",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 3500,
-  "streak": 1,
+  "toNext": 3164,
+  "streak": 2,
   "pet": {
     "state": "pet",
     "name": "Tizón",
@@ -13,7 +13,7 @@
     "stage": "Joven",
     "level": 7,
     "mood": "Radiante",
-    "bond": 639,
+    "bond": 664,
     "floor": 250,
     "next": 800,
     "gift": "+10,5 % de daño por actividad",
@@ -23,26 +23,26 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "5754",
-      "pct": 0.158,
-      "tick": 0.143,
+      "value": "21.111",
+      "pct": 0.578,
+      "tick": 0.286,
       "status": "A buen ritmo",
       "kind": "ok"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "67 min",
-      "pct": 0.447,
-      "tick": 0.143,
-      "status": "A buen ritmo",
+      "value": "158 min",
+      "pct": 1,
+      "tick": 0.286,
+      "status": "Cumplida",
       "kind": "ok"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "5,8 h",
-      "pct": 0.778,
+      "value": "6,3 h",
+      "pct": 0.834,
       "tick": null,
       "status": "Por debajo",
       "kind": "bad"
@@ -50,62 +50,62 @@
     {
       "key": "heart",
       "label": "Corazón",
-      "value": "71 lpm",
+      "value": "72 lpm",
       "pct": 0.4,
       "tick": null,
-      "status": "Sube un poco",
-      "kind": "warn"
+      "status": "Subiendo",
+      "kind": "bad"
     }
   ],
   "xp": {
-    "value": 1900,
+    "value": 2236,
     "next": 5400
   },
-  "hp": 925,
-  "mp": 728,
+  "hp": 944,
+  "mp": 782,
   "wins": 11,
   "week": {
-    "steps": 5754,
+    "steps": 21111,
     "stepsGoal": 36500,
-    "activeMin": 67,
+    "activeMin": 158,
     "activeGoal": 150,
-    "sleepH": 5.8,
+    "sleepH": 6.3,
     "sleepGoal": 7.5,
-    "days": 1,
+    "days": 2,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-07",
-    "steps": 5754,
-    "sleepMin": 350,
-    "activeMin": 67,
-    "restingHr": 71
+    "date": "2026-12-08",
+    "steps": 14486,
+    "sleepMin": 401,
+    "activeMin": 91,
+    "restingHr": 73
   },
   "boss": {
-    "name": "Bandido de Osario",
-    "title": "Piso 2 de 4",
+    "name": "Perro de Hueso",
+    "title": "Piso 3 de 4",
     "act": "Catacumbas del Sendero Roto",
-    "hp": 339,
-    "maxHp": 850,
+    "hp": 741,
+    "maxHp": 1050,
     "status": "combate"
   },
   "dungeon": {
     "name": "Catacumbas del Sendero Roto",
-    "floor": 2,
+    "floor": 3,
     "floors": 4
   },
   "age": {
     "real": 31,
-    "phys": 35.3
+    "phys": 34.7
   },
   "sage": {
-    "greeting": "Aventurero, el Bandido de Osario ya tambalea con 339 PV, pero cobra peaje a quien se detiene. Tu primer día fue activo, aunque dormiste poco; equilibra ambos y caerá.",
+    "greeting": "Aventurero, en solo dos días ya has dado 21.111 pasos y superado tus 150 minutos activos; el Perro de Hueso aún conserva 741 PV. Pero tus noches han sido cortas, y un guerrero sin descanso pierde fuerza en la batalla.",
     "tip": {
-      "title": "Calma el corazón andante",
-      "action": "Haz 4 sesiones de 30 minutos de cardio suave (caminar rápido, bici tranquila o nadar) a un ritmo que te permita hablar. Con eso, más lo que ya llevas, cubres de sobra los 150 minutos activos semanales."
+      "title": "Recupera tus noches",
+      "action": "Durante las próximas 5 noches, acuéstate 45 minutos antes y despiértate siempre a la misma hora, buscando dormir 7,5 h cada noche. Apaga las pantallas 30 minutos antes de acostarte."
     },
-    "mission": "Peaje del Bandido: durante 5 días, cada vez que pases más de una hora sentado, levántate y camina 3 minutos. Anota en tu diario cuántas veces lo lograste."
+    "mission": "Misión del Centinela Nocturno: durante 5 noches seguidas, deja el móvil fuera del dormitorio y anota a qué hora te acostaste y a qué hora te despertaste. Si lo cumples, el Perro de Hueso perderá su olfato sobre ti."
   },
-  "chapter": "El Peaje del Osario",
-  "generatedAt": "2026-12-08T00:52:08.517Z"
+  "chapter": "El Perro de Hueso y las Vigilias Cortas",
+  "generatedAt": "2026-12-08T22:49:32.243Z"
 }
