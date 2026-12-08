@@ -336,6 +336,14 @@
       "status": "derrotado",
       "createdAt": 1796585620829,
       "model": "claude-opus-5-5"
+    },
+    "2026-12-07": {
+      "titulo": "El Peaje del Osario",
+      "texto": "Dejada atrás la Rata de Tumba, Andrés descendió al segundo piso de las Catacumbas del Sendero Roto, donde los huesos de antiguos viajeros se apilan en muros torcidos. Allí, entre arcos de calaveras, lo aguardaba el Bandido de Osario, un salteador espectral que cobra peaje a todo aquel que se detiene. Su ley es simple: quien deja de avanzar, paga con su propia fuerza.\n\nEl lunes, el Explorador de nivel 9 no le concedió tregua. Con Tizón batiendo las alas a su lado y escupiendo brasas contra la penumbra, Andrés desató la Furia y cargó con una Embestida que hizo crujir los osarios. Fue una jornada de algo más de una hora de combate encendido, y el Bandido retrocedió entre maldiciones, perdiendo más de quinientos puntos de vida en un solo asalto.\n\nPero el Sendero Roto tiene su precio. Aquella jornada, la marcha apenas alcanzó una fracción de las leguas que el aventurero suele recorrer, y la vigilia pesó sobre sus párpados: menos de seis horas de descanso del guerrero, lejos del reposo que sus fuerzas reclaman. El Bandido lo notó. Desde las sombras, contó cada paso que Andrés no dio, cada hora de sueño que le faltó, como monedas para su bolsa.\n\nAhora el salteador aguarda con trescientos treinta y nueve puntos de vida, herido pero astuto, acechando el momento en que el héroe se detenga. Tizón gruñe, las brasas aún vivas en su garganta. La semana no ha terminado, y en la oscuridad del osario resuena una pregunta: ¿seguirá Andrés en marcha, o pagará el peaje?",
+      "resumen": "Andrés, Explorador de nivel 9, bajó al piso 2 de 4 de las Catacumbas del Sendero Roto y el lunes, con Furia, Embestida y el fuego de Tizón, infligió 509 de daño al Bandido de Osario, que resiste con 339 PV mientras el héroe acusa poca marcha y escaso sueño.",
+      "status": "combate",
+      "createdAt": 1796691125869,
+      "model": "claude-opus-5-5"
     }
   }
 }

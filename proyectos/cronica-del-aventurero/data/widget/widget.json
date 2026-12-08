@@ -1,111 +1,111 @@
 {
-  "syncedAt": "2026-12-06T19:32:34.337Z",
-  "weekStart": "2026-11-30",
+  "syncedAt": "2026-12-08T00:50:55.753Z",
+  "weekStart": "2026-12-07",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 3744,
-  "streak": 0,
+  "toNext": 3500,
+  "streak": 1,
   "pet": {
     "state": "pet",
     "name": "Tizón",
     "line": "Dragón de forja",
     "stage": "Joven",
-    "level": 6,
+    "level": 7,
     "mood": "Radiante",
-    "bond": 523,
+    "bond": 639,
     "floor": 250,
     "next": 800,
-    "gift": "+9 % de daño por actividad",
-    "giftOn": true
+    "gift": "+10,5 % de daño por actividad",
+    "giftOn": false
   },
   "missions": [
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "34.074",
-      "pct": 0.974,
-      "tick": 1,
-      "status": "Un poco atrás",
-      "kind": "warn"
+      "value": "5754",
+      "pct": 0.158,
+      "tick": 0.143,
+      "status": "A buen ritmo",
+      "kind": "ok"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "165 min",
-      "pct": 1,
-      "tick": 1,
-      "status": "Cumplida",
+      "value": "67 min",
+      "pct": 0.447,
+      "tick": 0.143,
+      "status": "A buen ritmo",
       "kind": "ok"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "7,9 h",
-      "pct": 1,
+      "value": "5,8 h",
+      "pct": 0.778,
       "tick": null,
-      "status": "Cumplida",
-      "kind": "ok"
+      "status": "Por debajo",
+      "kind": "bad"
     },
     {
       "key": "heart",
       "label": "Corazón",
-      "value": "70 lpm",
+      "value": "71 lpm",
       "pct": 0.4,
       "tick": null,
-      "status": "Subiendo",
-      "kind": "bad"
+      "status": "Sube un poco",
+      "kind": "warn"
     }
   ],
   "xp": {
-    "value": 1656,
+    "value": 1900,
     "next": 5400
   },
-  "hp": 990,
-  "mp": 991,
+  "hp": 925,
+  "mp": 728,
   "wins": 11,
   "week": {
-    "steps": 34074,
-    "stepsGoal": 35000,
-    "activeMin": 165,
+    "steps": 5754,
+    "stepsGoal": 36500,
+    "activeMin": 67,
     "activeGoal": 150,
-    "sleepH": 7.9,
+    "sleepH": 5.8,
     "sleepGoal": 7.5,
-    "days": 7,
+    "days": 1,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-06",
-    "steps": 870,
-    "sleepMin": 594,
-    "activeMin": 6,
-    "restingHr": 70
+    "date": "2026-12-07",
+    "steps": 5754,
+    "sleepMin": 350,
+    "activeMin": 67,
+    "restingHr": 71
   },
   "boss": {
-    "name": "Rata de Tumba",
-    "title": "Piso 1 de 4",
+    "name": "Bandido de Osario",
+    "title": "Piso 2 de 4",
     "act": "Catacumbas del Sendero Roto",
-    "hp": 42,
-    "maxHp": 650,
-    "status": "derrotado"
+    "hp": 339,
+    "maxHp": 850,
+    "status": "combate"
   },
   "dungeon": {
     "name": "Catacumbas del Sendero Roto",
-    "floor": 1,
+    "floor": 2,
     "floors": 4
   },
   "age": {
     "real": 31,
-    "phys": 35.6
+    "phys": 35.3
   },
   "sage": {
-    "greeting": "Aventurero, la Rata de Tumba ya no roe tus planes: la derrotaste con 34.074 pasos y 165 minutos activos. Pero el Sabio ve que tu fuerza se apagó tras el jueves; esta semana toca mantener el paso hasta el final.",
+    "greeting": "Aventurero, el Bandido de Osario ya tambalea con 339 PV, pero cobra peaje a quien se detiene. Tu primer día fue activo, aunque dormiste poco; equilibra ambos y caerá.",
     "tip": {
-      "title": "Calma tu corazón en reposo",
-      "action": "Reparte los 150 min activos en 5 sesiones de 30 min de caminata rápida o bici suave, en las que puedas hablar pero no cantar, de lunes a viernes. Mide tu FC en reposo cada mañana al despertar, antes de levantarte. Si sigue subiendo durante varias semanas, consulta a un profesional."
+      "title": "Calma el corazón andante",
+      "action": "Haz 4 sesiones de 30 minutos de cardio suave (caminar rápido, bici tranquila o nadar) a un ritmo que te permita hablar. Con eso, más lo que ya llevas, cubres de sobra los 150 minutos activos semanales."
     },
-    "mission": "Misión del Guardián Constante: completa 7 días seguidos con al menos 3.500 pasos y acostándote a tu hora fija. Si lo logras, el domingo regálate un paseo largo de 45 min por un lugar que te guste."
+    "mission": "Peaje del Bandido: durante 5 días, cada vez que pases más de una hora sentado, levántate y camina 3 minutos. Anota en tu diario cuántas veces lo lograste."
   },
-  "chapter": "La caída de la Reina del Desvelo",
-  "generatedAt": "2026-12-06T19:33:43.353Z"
+  "chapter": "El Peaje del Osario",
+  "generatedAt": "2026-12-08T00:52:08.517Z"
 }
