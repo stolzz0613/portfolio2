@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2026-12-08T22:40:58.625Z",
+  "syncedAt": "2026-12-10T01:48:24.598Z",
   "weekStart": "2026-12-07",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 3164,
+  "toNext": 3027,
   "streak": 2,
   "pet": {
     "state": "pet",
@@ -13,7 +13,7 @@
     "stage": "Joven",
     "level": 7,
     "mood": "Radiante",
-    "bond": 664,
+    "bond": 666,
     "floor": 250,
     "next": 800,
     "gift": "+10,5 % de daño por actividad",
@@ -23,26 +23,26 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "21.111",
-      "pct": 0.578,
-      "tick": 0.286,
+      "value": "28.144",
+      "pct": 0.771,
+      "tick": 0.429,
       "status": "A buen ritmo",
       "kind": "ok"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "158 min",
+      "value": "179 min",
       "pct": 1,
-      "tick": 0.286,
+      "tick": 0.429,
       "status": "Cumplida",
       "kind": "ok"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "6,3 h",
-      "pct": 0.834,
+      "value": "6,8 h",
+      "pct": 0.901,
       "tick": null,
       "status": "Por debajo",
       "kind": "bad"
@@ -50,7 +50,7 @@
     {
       "key": "heart",
       "label": "Corazón",
-      "value": "72 lpm",
+      "value": "73 lpm",
       "pct": 0.4,
       "tick": null,
       "status": "Subiendo",
@@ -58,34 +58,34 @@
     }
   ],
   "xp": {
-    "value": 2236,
+    "value": 2373,
     "next": 5400
   },
-  "hp": 944,
-  "mp": 782,
+  "hp": 966,
+  "mp": 844,
   "wins": 11,
   "week": {
-    "steps": 21111,
+    "steps": 28144,
     "stepsGoal": 36500,
-    "activeMin": 158,
+    "activeMin": 179,
     "activeGoal": 150,
-    "sleepH": 6.3,
+    "sleepH": 6.8,
     "sleepGoal": 7.5,
-    "days": 2,
+    "days": 3,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-08",
-    "steps": 14486,
-    "sleepMin": 401,
-    "activeMin": 91,
-    "restingHr": 73
+    "date": "2026-12-09",
+    "steps": 3885,
+    "sleepMin": 465,
+    "activeMin": 0,
+    "restingHr": 75
   },
   "boss": {
     "name": "Perro de Hueso",
     "title": "Piso 3 de 4",
     "act": "Catacumbas del Sendero Roto",
-    "hp": 741,
+    "hp": 576,
     "maxHp": 1050,
     "status": "combate"
   },
@@ -96,16 +96,16 @@
   },
   "age": {
     "real": 31,
-    "phys": 34.7
+    "phys": 34.2
   },
   "sage": {
-    "greeting": "Aventurero, en solo dos días ya has dado 21.111 pasos y superado tus 150 minutos activos; el Perro de Hueso aún conserva 741 PV. Pero tus noches han sido cortas, y un guerrero sin descanso pierde fuerza en la batalla.",
+    "greeting": "Aventurero, el Perro de Hueso aún conserva 576 PV y olfatea a quien se queda quieto; tu 9 de diciembre, sin minutos activos, le dio buen rastro. Llevas muy buen ritmo en actividad, pero tu corazón en reposo pide tregua.",
     "tip": {
-      "title": "Recupera tus noches",
-      "action": "Durante las próximas 5 noches, acuéstate 45 minutos antes y despiértate siempre a la misma hora, buscando dormir 7,5 h cada noche. Apaga las pantallas 30 minutos antes de acostarte."
+      "title": "Escucha a tu corazón",
+      "action": "Durante los próximos 4 días haz solo actividad suave, como caminar o estiramientos, y nada intenso. Anota cada mañana tu FC en reposo al despertar. Si sigue subiendo varios días seguidos o notas cansancio o malestar, consulta a un profesional de la salud."
     },
-    "mission": "Misión del Centinela Nocturno: durante 5 noches seguidas, deja el móvil fuera del dormitorio y anota a qué hora te acostaste y a qué hora te despertaste. Si lo cumples, el Perro de Hueso perderá su olfato sobre ti."
+    "mission": "Misión del Centinela Sereno: durante 5 días seguidos, da un paseo tranquilo de 10 minutos después de cenar y apaga las pantallas 1 hora antes de dormir. Cada noche cumplida es un mordisco al Perro de Hueso."
   },
-  "chapter": "El Perro de Hueso y las Vigilias Cortas",
-  "generatedAt": "2026-12-08T22:49:32.243Z"
+  "chapter": "El Rastro del Perro de Hueso",
+  "generatedAt": "2026-12-10T01:49:24.886Z"
 }
