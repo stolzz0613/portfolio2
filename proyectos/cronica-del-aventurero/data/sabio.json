@@ -185,26 +185,26 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-07": {
-      "saludo": "Aventurero, el Perro de Hueso aún conserva 576 PV y olfatea a quien se queda quieto; tu 9 de diciembre, sin minutos activos, le dio buen rastro. Llevas muy buen ritmo en actividad, pero tu corazón en reposo pide tregua.",
+      "saludo": "Aventurero, el Perro de Hueso aún gruñe con 384 de 1050 PV, y huele al que se queda quieto. Tu gesta del día 8 con más de 17.000 pasos lo dejó tambaleando, pero los días tranquilos y las noches cortas le han devuelto el olfato.",
       "consejos": [
         {
-          "titulo": "Escucha a tu corazón",
-          "accion": "Durante los próximos 4 días haz solo actividad suave, como caminar o estiramientos, y nada intenso. Anota cada mañana tu FC en reposo al despertar. Si sigue subiendo varios días seguidos o notas cansancio o malestar, consulta a un profesional de la salud.",
-          "porque": "Tu FC en reposo es el factor que más te envejece (+2,8 años) y ha subido cada día: 71, 73 y 75 lpm. Tu media es 73, frente a 69,7 la semana pasada, justo después de un día muy intenso de 17.634 pasos y 112 minutos."
+          "titulo": "Prioriza tu recuperación",
+          "accion": "Esta semana, en vez de otro día épico, haz 4 o 5 sesiones moderadas de unos 30 minutos (caminar a buen ritmo, bici suave) y deja al menos un día de descanso activo. Evita la cafeína después de las 15:00 y anota tu FC en reposo cada mañana. Si sigue subiendo varios días seguidos, o si notas cansancio inusual o malestar, consulta a un profesional.",
+          "porque": "Tu FC en reposo es el factor que más años suma a tu edad fisiológica. Esta semana subió de 71 a 75 lpm y su media (72,8) supera la de la semana anterior (69,7), coincidiendo con noches más cortas."
         },
         {
-          "titulo": "Horario fijo de descanso",
-          "accion": "Elige una hora fija para acostarte y otra para levantarte que te den 7,5 h en la cama, y cúmplelas las 4 noches que quedan con un margen de 30 minutos. Deja pantallas y comidas copiosas al menos 1 hora antes de dormir.",
-          "porque": "Tu sueño medio es de 6,76 h, por debajo de la meta de 7,5 h, y ha sido irregular: de 5,8 h a 7,8 h. Además, la semana pasada dormías 7,93 h de media y tu pulso estaba más bajo."
+          "titulo": "Defiende tus 7,5 horas",
+          "accion": "Fija una hora para acostarte y otra para levantarte, y cúmplelas todos los días con un margen de 30 minutos, también el fin de semana. Prepara la cama unos 8 horas antes de levantarte y apaga las pantallas 30 minutos antes de dormir.",
+          "porque": "Dormiste una media de 6,35 h, lejos de las 7,93 h de la semana anterior, con noches de 5,2 y 5,8 h y mucha irregularidad entre ellas. Falta sueño justo cuando sube tu FC en reposo."
         },
         {
-          "titulo": "Pasos repartidos, sin atracones",
-          "accion": "Te faltan unos 8.400 pasos para la meta de 36.500. Camina unos 2.100 pasos al día, por ejemplo con un paseo de 20 minutos tras comer o cenar, en vez de concentrarlo todo en un solo día.",
-          "porque": "Llevas 28.144 pasos en 3 días, pero muy desiguales: 17.634 un día y solo 3.885 otro. Los 179 minutos activos ya superan la meta de 150, así que no hace falta más intensidad, solo constancia."
+          "titulo": "Ningún día bajo 4.000",
+          "accion": "Reparte tus 36.500 pasos semanales en unos 5.200 al día. Si a media tarde vas por debajo de 3.000, da un paseo de 20 minutos. Nunca termines el día por debajo de 4.000.",
+          "porque": "Los días 9 y 10 te quedaste en torno a 3.900 pasos, y el 9 sin minutos activos. Casi la mitad de tus pasos salieron de un único día."
         }
       ],
-      "mision": "Misión del Centinela Sereno: durante 5 días seguidos, da un paseo tranquilo de 10 minutos después de cenar y apaga las pantallas 1 hora antes de dormir. Cada noche cumplida es un mordisco al Perro de Hueso.",
-      "generatedAt": "2026-12-10T01:49:08.181Z",
+      "mision": "Misión del Perro de Hueso: 7 días seguidos con al menos 5.000 pasos y acostándote a tu hora fija. Cada día cumplido es un mordisco a sus últimos 384 PV.",
+      "generatedAt": "2026-12-11T04:50:19.989Z",
       "model": "claude-opus-5-5"
     }
   }

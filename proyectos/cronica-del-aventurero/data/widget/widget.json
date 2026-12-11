@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-10T01:48:24.598Z",
+  "syncedAt": "2026-12-11T04:49:45.994Z",
   "weekStart": "2026-12-07",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 3027,
-  "streak": 2,
+  "toNext": 2932,
+  "streak": 0,
   "pet": {
     "state": "pet",
     "name": "Tizón",
@@ -13,7 +13,7 @@
     "stage": "Joven",
     "level": 7,
     "mood": "Radiante",
-    "bond": 666,
+    "bond": 664,
     "floor": 250,
     "next": 800,
     "gift": "+10,5 % de daño por actividad",
@@ -23,26 +23,26 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "28.144",
-      "pct": 0.771,
-      "tick": 0.429,
+      "value": "32.070",
+      "pct": 0.879,
+      "tick": 0.571,
       "status": "A buen ritmo",
       "kind": "ok"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "179 min",
+      "value": "207 min",
       "pct": 1,
-      "tick": 0.429,
+      "tick": 0.571,
       "status": "Cumplida",
       "kind": "ok"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "6,8 h",
-      "pct": 0.901,
+      "value": "6,4 h",
+      "pct": 0.847,
       "tick": null,
       "status": "Por debajo",
       "kind": "bad"
@@ -58,34 +58,34 @@
     }
   ],
   "xp": {
-    "value": 2373,
+    "value": 2468,
     "next": 5400
   },
-  "hp": 966,
-  "mp": 844,
+  "hp": 948,
+  "mp": 793,
   "wins": 11,
   "week": {
-    "steps": 28144,
+    "steps": 32070,
     "stepsGoal": 36500,
-    "activeMin": 179,
+    "activeMin": 207,
     "activeGoal": 150,
-    "sleepH": 6.8,
+    "sleepH": 6.4,
     "sleepGoal": 7.5,
-    "days": 3,
+    "days": 4,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-09",
-    "steps": 3885,
-    "sleepMin": 465,
-    "activeMin": 0,
-    "restingHr": 75
+    "date": "2026-12-10",
+    "steps": 3889,
+    "sleepMin": 309,
+    "activeMin": 28,
+    "restingHr": 72
   },
   "boss": {
     "name": "Perro de Hueso",
     "title": "Piso 3 de 4",
     "act": "Catacumbas del Sendero Roto",
-    "hp": 576,
+    "hp": 384,
     "maxHp": 1050,
     "status": "combate"
   },
@@ -96,16 +96,16 @@
   },
   "age": {
     "real": 31,
-    "phys": 34.2
+    "phys": 34
   },
   "sage": {
-    "greeting": "Aventurero, el Perro de Hueso aún conserva 576 PV y olfatea a quien se queda quieto; tu 9 de diciembre, sin minutos activos, le dio buen rastro. Llevas muy buen ritmo en actividad, pero tu corazón en reposo pide tregua.",
+    "greeting": "Aventurero, el Perro de Hueso aún gruñe con 384 de 1050 PV, y huele al que se queda quieto. Tu gesta del día 8 con más de 17.000 pasos lo dejó tambaleando, pero los días tranquilos y las noches cortas le han devuelto el olfato.",
     "tip": {
-      "title": "Escucha a tu corazón",
-      "action": "Durante los próximos 4 días haz solo actividad suave, como caminar o estiramientos, y nada intenso. Anota cada mañana tu FC en reposo al despertar. Si sigue subiendo varios días seguidos o notas cansancio o malestar, consulta a un profesional de la salud."
+      "title": "Prioriza tu recuperación",
+      "action": "Esta semana, en vez de otro día épico, haz 4 o 5 sesiones moderadas de unos 30 minutos (caminar a buen ritmo, bici suave) y deja al menos un día de descanso activo. Evita la cafeína después de las 15:00 y anota tu FC en reposo cada mañana. Si sigue subiendo varios días seguidos, o si notas cansancio inusual o malestar, consulta a un profesional."
     },
-    "mission": "Misión del Centinela Sereno: durante 5 días seguidos, da un paseo tranquilo de 10 minutos después de cenar y apaga las pantallas 1 hora antes de dormir. Cada noche cumplida es un mordisco al Perro de Hueso."
+    "mission": "Misión del Perro de Hueso: 7 días seguidos con al menos 5.000 pasos y acostándote a tu hora fija. Cada día cumplido es un mordisco a sus últimos 384 PV."
   },
-  "chapter": "El Rastro del Perro de Hueso",
-  "generatedAt": "2026-12-10T01:49:24.886Z"
+  "chapter": "El Perro de Hueso y la vigilia que no termina",
+  "generatedAt": "2026-12-11T04:50:36.032Z"
 }
