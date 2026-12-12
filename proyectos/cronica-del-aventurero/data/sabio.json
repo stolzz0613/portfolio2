@@ -185,26 +185,26 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-07": {
-      "saludo": "Aventurero, el Perro de Hueso aún gruñe con 384 de 1050 PV, y huele al que se queda quieto. Tu gesta del día 8 con más de 17.000 pasos lo dejó tambaleando, pero los días tranquilos y las noches cortas le han devuelto el olfato.",
+      "saludo": "Aventurero, al Perro de Hueso le quedan apenas 143 PV: ya superaste tus pasos y tus minutos activos de la semana. Pero el sabueso huele a quien se queda quieto, y tres de tus días fueron de piedra; el gran paseo del martes no compensa el resto.",
       "consejos": [
         {
-          "titulo": "Prioriza tu recuperación",
-          "accion": "Esta semana, en vez de otro día épico, haz 4 o 5 sesiones moderadas de unos 30 minutos (caminar a buen ritmo, bici suave) y deja al menos un día de descanso activo. Evita la cafeína después de las 15:00 y anota tu FC en reposo cada mañana. Si sigue subiendo varios días seguidos, o si notas cansancio inusual o malestar, consulta a un profesional.",
-          "porque": "Tu FC en reposo es el factor que más años suma a tu edad fisiológica. Esta semana subió de 71 a 75 lpm y su media (72,8) supera la de la semana anterior (69,7), coincidiendo con noches más cortas."
+          "titulo": "Vigila tu corazón en reposo",
+          "accion": "Cada mañana, al despertar y antes de levantarte, anota tu FC en reposo. Evita la cafeína a partir de las 15:00 y haz 5 minutos de respiración lenta antes de dormir. Si la FC sigue subiendo varios días seguidos o notas algo raro, consulta a un profesional sanitario.",
+          "porque": "La FC en reposo es el factor que más años suma a tu edad fisiológica. Además, esta semana subió respecto a la anterior en todos los días registrados."
         },
         {
-          "titulo": "Defiende tus 7,5 horas",
-          "accion": "Fija una hora para acostarte y otra para levantarte, y cúmplelas todos los días con un margen de 30 minutos, también el fin de semana. Prepara la cama unos 8 horas antes de levantarte y apaga las pantallas 30 minutos antes de dormir.",
-          "porque": "Dormiste una media de 6,35 h, lejos de las 7,93 h de la semana anterior, con noches de 5,2 y 5,8 h y mucha irregularidad entre ellas. Falta sueño justo cuando sube tu FC en reposo."
+          "titulo": "Horario fijo para dormir",
+          "accion": "Elige una hora de acostarte y otra de levantarte que te den 7,5 h en la cama, y respétalas los 7 días con un margen de ±30 minutos, fin de semana incluido. Pon una alarma 30 minutos antes como aviso para apagar pantallas.",
+          "porque": "Tu sueño medio bajó de 7,9 h a 6,7 h y fue muy irregular: hubo noches de 5,2 h y otras de 8,1 h. Tu meta de la semana es 7,5 h de media."
         },
         {
-          "titulo": "Ningún día bajo 4.000",
-          "accion": "Reparte tus 36.500 pasos semanales en unos 5.200 al día. Si a media tarde vas por debajo de 3.000, da un paseo de 20 minutos. Nunca termines el día por debajo de 4.000.",
-          "porque": "Los días 9 y 10 te quedaste en torno a 3.900 pasos, y el 9 sin minutos activos. Casi la mitad de tus pasos salieron de un único día."
+          "titulo": "Ningún día de piedra",
+          "accion": "Reparte tus 36.500 pasos semanales en unos 5.200 al día. Asegura al menos 20 minutos activos diarios con un paseo a paso vivo después de comer o al salir del trabajo, en vez de concentrarlo todo en un solo día.",
+          "porque": "Cumpliste la meta de pasos gracias a un día de 17.634 pasos, pero hubo días por debajo de 4.700 pasos y dos jornadas con 0 minutos activos."
         }
       ],
-      "mision": "Misión del Perro de Hueso: 7 días seguidos con al menos 5.000 pasos y acostándote a tu hora fija. Cada día cumplido es un mordisco a sus últimos 384 PV.",
-      "generatedAt": "2026-12-11T04:50:19.989Z",
+      "mision": "Cacería del Perro de Hueso: durante 7 días seguidos, sal a caminar al menos 10 minutos en cuanto termines de comer. Marca cada día cumplido; si llegas a 7 de 7, el sabueso cae y ganas el título de 'Inquieto Constante'.",
+      "generatedAt": "2026-12-12T04:35:05.264Z",
       "model": "claude-opus-5-5"
     }
   }
