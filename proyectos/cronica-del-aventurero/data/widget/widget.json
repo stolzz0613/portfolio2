@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-12T04:34:33.302Z",
+  "syncedAt": "2026-12-13T03:22:31.144Z",
   "weekStart": "2026-12-07",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 2857,
-  "streak": 0,
+  "toNext": 2660,
+  "streak": 1,
   "pet": {
     "state": "pet",
     "name": "Tizón",
@@ -13,7 +13,7 @@
     "stage": "Joven",
     "level": 7,
     "mood": "Radiante",
-    "bond": 666,
+    "bond": 678,
     "floor": 250,
     "next": 800,
     "gift": "+10,5 % de daño por actividad",
@@ -23,26 +23,26 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "37.065",
+      "value": "46.559",
       "pct": 1,
-      "tick": 0.714,
+      "tick": 0.857,
       "status": "Cumplida",
       "kind": "ok"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "207 min",
+      "value": "258 min",
       "pct": 1,
-      "tick": 0.714,
+      "tick": 0.857,
       "status": "Cumplida",
       "kind": "ok"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "6,7 h",
-      "pct": 0.894,
+      "value": "6,6 h",
+      "pct": 0.881,
       "tick": null,
       "status": "Por debajo",
       "kind": "bad"
@@ -58,54 +58,54 @@
     }
   ],
   "xp": {
-    "value": 2543,
+    "value": 2740,
     "next": 5400
   },
-  "hp": 964,
-  "mp": 837,
+  "hp": 959,
+  "mp": 825,
   "wins": 11,
   "week": {
-    "steps": 37065,
+    "steps": 46559,
     "stepsGoal": 36500,
-    "activeMin": 207,
+    "activeMin": 258,
     "activeGoal": 150,
-    "sleepH": 6.7,
+    "sleepH": 6.6,
     "sleepGoal": 7.5,
-    "days": 5,
+    "days": 6,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-11",
-    "steps": 4190,
-    "sleepMin": 486,
-    "activeMin": 0,
+    "date": "2026-12-12",
+    "steps": 9376,
+    "sleepMin": 368,
+    "activeMin": 51,
     "restingHr": 72
   },
   "boss": {
-    "name": "Perro de Hueso",
-    "title": "Piso 3 de 4",
+    "name": "El Guardacaminos",
+    "title": "Piso 4 de 4",
     "act": "Catacumbas del Sendero Roto",
-    "hp": 143,
-    "maxHp": 1050,
+    "hp": 1620,
+    "maxHp": 2100,
     "status": "combate"
   },
   "dungeon": {
     "name": "Catacumbas del Sendero Roto",
-    "floor": 3,
+    "floor": 4,
     "floors": 4
   },
   "age": {
     "real": 31,
-    "phys": 34.2
+    "phys": 33.8
   },
   "sage": {
-    "greeting": "Aventurero, al Perro de Hueso le quedan apenas 143 PV: ya superaste tus pasos y tus minutos activos de la semana. Pero el sabueso huele a quien se queda quieto, y tres de tus días fueron de piedra; el gran paseo del martes no compensa el resto.",
+    "greeting": "Saludos, aventurero. Superaste tus pasos con creces, pero el Guardacaminos aún conserva 1620 de sus 2100 PV y tu corazón en reposo ha latido más inquieto que la semana pasada. Esta semana venceremos con constancia, no con hazañas sueltas.",
     "tip": {
-      "title": "Vigila tu corazón en reposo",
-      "action": "Cada mañana, al despertar y antes de levantarte, anota tu FC en reposo. Evita la cafeína a partir de las 15:00 y haz 5 minutos de respiración lenta antes de dormir. Si la FC sigue subiendo varios días seguidos o notas algo raro, consulta a un profesional sanitario."
+      "title": "Calma para tu corazón",
+      "action": "Alterna los días: no encadenes dos jornadas intensas seguidas. Tras un día fuerte, haz solo un paseo suave de 20-30 min. Cada mañana, al despertar, anota tu FC en reposo; si sigue subiendo durante la semana o te notas raro, consulta a un profesional."
     },
-    "mission": "Cacería del Perro de Hueso: durante 7 días seguidos, sal a caminar al menos 10 minutos en cuanto termines de comer. Marca cada día cumplido; si llegas a 7 de 7, el sabueso cae y ganas el título de 'Inquieto Constante'."
+    "mission": "Misión del Sendero Nocturno: da un paseo tranquilo de 15 min después de cenar durante 4 noches y acuéstate a tu hora fija esas mismas noches. Cada paso le arrancará PV al Guardacaminos."
   },
-  "chapter": "El Olfato del Perro de Hueso",
-  "generatedAt": "2026-12-12T04:35:19.908Z"
+  "chapter": "El Guardián del Sendero Roto",
+  "generatedAt": "2026-12-13T03:23:25.562Z"
 }

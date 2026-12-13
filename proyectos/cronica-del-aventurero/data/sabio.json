@@ -185,26 +185,26 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-07": {
-      "saludo": "Aventurero, al Perro de Hueso le quedan apenas 143 PV: ya superaste tus pasos y tus minutos activos de la semana. Pero el sabueso huele a quien se queda quieto, y tres de tus días fueron de piedra; el gran paseo del martes no compensa el resto.",
+      "saludo": "Saludos, aventurero. Superaste tus pasos con creces, pero el Guardacaminos aún conserva 1620 de sus 2100 PV y tu corazón en reposo ha latido más inquieto que la semana pasada. Esta semana venceremos con constancia, no con hazañas sueltas.",
       "consejos": [
         {
-          "titulo": "Vigila tu corazón en reposo",
-          "accion": "Cada mañana, al despertar y antes de levantarte, anota tu FC en reposo. Evita la cafeína a partir de las 15:00 y haz 5 minutos de respiración lenta antes de dormir. Si la FC sigue subiendo varios días seguidos o notas algo raro, consulta a un profesional sanitario.",
-          "porque": "La FC en reposo es el factor que más años suma a tu edad fisiológica. Además, esta semana subió respecto a la anterior en todos los días registrados."
+          "titulo": "Calma para tu corazón",
+          "accion": "Alterna los días: no encadenes dos jornadas intensas seguidas. Tras un día fuerte, haz solo un paseo suave de 20-30 min. Cada mañana, al despertar, anota tu FC en reposo; si sigue subiendo durante la semana o te notas raro, consulta a un profesional.",
+          "porque": "Tu FC en reposo es el factor que más años suma a tu edad fisiológica, y pasó de una media de 69,7 a 72,5 lpm, con un pico de 75 justo el día después de tu gran jornada de 17.634 pasos."
         },
         {
-          "titulo": "Horario fijo para dormir",
-          "accion": "Elige una hora de acostarte y otra de levantarte que te den 7,5 h en la cama, y respétalas los 7 días con un margen de ±30 minutos, fin de semana incluido. Pon una alarma 30 minutos antes como aviso para apagar pantallas.",
-          "porque": "Tu sueño medio bajó de 7,9 h a 6,7 h y fue muy irregular: hubo noches de 5,2 h y otras de 8,1 h. Tu meta de la semana es 7,5 h de media."
+          "titulo": "Hora fija para dormir",
+          "accion": "Elige una hora de acostarte y respétala al menos 5 noches, con un margen de media hora, para lograr una media de 7,5 h. Apaga las pantallas 30 min antes.",
+          "porque": "Tu sueño medio cayó de 7,9 h a 6,6 h, con noches de 5,2 y 5,8 h junto a otras de más de 8 h. Ese vaivén resta descanso y puede influir en tu pulso en reposo."
         },
         {
-          "titulo": "Ningún día de piedra",
-          "accion": "Reparte tus 36.500 pasos semanales en unos 5.200 al día. Asegura al menos 20 minutos activos diarios con un paseo a paso vivo después de comer o al salir del trabajo, en vez de concentrarlo todo en un solo día.",
-          "porque": "Cumpliste la meta de pasos gracias a un día de 17.634 pasos, pero hubo días por debajo de 4.700 pasos y dos jornadas con 0 minutos activos."
+          "titulo": "Pasos repartidos, sin picos",
+          "accion": "Ponte un suelo diario de 5.300 pasos, unos 37.000 a la semana, sumando un paseo de 15-20 min tras comer o cenar. Reparte tus 150 min activos en 5 sesiones de 30 min.",
+          "porque": "Tres días te quedaste por debajo de 5.000 pasos y dos días sumaste 0 min activos, mientras otro día llegaste a 17.634. La regularidad cuenta más que una sola gesta."
         }
       ],
-      "mision": "Cacería del Perro de Hueso: durante 7 días seguidos, sal a caminar al menos 10 minutos en cuanto termines de comer. Marca cada día cumplido; si llegas a 7 de 7, el sabueso cae y ganas el título de 'Inquieto Constante'.",
-      "generatedAt": "2026-12-12T04:35:05.264Z",
+      "mision": "Misión del Sendero Nocturno: da un paseo tranquilo de 15 min después de cenar durante 4 noches y acuéstate a tu hora fija esas mismas noches. Cada paso le arrancará PV al Guardacaminos.",
+      "generatedAt": "2026-12-13T03:23:08.592Z",
       "model": "claude-opus-5-5"
     }
   }
