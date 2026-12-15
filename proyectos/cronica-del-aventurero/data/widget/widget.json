@@ -1,48 +1,48 @@
 {
-  "syncedAt": "2026-12-14T02:41:41.434Z",
-  "weekStart": "2026-12-07",
+  "syncedAt": "2026-12-15T08:59:24.992Z",
+  "weekStart": "2026-12-14",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 2568,
-  "streak": 2,
+  "toNext": 2441,
+  "streak": 3,
   "pet": {
     "state": "pet",
     "name": "Tizón",
     "line": "Dragón de forja",
     "stage": "Joven",
-    "level": 7,
-    "mood": "Radiante",
-    "bond": 678,
+    "level": 8,
+    "mood": "Tranquila",
+    "bond": 719,
     "floor": 250,
     "next": 800,
-    "gift": "+10,5 % de daño por actividad",
+    "gift": "+12 % de daño por actividad",
     "giftOn": false
   },
   "missions": [
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "53.219",
-      "pct": 1,
-      "tick": 1,
-      "status": "Cumplida",
-      "kind": "ok"
+      "value": "5925",
+      "pct": 0.15,
+      "tick": 0.286,
+      "status": "Atrasada",
+      "kind": "bad"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "258 min",
-      "pct": 1,
-      "tick": 1,
-      "status": "Cumplida",
-      "kind": "ok"
+      "value": "21 min",
+      "pct": 0.14,
+      "tick": 0.286,
+      "status": "Atrasada",
+      "kind": "bad"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "6,7 h",
-      "pct": 0.899,
+      "value": "4,9 h",
+      "pct": 0.671,
       "tick": null,
       "status": "Por debajo",
       "kind": "bad"
@@ -51,41 +51,41 @@
       "key": "heart",
       "label": "Corazón",
       "value": "72 lpm",
-      "pct": 0.4,
+      "pct": 1,
       "tick": null,
-      "status": "Subiendo",
-      "kind": "bad"
+      "status": "Estable",
+      "kind": "ok"
     }
   ],
   "xp": {
-    "value": 2832,
+    "value": 2959,
     "next": 5400
   },
-  "hp": 965,
-  "mp": 842,
+  "hp": 562,
+  "mp": 608,
   "wins": 11,
   "week": {
-    "steps": 53219,
-    "stepsGoal": 36500,
-    "activeMin": 258,
+    "steps": 5925,
+    "stepsGoal": 39500,
+    "activeMin": 21,
     "activeGoal": 150,
-    "sleepH": 6.7,
-    "sleepGoal": 7.5,
-    "days": 7,
+    "sleepH": 4.9,
+    "sleepGoal": 7.25,
+    "days": 2,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-13",
-    "steps": 6471,
-    "sleepMin": 452,
+    "date": "2026-12-15",
+    "steps": 26,
+    "sleepMin": 52,
     "activeMin": 0,
-    "restingHr": 72
+    "restingHr": null
   },
   "boss": {
     "name": "El Guardacaminos",
     "title": "Piso 4 de 4",
     "act": "Catacumbas del Sendero Roto",
-    "hp": 1357,
+    "hp": 1234,
     "maxHp": 2100,
     "status": "combate"
   },
@@ -96,16 +96,9 @@
   },
   "age": {
     "real": 31,
-    "phys": 34
+    "phys": 34.5
   },
-  "sage": {
-    "greeting": "Aventurero, tus 53.219 pasos han hecho temblar al Guardacaminos: le quedan 1357 de 2100 PV. Pero el Sabio ve que tu corazón late algo más rápido en reposo y que el sueño se te escapó algunas noches. Esta semana toca constancia y descanso.",
-    "tip": {
-      "title": "Calma el corazón guerrero",
-      "action": "Reparte tus 150 min activos en 5 sesiones de 30 min a ritmo cómodo, en el que puedas hablar sin jadear, y deja 2 días de descanso no seguidos. Mide tu FC en reposo cada mañana al despertar, antes de levantarte."
-    },
-    "mission": "El golpe final al Guardacaminos: durante 5 días de la semana, da un paseo tranquilo de 20 min después de cenar, sin prisa y sin mirar el ritmo. Si lo cumples, apunta tu FC en reposo del domingo y compárala con la de este lunes."
-  },
-  "chapter": "El Guardián del Sendero Roto",
-  "generatedAt": "2026-12-14T02:42:29.471Z"
+  "sage": null,
+  "chapter": null,
+  "generatedAt": "2026-12-15T08:59:57.188Z"
 }
