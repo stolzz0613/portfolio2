@@ -206,6 +206,29 @@
       "mision": "El golpe final al Guardacaminos: durante 5 días de la semana, da un paseo tranquilo de 20 min después de cenar, sin prisa y sin mirar el ritmo. Si lo cumples, apunta tu FC en reposo del domingo y compárala con la de este lunes.",
       "generatedAt": "2026-12-14T02:42:14.553Z",
       "model": "claude-opus-5-5"
+    },
+    "2026-12-14": {
+      "saludo": "Saludos, aventurero. Has resistido bien ante El Guardacaminos: le quedan 872 PV y tus pasos diarios ya rondan lo que exige. Pero el tercer día tu rastro se borró: ni pasos ni descanso registrados. Que el amuleto no vuelva a quedarse en el cofre.",
+      "consejos": [
+        {
+          "titulo": "Templa el corazón en reposo",
+          "accion": "Haz 3 sesiones de 30 minutos de cardio suave esta semana, por ejemplo caminata rápida o bici a un ritmo en el que puedas hablar pero no cantar. Suman 90 de tus 150 minutos activos. Evita la cafeína después de las 14:00.",
+          "porque": "Tu FC en reposo, de 70 a 72 lpm, es el factor que más años suma a tu edad fisiológica (+3,0). El ejercicio aeróbico constante y un buen descanso son las mejores palancas para bajarla. Si en los próximos días notas que sube de forma clara y sostenida, consulta a un profesional."
+        },
+        {
+          "titulo": "Fija tu hora de dormir",
+          "accion": "Elige una hora fija para acostarte y otra para levantarte, y no te desvíes más de 30 minutos ni siquiera el fin de semana. Apunta a unas 7 h 15 min cada noche, y deja las pantallas 30 minutos antes de dormir.",
+          "porque": "Dormiste 8,9 h una noche y 5,9 h la siguiente, con una desviación de 1,48 h. La media es buena, pero la irregularidad suma años (+0,5). Además, un sueño estable ayuda a que la FC en reposo baje."
+        },
+        {
+          "titulo": "Pasos diarios, sin huecos",
+          "accion": "Mantén unos 5.650 pasos al día para llegar a 39.500 en la semana. Añade un paseo de 10 minutos después de comer o cenar y lleva puesto el dispositivo todos los días, incluso los de descanso.",
+          "porque": "Los días con datos superaste los 5.890 pasos, así que la meta es alcanzable. Aun así, el 16 de diciembre quedó en 0 pasos y sin datos de sueño ni de FC, y esos huecos hunden tu total semanal y te ocultan tu verdadero progreso."
+        }
+      ],
+      "mision": "Misión opcional, «La Senda del Guardacaminos»: realiza una caminata de 45 minutos seguidos durante el fin de semana, por un parque o un sendero. Cuenta como minutos activos, te acerca a la meta de pasos y le asesta un golpe directo a los PV del jefe.",
+      "generatedAt": "2026-12-16T05:18:35.663Z",
+      "model": "claude-opus-5-5"
     }
   }
 }
