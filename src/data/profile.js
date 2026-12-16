@@ -89,6 +89,11 @@ export const experience = [
 
 export const projects = [
   {
+    slug: 'perfiles-alcantarillado',
+    title: 'Perfiles de Alcantarillado · RAS 0330',
+    text: 'Teaching guide and Three.js 3D lab for sewer profile design under Colombia’s RAS 0330: Manning sizing, energy line and live code checks.',
+  },
+  {
     slug: 'builds-ff-resonance',
     title: 'Builds de FF Resonance',
     text: 'Build recommender for Final Fantasy Resonance: pick your chapter and party to get the Visions, skills and gear available at that point in the story.',
