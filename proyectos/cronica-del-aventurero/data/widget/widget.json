@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2026-12-16T05:17:43.372Z",
+  "syncedAt": "2026-12-16T20:27:31.990Z",
   "weekStart": "2026-12-14",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 2317,
+  "toNext": 2302,
   "streak": 4,
   "pet": {
     "state": "pet",
@@ -12,7 +12,7 @@
     "line": "Dragón de forja",
     "stage": "Joven",
     "level": 8,
-    "mood": "Contenta",
+    "mood": "Radiante",
     "bond": 739,
     "floor": 250,
     "next": 800,
@@ -23,8 +23,8 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "11.795",
-      "pct": 0.299,
+      "value": "13.253",
+      "pct": 0.336,
       "tick": 0.429,
       "status": "Atrasada",
       "kind": "bad"
@@ -41,11 +41,11 @@
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "7,4 h",
-      "pct": 1,
+      "value": "6,8 h",
+      "pct": 0.943,
       "tick": null,
-      "status": "Cumplida",
-      "kind": "ok"
+      "status": "Casi",
+      "kind": "warn"
     },
     {
       "key": "heart",
@@ -58,34 +58,34 @@
     }
   ],
   "xp": {
-    "value": 3083,
+    "value": 3098,
     "next": 5400
   },
-  "hp": 845,
-  "mp": 922,
+  "hp": 854,
+  "mp": 853,
   "wins": 11,
   "week": {
-    "steps": 11795,
+    "steps": 13253,
     "stepsGoal": 39500,
     "activeMin": 54,
     "activeGoal": 150,
-    "sleepH": 7.4,
+    "sleepH": 6.8,
     "sleepGoal": 7.25,
     "days": 3,
     "recovery": false
   },
   "lastDay": {
     "date": "2026-12-16",
-    "steps": 0,
-    "sleepMin": null,
-    "activeMin": null,
-    "restingHr": null
+    "steps": 1458,
+    "sleepMin": 344,
+    "activeMin": 0,
+    "restingHr": 72
   },
   "boss": {
     "name": "El Guardacaminos",
     "title": "Piso 4 de 4",
     "act": "Catacumbas del Sendero Roto",
-    "hp": 872,
+    "hp": 805,
     "maxHp": 2100,
     "status": "combate"
   },
@@ -96,16 +96,16 @@
   },
   "age": {
     "real": 31,
-    "phys": 34
+    "phys": 34.1
   },
   "sage": {
-    "greeting": "Saludos, aventurero. Has resistido bien ante El Guardacaminos: le quedan 872 PV y tus pasos diarios ya rondan lo que exige. Pero el tercer día tu rastro se borró: ni pasos ni descanso registrados. Que el amuleto no vuelva a quedarse en el cofre.",
+    "greeting": "Aventurero, el Guardacaminos aún resiste con 805 de 2100 PV, y tu tropiezo del día 16 (apenas 1.458 pasos) le dio respiro. Tranquilo: quedan cuatro días y con paso firme caerá.",
     "tip": {
-      "title": "Templa el corazón en reposo",
-      "action": "Haz 3 sesiones de 30 minutos de cardio suave esta semana, por ejemplo caminata rápida o bici a un ritmo en el que puedas hablar pero no cantar. Suman 90 de tus 150 minutos activos. Evita la cafeína después de las 14:00."
+      "title": "Cardio suave, corazón sereno",
+      "action": "Haz 4 sesiones de 25 minutos de caminata rápida o bici suave, a un ritmo en el que puedas hablar pero no cantar, una en cada uno de los próximos 4 días. Así sumas unos 100 min activos y completas los 150 de la semana. Si notas que tu FC en reposo sube de forma clara y sostenida, consulta a un profesional."
     },
-    "mission": "Misión opcional, «La Senda del Guardacaminos»: realiza una caminata de 45 minutos seguidos durante el fin de semana, por un parque o un sendero. Cuenta como minutos activos, te acerca a la meta de pasos y le asesta un golpe directo a los PV del jefe."
+    "mission": "Golpe final al Guardacaminos: el fin de semana, sal a una ruta a pie de 45 minutos seguidos por un parque o un sendero que no conozcas. Cuenta como pasos y como minutos activos a la vez."
   },
-  "chapter": "El juicio del Guardacaminos",
-  "generatedAt": "2026-12-16T05:19:06.107Z"
+  "chapter": "Nadie pasa sin haber andado",
+  "generatedAt": "2026-12-16T20:36:12.642Z"
 }
