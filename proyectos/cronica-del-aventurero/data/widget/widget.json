@@ -1,19 +1,19 @@
 {
-  "syncedAt": "2026-12-16T20:27:31.990Z",
+  "syncedAt": "2026-12-17T17:22:38.951Z",
   "weekStart": "2026-12-14",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 2302,
-  "streak": 4,
+  "toNext": 2291,
+  "streak": 0,
   "pet": {
     "state": "pet",
     "name": "Tizón",
     "line": "Dragón de forja",
     "stage": "Joven",
     "level": 8,
-    "mood": "Radiante",
-    "bond": 739,
+    "mood": "Contenta",
+    "bond": 731,
     "floor": 250,
     "next": 800,
     "gift": "+12 % de daño por actividad",
@@ -23,9 +23,9 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "13.253",
-      "pct": 0.336,
-      "tick": 0.429,
+      "value": "14.365",
+      "pct": 0.364,
+      "tick": 0.571,
       "status": "Atrasada",
       "kind": "bad"
     },
@@ -34,18 +34,18 @@
       "label": "Actividad",
       "value": "54 min",
       "pct": 0.36,
-      "tick": 0.429,
-      "status": "Un poco atrás",
-      "kind": "warn"
+      "tick": 0.571,
+      "status": "Atrasada",
+      "kind": "bad"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "6,8 h",
-      "pct": 0.943,
+      "value": "6,7 h",
+      "pct": 0.921,
       "tick": null,
-      "status": "Casi",
-      "kind": "warn"
+      "status": "Por debajo",
+      "kind": "bad"
     },
     {
       "key": "heart",
@@ -53,39 +53,39 @@
       "value": "72 lpm",
       "pct": 1,
       "tick": null,
-      "status": "Estable",
+      "status": "Bajando",
       "kind": "ok"
     }
   ],
   "xp": {
-    "value": 3098,
+    "value": 3109,
     "next": 5400
   },
-  "hp": 854,
-  "mp": 853,
+  "hp": 729,
+  "mp": 834,
   "wins": 11,
   "week": {
-    "steps": 13253,
+    "steps": 14365,
     "stepsGoal": 39500,
     "activeMin": 54,
     "activeGoal": 150,
-    "sleepH": 6.8,
+    "sleepH": 6.7,
     "sleepGoal": 7.25,
-    "days": 3,
+    "days": 4,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-16",
-    "steps": 1458,
-    "sleepMin": 344,
+    "date": "2026-12-17",
+    "steps": 219,
+    "sleepMin": 373,
     "activeMin": 0,
-    "restingHr": 72
+    "restingHr": 71
   },
   "boss": {
     "name": "El Guardacaminos",
     "title": "Piso 4 de 4",
     "act": "Catacumbas del Sendero Roto",
-    "hp": 805,
+    "hp": 747,
     "maxHp": 2100,
     "status": "combate"
   },
@@ -96,16 +96,16 @@
   },
   "age": {
     "real": 31,
-    "phys": 34.1
+    "phys": 34.6
   },
   "sage": {
-    "greeting": "Aventurero, el Guardacaminos aún resiste con 805 de 2100 PV, y tu tropiezo del día 16 (apenas 1.458 pasos) le dio respiro. Tranquilo: quedan cuatro días y con paso firme caerá.",
+    "greeting": "Aventurero, empezaste con paso firme, pero los dos últimos días casi te quedas quieto en la posada. El Guardacaminos aún resiste con 747 de 2100 PV, y solo cede ante quien camina. ¡A por él!",
     "tip": {
-      "title": "Cardio suave, corazón sereno",
-      "action": "Haz 4 sesiones de 25 minutos de caminata rápida o bici suave, a un ritmo en el que puedas hablar pero no cantar, una en cada uno de los próximos 4 días. Así sumas unos 100 min activos y completas los 150 de la semana. Si notas que tu FC en reposo sube de forma clara y sostenida, consulta a un profesional."
+      "title": "Templa tu pulso en reposo",
+      "action": "Haz 5 sesiones de 30 minutos de caminata rápida o bici suave (debes poder hablar, pero con esfuerzo). Así sumas los 150 minutos activos de la semana. Apúntalas en días fijos, por ejemplo de lunes a viernes."
     },
-    "mission": "Golpe final al Guardacaminos: el fin de semana, sal a una ruta a pie de 45 minutos seguidos por un parque o un sendero que no conozcas. Cuenta como pasos y como minutos activos a la vez."
+    "mission": "Misión del Guardacaminos (opcional): elige un día del fin de semana y recorre una ruta nueva de al menos 8.000 pasos, como un parque, un sendero o un barrio que no conozcas. Si lo logras, el Guardacaminos sentirá el golpe."
   },
-  "chapter": "Nadie pasa sin haber andado",
-  "generatedAt": "2026-12-16T20:36:12.642Z"
+  "chapter": "El Guardián del Sendero Roto",
+  "generatedAt": "2026-12-17T17:23:47.357Z"
 }
