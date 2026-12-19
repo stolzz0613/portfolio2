@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-18T16:58:47.856Z",
+  "syncedAt": "2026-12-19T16:05:52.581Z",
   "weekStart": "2026-12-14",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 2229,
-  "streak": 0,
+  "toNext": 2081,
+  "streak": 1,
   "pet": {
     "state": "pet",
     "name": "Tizón",
@@ -13,7 +13,7 @@
     "stage": "Joven",
     "level": 8,
     "mood": "Contenta",
-    "bond": 728,
+    "bond": 734,
     "floor": 250,
     "next": 800,
     "gift": "+12 % de daño por actividad",
@@ -23,26 +23,26 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "18.047",
-      "pct": 0.457,
-      "tick": 0.714,
+      "value": "24.120",
+      "pct": 0.611,
+      "tick": 0.857,
       "status": "Atrasada",
       "kind": "bad"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "54 min",
-      "pct": 0.36,
-      "tick": 0.714,
+      "value": "85 min",
+      "pct": 0.567,
+      "tick": 0.857,
       "status": "Atrasada",
       "kind": "bad"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "6,8 h",
-      "pct": 0.937,
+      "value": "7,0 h",
+      "pct": 0.97,
       "tick": null,
       "status": "Casi",
       "kind": "warn"
@@ -58,26 +58,26 @@
     }
   ],
   "xp": {
-    "value": 3171,
+    "value": 3319,
     "next": 5400
   },
-  "hp": 693,
-  "mp": 848,
+  "hp": 780,
+  "mp": 878,
   "wins": 11,
   "week": {
-    "steps": 18047,
+    "steps": 24120,
     "stepsGoal": 39500,
-    "activeMin": 54,
+    "activeMin": 85,
     "activeGoal": 150,
-    "sleepH": 6.8,
+    "sleepH": 7,
     "sleepGoal": 7.25,
-    "days": 5,
+    "days": 6,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-18",
-    "steps": 1217,
-    "sleepMin": 435,
+    "date": "2026-12-19",
+    "steps": 61,
+    "sleepMin": 494,
     "activeMin": 0,
     "restingHr": 71
   },
@@ -85,7 +85,7 @@
     "name": "El Guardacaminos",
     "title": "Piso 4 de 4",
     "act": "Catacumbas del Sendero Roto",
-    "hp": 587,
+    "hp": 123,
     "maxHp": 2100,
     "status": "combate"
   },
@@ -96,16 +96,16 @@
   },
   "age": {
     "real": 31,
-    "phys": 35
+    "phys": 35.1
   },
   "sage": {
-    "greeting": "Aventurero, empezaste con paso firme, pero los últimos tres días tus botas apenas tocaron el camino. El Guardacaminos aún resiste con 587 PV y no se rendirá ante quien se queda sentado.",
+    "greeting": "Aventurero, al Guardacaminos le quedan solo 123 PV, pero tus pasos flaquearon a mitad de semana y un día apenas te moviste. Recupera el ritmo y caerá antes de que acabe el lunes.",
     "tip": {
-      "title": "Cardio suave, corazón tranquilo",
-      "action": "Haz 5 sesiones de 30 min a ritmo moderado (caminata rápida, bici o natación suave) en las que puedas hablar pero no cantar. Así sumas los 150 min activos de la semana."
+      "title": "Cardio suave para tu corazón",
+      "action": "Haz 5 sesiones de 30 minutos de caminata rápida o bici suave, de lunes a viernes (150 min en total). Ritmo: puedes hablar, pero no cantar."
     },
-    "mission": "Misión del Guardacaminos: durante 7 días seguidos, sal a caminar 10 min antes de las 10:00 de la mañana. Si lo cumples, el camino te reconocerá como digno de cruzarlo."
+    "mission": "La Ronda del Guardacaminos (opcional): el sábado o el domingo, haz una caminata de 60 minutos por un parque o una ruta nueva sin parar a mirar el móvil. Si la completas, anota cómo te sentiste al terminar."
   },
-  "chapter": "El Guardián que Exige el Camino",
-  "generatedAt": "2026-12-18T16:59:46.337Z"
+  "chapter": "El último umbral del Guardacaminos",
+  "generatedAt": "2026-12-19T16:06:59.199Z"
 }
