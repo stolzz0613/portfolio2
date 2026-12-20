@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-19T16:05:52.581Z",
+  "syncedAt": "2026-12-20T16:23:02.417Z",
   "weekStart": "2026-12-14",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 2081,
-  "streak": 1,
+  "toNext": 1994,
+  "streak": 2,
   "pet": {
     "state": "pet",
     "name": "Tizón",
@@ -13,7 +13,7 @@
     "stage": "Joven",
     "level": 8,
     "mood": "Contenta",
-    "bond": 734,
+    "bond": 757,
     "floor": 250,
     "next": 800,
     "gift": "+12 % de daño por actividad",
@@ -23,9 +23,9 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "24.120",
-      "pct": 0.611,
-      "tick": 0.857,
+      "value": "30.309",
+      "pct": 0.767,
+      "tick": 1,
       "status": "Atrasada",
       "kind": "bad"
     },
@@ -34,15 +34,15 @@
       "label": "Actividad",
       "value": "85 min",
       "pct": 0.567,
-      "tick": 0.857,
+      "tick": 1,
       "status": "Atrasada",
       "kind": "bad"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "7,0 h",
-      "pct": 0.97,
+      "value": "7,1 h",
+      "pct": 0.973,
       "tick": null,
       "status": "Casi",
       "kind": "warn"
@@ -58,40 +58,40 @@
     }
   ],
   "xp": {
-    "value": 3319,
+    "value": 3406,
     "next": 5400
   },
-  "hp": 780,
-  "mp": 878,
-  "wins": 11,
+  "hp": 768,
+  "mp": 881,
+  "wins": 12,
   "week": {
-    "steps": 24120,
+    "steps": 30309,
     "stepsGoal": 39500,
     "activeMin": 85,
     "activeGoal": 150,
-    "sleepH": 7,
+    "sleepH": 7.1,
     "sleepGoal": 7.25,
-    "days": 6,
+    "days": 7,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-19",
-    "steps": 61,
-    "sleepMin": 494,
+    "date": "2026-12-20",
+    "steps": 403,
+    "sleepMin": 430,
     "activeMin": 0,
-    "restingHr": 71
+    "restingHr": 72
   },
   "boss": {
-    "name": "El Guardacaminos",
-    "title": "Piso 4 de 4",
-    "act": "Catacumbas del Sendero Roto",
-    "hp": 123,
-    "maxHp": 2100,
-    "status": "combate"
+    "name": "Escoria Andante",
+    "title": "Piso 1 de 4",
+    "act": "Forja Sumergida",
+    "hp": 560,
+    "maxHp": 700,
+    "status": "derrotado"
   },
   "dungeon": {
-    "name": "Catacumbas del Sendero Roto",
-    "floor": 4,
+    "name": "Forja Sumergida",
+    "floor": 1,
     "floors": 4
   },
   "age": {
@@ -99,13 +99,13 @@
     "phys": 35.1
   },
   "sage": {
-    "greeting": "Aventurero, al Guardacaminos le quedan solo 123 PV, pero tus pasos flaquearon a mitad de semana y un día apenas te moviste. Recupera el ritmo y caerá antes de que acabe el lunes.",
+    "greeting": "Has derrotado a la Escoria Andante, aventurero, pero ojo: esta semana bajaste a 30.309 pasos y 85 minutos activos, muy por debajo de la anterior. Nada perdido; el Sabio te trae un plan sencillo para recuperar el ritmo.",
     "tip": {
-      "title": "Cardio suave para tu corazón",
-      "action": "Haz 5 sesiones de 30 minutos de caminata rápida o bici suave, de lunes a viernes (150 min en total). Ritmo: puedes hablar, pero no cantar."
+      "title": "Fortalece el corazón",
+      "action": "Reparte los 150 minutos activos en 5 sesiones de 30 minutos (por ejemplo, de lunes a viernes) de caminata rápida, bici o trote suave. El ritmo debe dejarte algo agitado, pero capaz de hablar. Anótalas en tu calendario como citas fijas."
     },
-    "mission": "La Ronda del Guardacaminos (opcional): el sábado o el domingo, haz una caminata de 60 minutos por un parque o una ruta nueva sin parar a mirar el móvil. Si la completas, anota cómo te sentiste al terminar."
+    "mission": "Misión opcional «Domingo Reconquistado»: el próximo domingo, que esta semana apenas tuvo 403 pasos, realiza una caminata al aire libre de 45 minutos. Será a la vez tu sesión activa y tu escudo contra el día perdido."
   },
-  "chapter": "El último umbral del Guardacaminos",
-  "generatedAt": "2026-12-19T16:06:59.199Z"
+  "chapter": "El último farol del Guardacaminos",
+  "generatedAt": "2026-12-20T16:24:17.238Z"
 }
