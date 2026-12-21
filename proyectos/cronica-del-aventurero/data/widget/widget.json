@@ -1,19 +1,19 @@
 {
-  "syncedAt": "2026-12-20T16:23:02.417Z",
-  "weekStart": "2026-12-14",
+  "syncedAt": "2026-12-21T20:29:48.214Z",
+  "weekStart": "2026-12-21",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 1994,
-  "streak": 2,
+  "toNext": 1916,
+  "streak": 0,
   "pet": {
     "state": "pet",
     "name": "Tizón",
     "line": "Dragón de forja",
     "stage": "Joven",
     "level": 8,
-    "mood": "Contenta",
-    "bond": 757,
+    "mood": "Tranquila",
+    "bond": 787,
     "floor": 250,
     "next": 800,
     "gift": "+12 % de daño por actividad",
@@ -23,29 +23,29 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "30.309",
-      "pct": 0.767,
-      "tick": 1,
+      "value": "668",
+      "pct": 0.018,
+      "tick": 0.143,
       "status": "Atrasada",
       "kind": "bad"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "85 min",
-      "pct": 0.567,
-      "tick": 1,
+      "value": "0 min",
+      "pct": 0,
+      "tick": 0.143,
       "status": "Atrasada",
       "kind": "bad"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "7,1 h",
-      "pct": 0.973,
+      "value": "9,2 h",
+      "pct": 1,
       "tick": null,
-      "status": "Casi",
-      "kind": "warn"
+      "status": "Cumplida",
+      "kind": "ok"
     },
     {
       "key": "heart",
@@ -53,31 +53,31 @@
       "value": "72 lpm",
       "pct": 1,
       "tick": null,
-      "status": "Bajando",
+      "status": "Estable",
       "kind": "ok"
     }
   ],
   "xp": {
-    "value": 3406,
+    "value": 3484,
     "next": 5400
   },
-  "hp": 768,
-  "mp": 881,
+  "hp": 374,
+  "mp": 999,
   "wins": 12,
   "week": {
-    "steps": 30309,
-    "stepsGoal": 39500,
-    "activeMin": 85,
+    "steps": 668,
+    "stepsGoal": 38000,
+    "activeMin": 0,
     "activeGoal": 150,
-    "sleepH": 7.1,
+    "sleepH": 9.2,
     "sleepGoal": 7.25,
-    "days": 7,
+    "days": 1,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-20",
-    "steps": 403,
-    "sleepMin": 430,
+    "date": "2026-12-21",
+    "steps": 668,
+    "sleepMin": 551,
     "activeMin": 0,
     "restingHr": 72
   },
@@ -85,9 +85,9 @@
     "name": "Escoria Andante",
     "title": "Piso 1 de 4",
     "act": "Forja Sumergida",
-    "hp": 560,
+    "hp": 462,
     "maxHp": 700,
-    "status": "derrotado"
+    "status": "combate"
   },
   "dungeon": {
     "name": "Forja Sumergida",
@@ -96,16 +96,16 @@
   },
   "age": {
     "real": 31,
-    "phys": 35.1
+    "phys": 35.2
   },
   "sage": {
-    "greeting": "Has derrotado a la Escoria Andante, aventurero, pero ojo: esta semana bajaste a 30.309 pasos y 85 minutos activos, muy por debajo de la anterior. Nada perdido; el Sabio te trae un plan sencillo para recuperar el ritmo.",
+    "greeting": "Aventurero, la Escoria Andante aún conserva 462 de 700 PV y este primer día apenas la rozaste: dormiste como un oso en invierno, pero tus botas casi no tocaron el camino. Quedan seis jornadas para darle batalla.",
     "tip": {
-      "title": "Fortalece el corazón",
-      "action": "Reparte los 150 minutos activos en 5 sesiones de 30 minutos (por ejemplo, de lunes a viernes) de caminata rápida, bici o trote suave. El ritmo debe dejarte algo agitado, pero capaz de hablar. Anótalas en tu calendario como citas fijas."
+      "title": "Forja tu corazón caminando",
+      "action": "Haz 5 sesiones de 30 minutos de caminata a paso vivo (que te cueste algo hablar) en los próximos 6 días, por ejemplo de martes a sábado. Así cumples los 150 minutos activos de la semana."
     },
-    "mission": "Misión opcional «Domingo Reconquistado»: el próximo domingo, que esta semana apenas tuvo 403 pasos, realiza una caminata al aire libre de 45 minutos. Será a la vez tu sesión activa y tu escudo contra el día perdido."
+    "mission": "Misión opcional «Golpe Final a la Escoria»: elige un plan que llevas tiempo aplazando y que te haga moverte (subir a un mirador, recorrer un parque nuevo, ir andando a un recado lejano) y complétalo este fin de semana con al menos 45 minutos de caminata."
   },
-  "chapter": "El último farol del Guardacaminos",
-  "generatedAt": "2026-12-20T16:24:17.238Z"
+  "chapter": "Brasas bajo las aguas de la Forja",
+  "generatedAt": "2026-12-21T20:30:52.432Z"
 }

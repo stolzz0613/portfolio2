@@ -229,6 +229,29 @@
       "mision": "Misión opcional «Domingo Reconquistado»: el próximo domingo, que esta semana apenas tuvo 403 pasos, realiza una caminata al aire libre de 45 minutos. Será a la vez tu sesión activa y tu escudo contra el día perdido.",
       "generatedAt": "2026-12-20T16:23:58.023Z",
       "model": "claude-opus-5-5"
+    },
+    "2026-12-21": {
+      "saludo": "Aventurero, la Escoria Andante aún conserva 462 de 700 PV y este primer día apenas la rozaste: dormiste como un oso en invierno, pero tus botas casi no tocaron el camino. Quedan seis jornadas para darle batalla.",
+      "consejos": [
+        {
+          "titulo": "Forja tu corazón caminando",
+          "accion": "Haz 5 sesiones de 30 minutos de caminata a paso vivo (que te cueste algo hablar) en los próximos 6 días, por ejemplo de martes a sábado. Así cumples los 150 minutos activos de la semana.",
+          "porque": "Tu frecuencia cardiaca en reposo es lo que más años suma a tu edad fisiológica (+3,3), y subió de 71,6 a 72 lpm. Además, ayer sumaste 0 minutos activos y la semana pasada solo 85. Si en los próximos días sigue subiendo sin motivo claro, consúltalo con un profesional."
+        },
+        {
+          "titulo": "Recupera el terreno perdido",
+          "accion": "Camina unos 6.300 pasos diarios durante los 6 días que quedan para llegar a los 38.000. Un truco: suma 10 minutos de paseo después de comer y de cenar, y deja que las sesiones activas hagan el resto.",
+          "porque": "Ayer solo hiciste 668 pasos. La semana pasada llegaste a 35.021, así que lo tienes a tu alcance si no lo dejas todo para el domingo."
+        },
+        {
+          "titulo": "Sueño firme, no largo",
+          "accion": "Duerme unas 7 h 15 min cada noche y levántate a la misma hora todos los días, con un margen de media hora, incluido el fin de semana.",
+          "porque": "Ayer dormiste 9,2 h, muy por encima de tu media de la semana pasada (7,05 h). La irregularidad del sueño te suma años (+0,6): mejor constancia que atracones de descanso."
+        }
+      ],
+      "mision": "Misión opcional «Golpe Final a la Escoria»: elige un plan que llevas tiempo aplazando y que te haga moverte (subir a un mirador, recorrer un parque nuevo, ir andando a un recado lejano) y complétalo este fin de semana con al menos 45 minutos de caminata.",
+      "generatedAt": "2026-12-21T20:30:33.775Z",
+      "model": "claude-opus-5-5"
     }
   }
 }

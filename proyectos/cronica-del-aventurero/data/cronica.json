@@ -352,6 +352,14 @@
       "status": "derrotado",
       "createdAt": 1797783854640,
       "model": "claude-opus-5-5"
+    },
+    "2026-12-21": {
+      "titulo": "Brasas bajo las aguas de la Forja",
+      "texto": "Bajo las aguas negras de la Forja Sumergida, donde los yunques yacen apagados desde hace siglos, Andrés avanzó por el primer piso con Tizón posado sobre su hombro. Allí lo aguardaba la Escoria Andante, una mole de metal fundido y frío hecha con lo que queda de los planes sin hacer: promesas oxidadas, caminos jamás emprendidos, propósitos que se enfriaron antes de tomar forma.\n\nEl lunes, el Explorador despertó tras un largo descanso del guerrero, más de nueve horas de sueño profundo que le devolvieron la fuerza a los brazos. Descansado, con el pulso sereno, cargó contra la criatura con una Embestida que resonó entre las bóvedas anegadas. Tizón escupió su fuego de forja y, por un instante, la escoria volvió a brillar al rojo vivo, como recordando el calor que nunca tuvo.\n\nSin embargo, la marcha de aquella jornada fue breve: apenas unos cientos de pasos sobre el lodo de la Forja, lejos de las muchas leguas que el camino exige, y sin que el acero llegara a cruzar en combate prolongado. La Escoria Andante encajó el golpe, pero no cedió. Su fuerza nace precisamente de lo que se aplaza, y cada hora de quietud le permite recomponer sus placas agrietadas.\n\nDesde entonces, las crónicas guardan silencio. La criatura sigue en pie, pesada y paciente, con buena parte de su vigor intacto, mientras Tizón vigila las aguas con las escamas encendidas. La semana aún no ha terminado, y en la penumbra sumergida el Explorador aprieta la empuñadura: el próximo paso decidirá si la escoria vuelve a fundirse o si los planes sin hacer siguen pesando sobre su senda.",
+      "resumen": "Andrés, Explorador de nivel 9, golpeó el lunes a la Escoria Andante con una Embestida Descansado y el fuego de Tizón tras un largo sueño, pero apenas caminó ni combatió, y la criatura resiste con 462 PV en el piso 1 de 4 de la Forja Sumergida.",
+      "status": "combate",
+      "createdAt": 1797885049052,
+      "model": "claude-opus-5-5"
     }
   }
 }
