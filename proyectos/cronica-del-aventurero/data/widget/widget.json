@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2026-12-21T20:29:48.214Z",
+  "syncedAt": "2026-12-22T18:21:06.705Z",
   "weekStart": "2026-12-21",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 1916,
+  "toNext": 1863,
   "streak": 0,
   "pet": {
     "state": "pet",
@@ -13,7 +13,7 @@
     "stage": "Joven",
     "level": 8,
     "mood": "Tranquila",
-    "bond": 787,
+    "bond": 797,
     "floor": 250,
     "next": 800,
     "gift": "+12 % de daño por actividad",
@@ -23,9 +23,9 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "668",
-      "pct": 0.018,
-      "tick": 0.143,
+      "value": "5973",
+      "pct": 0.157,
+      "tick": 0.286,
       "status": "Atrasada",
       "kind": "bad"
     },
@@ -34,58 +34,58 @@
       "label": "Actividad",
       "value": "0 min",
       "pct": 0,
-      "tick": 0.143,
+      "tick": 0.286,
       "status": "Atrasada",
       "kind": "bad"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "9,2 h",
-      "pct": 1,
+      "value": "7,0 h",
+      "pct": 0.959,
       "tick": null,
-      "status": "Cumplida",
-      "kind": "ok"
+      "status": "Casi",
+      "kind": "warn"
     },
     {
       "key": "heart",
       "label": "Corazón",
-      "value": "72 lpm",
-      "pct": 1,
+      "value": "73 lpm",
+      "pct": 0.4,
       "tick": null,
-      "status": "Estable",
-      "kind": "ok"
+      "status": "Sube un poco",
+      "kind": "warn"
     }
   ],
   "xp": {
-    "value": 3484,
+    "value": 3537,
     "next": 5400
   },
-  "hp": 374,
-  "mp": 999,
+  "hp": 502,
+  "mp": 868,
   "wins": 12,
   "week": {
-    "steps": 668,
+    "steps": 5973,
     "stepsGoal": 38000,
     "activeMin": 0,
     "activeGoal": 150,
-    "sleepH": 9.2,
+    "sleepH": 7,
     "sleepGoal": 7.25,
-    "days": 1,
+    "days": 2,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-21",
-    "steps": 668,
-    "sleepMin": 551,
+    "date": "2026-12-22",
+    "steps": 2708,
+    "sleepMin": 283,
     "activeMin": 0,
-    "restingHr": 72
+    "restingHr": 74
   },
   "boss": {
     "name": "Escoria Andante",
     "title": "Piso 1 de 4",
     "act": "Forja Sumergida",
-    "hp": 462,
+    "hp": 263,
     "maxHp": 700,
     "status": "combate"
   },
@@ -99,13 +99,13 @@
     "phys": 35.2
   },
   "sage": {
-    "greeting": "Aventurero, la Escoria Andante aún conserva 462 de 700 PV y este primer día apenas la rozaste: dormiste como un oso en invierno, pero tus botas casi no tocaron el camino. Quedan seis jornadas para darle batalla.",
+    "greeting": "Saludos, aventurero. La Escoria Andante aún conserva 263 PV y estos dos primeros días apenas la has rozado, pero quedan cinco jornadas por delante y el botín sigue a tu alcance.",
     "tip": {
-      "title": "Forja tu corazón caminando",
-      "action": "Haz 5 sesiones de 30 minutos de caminata a paso vivo (que te cueste algo hablar) en los próximos 6 días, por ejemplo de martes a sábado. Así cumples los 150 minutos activos de la semana."
+      "title": "Fortalece tu corazón",
+      "action": "Haz 30 minutos de actividad moderada cada día durante los 5 días que quedan: caminata rápida, bici o baile, a un ritmo que te permita hablar pero no cantar. Así completas los 150 min de la semana."
     },
-    "mission": "Misión opcional «Golpe Final a la Escoria»: elige un plan que llevas tiempo aplazando y que te haga moverte (subir a un mirador, recorrer un parque nuevo, ir andando a un recado lejano) y complétalo este fin de semana con al menos 45 minutos de caminata."
+    "mission": "Misión de las Luces: en uno de estos días festivos, sal a dar un paseo de 45 minutos con alguien de tu clan para ver la iluminación navideña, sin mirar el móvil. Vale por pasos, por minutos activos y por moral."
   },
-  "chapter": "Brasas bajo las aguas de la Forja",
-  "generatedAt": "2026-12-21T20:30:52.432Z"
+  "chapter": "La Escoria que Arrastra los Planes Rotos",
+  "generatedAt": "2026-12-22T18:22:04.298Z"
 }
