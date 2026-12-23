@@ -231,26 +231,26 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-21": {
-      "saludo": "Saludos, aventurero. La Escoria Andante aún conserva 263 PV y estos dos primeros días apenas la has rozado, pero quedan cinco jornadas por delante y el botín sigue a tu alcance.",
+      "saludo": "Aventurero, el Autómata de Bronce apenas siente tus golpes: le quedan 910 de 950 PV. Él repite sin cansarse, y tu mejor arma es la misma: constancia, no proezas sueltas.",
       "consejos": [
         {
-          "titulo": "Fortalece tu corazón",
-          "accion": "Haz 30 minutos de actividad moderada cada día durante los 5 días que quedan: caminata rápida, bici o baile, a un ritmo que te permita hablar pero no cantar. Así completas los 150 min de la semana.",
-          "porque": "Tu pulso en reposo es el factor que más años suma a tu edad fisiológica, y esta semana ha subido un poco respecto a la anterior mientras llevas 0 minutos activos. Si sigue subiendo varios días sin motivo aparente (estrés, poco sueño, enfermedad), consulta a un profesional."
+          "titulo": "Templa tu corazón caminando",
+          "accion": "Camina a paso ligero, que te cueste hablar un poco, 30 minutos durante 5 días. Así completas los 150 minutos activos de la semana. Si te viene mejor, pártelo en dos tramos de 15 minutos.",
+          "porque": "Tu FC en reposo es el factor que más años te suma (+3,5) y subió de 71,6 a 72,7 lpm respecto a la semana pasada. Esta semana solo llevas 24 minutos activos. Si en las próximas semanas sigue subiendo sin motivo claro, consulta a un profesional."
         },
         {
-          "titulo": "Recupera la senda caminada",
-          "accion": "Camina unos 6.400 pasos diarios hasta el domingo. Por ejemplo, haz dos paseos de 15 minutos después de comer y cenar, que además pueden contar como minutos activos si los haces a buen ritmo.",
-          "porque": "En dos días llevas 5.973 pasos, unos 3.000 diarios, frente a los casi 5.000 de la semana pasada. Te faltan unos 32.000 para la meta de 38.000."
+          "titulo": "Ningún día bajo 3.000",
+          "accion": "Apunta a unos 5.500 pasos diarios para llegar a 38.000 en la semana. Pon un suelo: nunca menos de 3.000. En los días tranquilos, añade dos paseos de 10 minutos, por ejemplo tras comer y tras cenar.",
+          "porque": "El 23 diste solo 618 pasos y el 21 apenas 3.265. Son los días flojos los que te alejan de la meta, no la falta de días buenos (el 22 hiciste 6.602)."
         },
         {
-          "titulo": "Domestica tu descanso",
-          "accion": "Elige una hora fija para levantarte todos los días, fin de semana incluido, y acuéstate unas 7 h y media antes. Si una noche duermes poco, no intentes compensarlo durmiendo de más al día siguiente.",
-          "porque": "Pasaste de 9,2 h a 4,7 h de una noche a otra. Esa irregularidad también te suma años, y tu media de 6,95 h queda por debajo de la meta de 7,25 h."
+          "titulo": "Sueño a hora fija",
+          "accion": "Elige una hora fija de despertar y respétala con un margen de 30 minutos todos los días. Acuéstate unas 7 h 30 min antes para dormir de media 7 h 15 min.",
+          "porque": "Tu media de sueño (7,04 h) está cerca de la meta, pero oscila mucho: dormiste 9,2 h el 21 y 4,7 h el 22, con una desviación de 1,83 h. La irregularidad del sueño te suma años."
         }
       ],
-      "mision": "Misión de las Luces: en uno de estos días festivos, sal a dar un paseo de 45 minutos con alguien de tu clan para ver la iluminación navideña, sin mirar el móvil. Vale por pasos, por minutos activos y por moral.",
-      "generatedAt": "2026-12-22T18:21:47.956Z",
+      "mision": "Rompe el bucle del Autómata: un día de la semana sustituye el ascensor por escaleras en todos tus trayectos y haz una caminata de 45 minutos por una ruta que nunca hayas recorrido.",
+      "generatedAt": "2026-12-23T18:17:19.718Z",
       "model": "claude-opus-5-5"
     }
   }

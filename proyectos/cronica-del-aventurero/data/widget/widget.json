@@ -1,40 +1,40 @@
 {
-  "syncedAt": "2026-12-22T18:21:06.705Z",
+  "syncedAt": "2026-12-23T18:16:27.123Z",
   "weekStart": "2026-12-21",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 1863,
-  "streak": 0,
+  "toNext": 1745,
+  "streak": 1,
   "pet": {
     "state": "pet",
-    "name": "Tizón",
+    "name": "Fragua",
     "line": "Dragón de forja",
-    "stage": "Joven",
-    "level": 8,
-    "mood": "Tranquila",
-    "bond": 797,
-    "floor": 250,
-    "next": 800,
-    "gift": "+12 % de daño por actividad",
+    "stage": "Adulta",
+    "level": 9,
+    "mood": "Contenta",
+    "bond": 833,
+    "floor": 800,
+    "next": 1800,
+    "gift": "+13,5 % de daño por actividad",
     "giftOn": false
   },
   "missions": [
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "5973",
-      "pct": 0.157,
-      "tick": 0.286,
+      "value": "10.485",
+      "pct": 0.276,
+      "tick": 0.429,
       "status": "Atrasada",
       "kind": "bad"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "0 min",
-      "pct": 0,
-      "tick": 0.286,
+      "value": "24 min",
+      "pct": 0.16,
+      "tick": 0.429,
       "status": "Atrasada",
       "kind": "bad"
     },
@@ -42,7 +42,7 @@
       "key": "sleep",
       "label": "Sueño",
       "value": "7,0 h",
-      "pct": 0.959,
+      "pct": 0.972,
       "tick": null,
       "status": "Casi",
       "kind": "warn"
@@ -58,54 +58,54 @@
     }
   ],
   "xp": {
-    "value": 3537,
+    "value": 3655,
     "next": 5400
   },
-  "hp": 502,
-  "mp": 868,
+  "hp": 662,
+  "mp": 880,
   "wins": 12,
   "week": {
-    "steps": 5973,
+    "steps": 10485,
     "stepsGoal": 38000,
-    "activeMin": 0,
+    "activeMin": 24,
     "activeGoal": 150,
     "sleepH": 7,
     "sleepGoal": 7.25,
-    "days": 2,
+    "days": 3,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-22",
-    "steps": 2708,
-    "sleepMin": 283,
+    "date": "2026-12-23",
+    "steps": 618,
+    "sleepMin": 434,
     "activeMin": 0,
-    "restingHr": 74
+    "restingHr": 72
   },
   "boss": {
-    "name": "Escoria Andante",
-    "title": "Piso 1 de 4",
+    "name": "Autómata de Bronce",
+    "title": "Piso 2 de 4",
     "act": "Forja Sumergida",
-    "hp": 263,
-    "maxHp": 700,
+    "hp": 910,
+    "maxHp": 950,
     "status": "combate"
   },
   "dungeon": {
     "name": "Forja Sumergida",
-    "floor": 1,
+    "floor": 2,
     "floors": 4
   },
   "age": {
     "real": 31,
-    "phys": 35.2
+    "phys": 35.4
   },
   "sage": {
-    "greeting": "Saludos, aventurero. La Escoria Andante aún conserva 263 PV y estos dos primeros días apenas la has rozado, pero quedan cinco jornadas por delante y el botín sigue a tu alcance.",
+    "greeting": "Aventurero, el Autómata de Bronce apenas siente tus golpes: le quedan 910 de 950 PV. Él repite sin cansarse, y tu mejor arma es la misma: constancia, no proezas sueltas.",
     "tip": {
-      "title": "Fortalece tu corazón",
-      "action": "Haz 30 minutos de actividad moderada cada día durante los 5 días que quedan: caminata rápida, bici o baile, a un ritmo que te permita hablar pero no cantar. Así completas los 150 min de la semana."
+      "title": "Templa tu corazón caminando",
+      "action": "Camina a paso ligero, que te cueste hablar un poco, 30 minutos durante 5 días. Así completas los 150 minutos activos de la semana. Si te viene mejor, pártelo en dos tramos de 15 minutos."
     },
-    "mission": "Misión de las Luces: en uno de estos días festivos, sal a dar un paseo de 45 minutos con alguien de tu clan para ver la iluminación navideña, sin mirar el móvil. Vale por pasos, por minutos activos y por moral."
+    "mission": "Rompe el bucle del Autómata: un día de la semana sustituye el ascensor por escaleras en todos tus trayectos y haz una caminata de 45 minutos por una ruta que nunca hayas recorrido."
   },
-  "chapter": "La Escoria que Arrastra los Planes Rotos",
-  "generatedAt": "2026-12-22T18:22:04.298Z"
+  "chapter": "El Despertar de Fragua en la Forja Sumergida",
+  "generatedAt": "2026-12-23T18:17:41.648Z"
 }
