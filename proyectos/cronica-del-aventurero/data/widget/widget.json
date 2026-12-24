@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-23T18:16:27.123Z",
+  "syncedAt": "2026-12-24T17:58:50.415Z",
   "weekStart": "2026-12-21",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 1745,
-  "streak": 1,
+  "toNext": 1622,
+  "streak": 0,
   "pet": {
     "state": "pet",
     "name": "Fragua",
@@ -13,7 +13,7 @@
     "stage": "Adulta",
     "level": 9,
     "mood": "Contenta",
-    "bond": 833,
+    "bond": 840,
     "floor": 800,
     "next": 1800,
     "gift": "+13,5 % de daño por actividad",
@@ -23,29 +23,29 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "10.485",
-      "pct": 0.276,
-      "tick": 0.429,
+      "value": "15.285",
+      "pct": 0.402,
+      "tick": 0.571,
       "status": "Atrasada",
       "kind": "bad"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "24 min",
-      "pct": 0.16,
-      "tick": 0.429,
+      "value": "49 min",
+      "pct": 0.327,
+      "tick": 0.571,
       "status": "Atrasada",
       "kind": "bad"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "7,0 h",
-      "pct": 0.972,
+      "value": "7,3 h",
+      "pct": 1,
       "tick": null,
-      "status": "Casi",
-      "kind": "warn"
+      "status": "Cumplida",
+      "kind": "ok"
     },
     {
       "key": "heart",
@@ -58,26 +58,26 @@
     }
   ],
   "xp": {
-    "value": 3655,
+    "value": 3778,
     "next": 5400
   },
-  "hp": 662,
-  "mp": 880,
+  "hp": 758,
+  "mp": 906,
   "wins": 12,
   "week": {
-    "steps": 10485,
+    "steps": 15285,
     "stepsGoal": 38000,
-    "activeMin": 24,
+    "activeMin": 49,
     "activeGoal": 150,
-    "sleepH": 7,
+    "sleepH": 7.3,
     "sleepGoal": 7.25,
-    "days": 3,
+    "days": 4,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-23",
-    "steps": 618,
-    "sleepMin": 434,
+    "date": "2026-12-24",
+    "steps": 1186,
+    "sleepMin": 474,
     "activeMin": 0,
     "restingHr": 72
   },
@@ -85,7 +85,7 @@
     "name": "Autómata de Bronce",
     "title": "Piso 2 de 4",
     "act": "Forja Sumergida",
-    "hp": 910,
+    "hp": 617,
     "maxHp": 950,
     "status": "combate"
   },
@@ -96,16 +96,16 @@
   },
   "age": {
     "real": 31,
-    "phys": 35.4
+    "phys": 35.8
   },
   "sage": {
-    "greeting": "Aventurero, el Autómata de Bronce apenas siente tus golpes: le quedan 910 de 950 PV. Él repite sin cansarse, y tu mejor arma es la misma: constancia, no proezas sueltas.",
+    "greeting": "Aventurero, el Autómata de Bronce aún conserva 617 de 950 PV: repite sin pensar y no se cansa, y solo caerá ante tu constancia, no ante un esfuerzo aislado. Esta semana tus pasos y tus noches han ido a rachas; toca forjar un ritmo propio.",
     "tip": {
-      "title": "Templa tu corazón caminando",
-      "action": "Camina a paso ligero, que te cueste hablar un poco, 30 minutos durante 5 días. Así completas los 150 minutos activos de la semana. Si te viene mejor, pártelo en dos tramos de 15 minutos."
+      "title": "Cardio suave para tu corazón",
+      "action": "Haz 5 sesiones de 30 minutos de caminata rápida o bici suave, a un ritmo que te permita hablar pero no cantar. Así sumas tus 150 minutos activos de la semana."
     },
-    "mission": "Rompe el bucle del Autómata: un día de la semana sustituye el ascensor por escaleras en todos tus trayectos y haz una caminata de 45 minutos por una ruta que nunca hayas recorrido."
+    "mission": "Misión «Engranaje Incansable»: copia al Autómata de Bronce y encadena 5 días seguidos cumpliendo tu caminata de 30 minutos y tu hora fija de despertar. Cada día cumplido es un golpe certero contra sus PV."
   },
-  "chapter": "El Despertar de Fragua en la Forja Sumergida",
-  "generatedAt": "2026-12-23T18:17:41.648Z"
+  "chapter": "El Martillo que No Duerme",
+  "generatedAt": "2026-12-24T17:59:42.334Z"
 }

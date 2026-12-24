@@ -231,26 +231,26 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-21": {
-      "saludo": "Aventurero, el Autómata de Bronce apenas siente tus golpes: le quedan 910 de 950 PV. Él repite sin cansarse, y tu mejor arma es la misma: constancia, no proezas sueltas.",
+      "saludo": "Aventurero, el Autómata de Bronce aún conserva 617 de 950 PV: repite sin pensar y no se cansa, y solo caerá ante tu constancia, no ante un esfuerzo aislado. Esta semana tus pasos y tus noches han ido a rachas; toca forjar un ritmo propio.",
       "consejos": [
         {
-          "titulo": "Templa tu corazón caminando",
-          "accion": "Camina a paso ligero, que te cueste hablar un poco, 30 minutos durante 5 días. Así completas los 150 minutos activos de la semana. Si te viene mejor, pártelo en dos tramos de 15 minutos.",
-          "porque": "Tu FC en reposo es el factor que más años te suma (+3,5) y subió de 71,6 a 72,7 lpm respecto a la semana pasada. Esta semana solo llevas 24 minutos activos. Si en las próximas semanas sigue subiendo sin motivo claro, consulta a un profesional."
+          "titulo": "Cardio suave para tu corazón",
+          "accion": "Haz 5 sesiones de 30 minutos de caminata rápida o bici suave, a un ritmo que te permita hablar pero no cantar. Así sumas tus 150 minutos activos de la semana.",
+          "porque": "Tu frecuencia cardíaca en reposo es el factor que más años suma a tu edad fisiológica (+3,6) y ha subido de 71,6 a 72,5 lpm de media. Además, dos de los cuatro días registrados tuviste 0 minutos activos. Si sigue subiendo durante varias semanas, coméntalo con un profesional sanitario."
         },
         {
-          "titulo": "Ningún día bajo 3.000",
-          "accion": "Apunta a unos 5.500 pasos diarios para llegar a 38.000 en la semana. Pon un suelo: nunca menos de 3.000. En los días tranquilos, añade dos paseos de 10 minutos, por ejemplo tras comer y tras cenar.",
-          "porque": "El 23 diste solo 618 pasos y el 21 apenas 3.265. Son los días flojos los que te alejan de la meta, no la falta de días buenos (el 22 hiciste 6.602)."
+          "titulo": "Dos paseos fijos diarios",
+          "accion": "Apunta a unos 5.500 pasos al día (38.000 en la semana). Para lograrlo, da un paseo de 15 minutos después de comer y otro después de cenar, sobre todo en los días más caseros.",
+          "porque": "En 4 días sumaste 15.285 pasos (unos 3.800 al día), con días muy bajos de 1.186 y 3.265. Tus pasos diarios también restan juventud (+1,5)."
         },
         {
-          "titulo": "Sueño a hora fija",
-          "accion": "Elige una hora fija de despertar y respétala con un margen de 30 minutos todos los días. Acuéstate unas 7 h 30 min antes para dormir de media 7 h 15 min.",
-          "porque": "Tu media de sueño (7,04 h) está cerca de la meta, pero oscila mucho: dormiste 9,2 h el 21 y 4,7 h el 22, con una desviación de 1,83 h. La irregularidad del sueño te suma años."
+          "titulo": "Misma hora de despertar",
+          "accion": "Levántate cada día a la misma hora (con un margen de 30 minutos) y acuéstate unas 7,5 horas antes para lograr una media de 7,25 h. Deja el móvil 30 minutos antes de dormir.",
+          "porque": "Tu sueño osciló entre 4,7 y 9,2 h (desviación de 1,63 h). La media está bien, pero la irregularidad suma +0,6 años."
         }
       ],
-      "mision": "Rompe el bucle del Autómata: un día de la semana sustituye el ascensor por escaleras en todos tus trayectos y haz una caminata de 45 minutos por una ruta que nunca hayas recorrido.",
-      "generatedAt": "2026-12-23T18:17:19.718Z",
+      "mision": "Misión «Engranaje Incansable»: copia al Autómata de Bronce y encadena 5 días seguidos cumpliendo tu caminata de 30 minutos y tu hora fija de despertar. Cada día cumplido es un golpe certero contra sus PV.",
+      "generatedAt": "2026-12-24T17:59:25.127Z",
       "model": "claude-opus-5-5"
     }
   }
