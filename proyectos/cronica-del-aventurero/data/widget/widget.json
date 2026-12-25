@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-24T17:58:50.415Z",
+  "syncedAt": "2026-12-25T17:59:32.400Z",
   "weekStart": "2026-12-21",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 1622,
-  "streak": 0,
+  "toNext": 1534,
+  "streak": 1,
   "pet": {
     "state": "pet",
     "name": "Fragua",
@@ -13,7 +13,7 @@
     "stage": "Adulta",
     "level": 9,
     "mood": "Contenta",
-    "bond": 840,
+    "bond": 841,
     "floor": 800,
     "next": 1800,
     "gift": "+13,5 % de daño por actividad",
@@ -23,18 +23,18 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "15.285",
-      "pct": 0.402,
-      "tick": 0.571,
-      "status": "Atrasada",
-      "kind": "bad"
+      "value": "24.013",
+      "pct": 0.632,
+      "tick": 0.714,
+      "status": "Un poco atrás",
+      "kind": "warn"
     },
     {
       "key": "active",
       "label": "Actividad",
       "value": "49 min",
       "pct": 0.327,
-      "tick": 0.571,
+      "tick": 0.714,
       "status": "Atrasada",
       "kind": "bad"
     },
@@ -58,34 +58,34 @@
     }
   ],
   "xp": {
-    "value": 3778,
+    "value": 3866,
     "next": 5400
   },
-  "hp": 758,
+  "hp": 780,
   "mp": 906,
   "wins": 12,
   "week": {
-    "steps": 15285,
+    "steps": 24013,
     "stepsGoal": 38000,
     "activeMin": 49,
     "activeGoal": 150,
     "sleepH": 7.3,
     "sleepGoal": 7.25,
-    "days": 4,
+    "days": 5,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-24",
-    "steps": 1186,
-    "sleepMin": 474,
+    "date": "2026-12-25",
+    "steps": 1174,
+    "sleepMin": null,
     "activeMin": 0,
-    "restingHr": 72
+    "restingHr": null
   },
   "boss": {
     "name": "Autómata de Bronce",
     "title": "Piso 2 de 4",
     "act": "Forja Sumergida",
-    "hp": 617,
+    "hp": 172,
     "maxHp": 950,
     "status": "combate"
   },
@@ -96,16 +96,16 @@
   },
   "age": {
     "real": 31,
-    "phys": 35.8
+    "phys": 36
   },
   "sage": {
-    "greeting": "Aventurero, el Autómata de Bronce aún conserva 617 de 950 PV: repite sin pensar y no se cansa, y solo caerá ante tu constancia, no ante un esfuerzo aislado. Esta semana tus pasos y tus noches han ido a rachas; toca forjar un ritmo propio.",
+    "greeting": "Saludos, aventurero. Las fiestas te han frenado el paso y el Autómata de Bronce aguanta con 172 PV, pero un autómata solo cae ante quien repite con constancia: esta semana, sé tú el incansable.",
     "tip": {
-      "title": "Cardio suave para tu corazón",
-      "action": "Haz 5 sesiones de 30 minutos de caminata rápida o bici suave, a un ritmo que te permita hablar pero no cantar. Así sumas tus 150 minutos activos de la semana."
+      "title": "Cardio suave, corazón tranquilo",
+      "action": "Haz 5 sesiones de 30 minutos de caminata rápida o bici suave (ritmo en el que puedas hablar, pero no cantar). Así cubres los 150 min activos de tu meta."
     },
-    "mission": "Misión «Engranaje Incansable»: copia al Autómata de Bronce y encadena 5 días seguidos cumpliendo tu caminata de 30 minutos y tu hora fija de despertar. Cada día cumplido es un golpe certero contra sus PV."
+    "mission": "Golpe final al Autómata: encadena 4 días seguidos con al menos 6.000 pasos y 20 minutos de actividad, y cierra cada uno de esos días con 5 minutos de respiración lenta antes de dormir."
   },
-  "chapter": "El Martillo que No Duerme",
-  "generatedAt": "2026-12-24T17:59:42.334Z"
+  "chapter": "El Bronce que no Duerme",
+  "generatedAt": "2026-12-25T18:00:25.795Z"
 }
