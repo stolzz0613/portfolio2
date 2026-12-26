@@ -231,26 +231,26 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-21": {
-      "saludo": "Saludos, aventurero. Las fiestas te han frenado el paso y el Autómata de Bronce aguanta con 172 PV, pero un autómata solo cae ante quien repite con constancia: esta semana, sé tú el incansable.",
+      "saludo": "Aventurero, la Salamandra de Yunque aún conserva 965 de 1150 PV: se alimenta del calor que tu cuerpo no genera. Esta semana caminaste menos y tu sueño fue irregular, pero cada paso aviva tu propia forja.",
       "consejos": [
         {
-          "titulo": "Cardio suave, corazón tranquilo",
-          "accion": "Haz 5 sesiones de 30 minutos de caminata rápida o bici suave (ritmo en el que puedas hablar, pero no cantar). Así cubres los 150 min activos de tu meta.",
-          "porque": "Tu FC en reposo es el factor que más suma a tu edad fisiológica (+3,6 años) y subió de 71,6 a 72,5 de media respecto a la semana anterior. Además, esta semana solo llevas 49 min activos. Si sigue subiendo durante varias semanas o notas palpitaciones o cansancio raro, consúltalo con un profesional."
+          "titulo": "Forja tu corazón",
+          "accion": "Reúne 150 minutos activos repartidos en 5 sesiones de 30 minutos de intensidad moderada, como caminar rápido, bici o trote suave, en días alternos o seguidos.",
+          "porque": "Tu FC en reposo, entre 71 y 74 lpm, es el factor que más años suma a tu edad fisiológica (+3,7). Además, esta semana solo sumaste 84 minutos activos, y la actividad constante es la mejor aliada de un corazón más sereno."
         },
         {
-          "titulo": "Suelo diario de pasos",
-          "accion": "Apunta a unos 5.500 pasos cada día y no bajes nunca de 4.000. Para lograrlo, añade dos paseos de 15 minutos, uno después de comer y otro después de cenar.",
-          "porque": "Tus días van de 8.740 a solo 1.174 y 3.265 pasos. Subir los días flojos es la vía más fácil para llegar a los 38.000 de esta semana."
+          "titulo": "Ningún día bajo cero",
+          "accion": "Camina al menos 5.500 pasos cada día para alcanzar los 38.000 semanales. Si a media tarde vas por debajo de 3.000, da un paseo de 20 minutos después de comer o de cenar.",
+          "porque": "Tuviste días muy bajos (1.492 y 3.265 pasos) que hundieron el total a 30.286. Con un mínimo diario estable te bastaría para llegar a la meta sin días heroicos."
         },
         {
-          "titulo": "Misma hora de despertar",
-          "accion": "Fija una hora de despertar y respétala todos los días, con un margen de 30 minutos. Acuéstate 7 h 30 min antes para dormir de media 7 h 15 min.",
-          "porque": "Tu sueño osciló entre 4,7 y 9,2 h (desviación de 1,63 h). La irregularidad suma años a tu edad fisiológica, aunque la media ya esté cerca de la meta."
+          "titulo": "Ancla tu descanso",
+          "accion": "Fija una hora de acostarte y de levantarte y mantenla con un margen de 30 minutos todos los días, buscando unas 7 h 15 min de sueño. Registra el sueño cada noche.",
+          "porque": "Tu sueño osciló entre 4,7 y 10,2 horas (desviación de 1,87 h) y hubo una noche sin dato. La irregularidad suma +0,8 años, aunque tu media sea buena."
         }
       ],
-      "mision": "Golpe final al Autómata: encadena 4 días seguidos con al menos 6.000 pasos y 20 minutos de actividad, y cierra cada uno de esos días con 5 minutos de respiración lenta antes de dormir.",
-      "generatedAt": "2026-12-25T18:00:09.470Z",
+      "mision": "Misión del Yunque: elige un día y logra 8.000 pasos y 30 minutos activos en él, para infligir un golpe crítico a la Salamandra. Y si notas que tu FC en reposo sigue subiendo de forma sostenida, consulta a un profesional de la salud.",
+      "generatedAt": "2026-12-26T17:01:38.800Z",
       "model": "claude-opus-5-5"
     }
   }

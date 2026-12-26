@@ -1,19 +1,19 @@
 {
-  "syncedAt": "2026-12-25T17:59:32.400Z",
+  "syncedAt": "2026-12-26T17:01:03.312Z",
   "weekStart": "2026-12-21",
   "name": "Andrés",
   "job": "Explorador",
   "level": 9,
-  "toNext": 1534,
-  "streak": 1,
+  "toNext": 1377,
+  "streak": 2,
   "pet": {
     "state": "pet",
     "name": "Fragua",
     "line": "Dragón de forja",
     "stage": "Adulta",
     "level": 9,
-    "mood": "Contenta",
-    "bond": 841,
+    "mood": "Radiante",
+    "bond": 859,
     "floor": 800,
     "next": 1800,
     "gift": "+13,5 % de daño por actividad",
@@ -23,25 +23,25 @@
     {
       "key": "steps",
       "label": "Pasos",
-      "value": "24.013",
-      "pct": 0.632,
-      "tick": 0.714,
+      "value": "30.286",
+      "pct": 0.797,
+      "tick": 0.857,
       "status": "Un poco atrás",
       "kind": "warn"
     },
     {
       "key": "active",
       "label": "Actividad",
-      "value": "49 min",
-      "pct": 0.327,
-      "tick": 0.714,
+      "value": "84 min",
+      "pct": 0.56,
+      "tick": 0.857,
       "status": "Atrasada",
       "kind": "bad"
     },
     {
       "key": "sleep",
       "label": "Sueño",
-      "value": "7,3 h",
+      "value": "7,8 h",
       "pct": 1,
       "tick": null,
       "status": "Cumplida",
@@ -50,7 +50,7 @@
     {
       "key": "heart",
       "label": "Corazón",
-      "value": "73 lpm",
+      "value": "72 lpm",
       "pct": 0.4,
       "tick": null,
       "status": "Sube un poco",
@@ -58,54 +58,54 @@
     }
   ],
   "xp": {
-    "value": 3866,
+    "value": 4023,
     "next": 5400
   },
-  "hp": 780,
-  "mp": 906,
+  "hp": 860,
+  "mp": 979,
   "wins": 12,
   "week": {
-    "steps": 24013,
+    "steps": 30286,
     "stepsGoal": 38000,
-    "activeMin": 49,
+    "activeMin": 84,
     "activeGoal": 150,
-    "sleepH": 7.3,
+    "sleepH": 7.8,
     "sleepGoal": 7.25,
-    "days": 5,
+    "days": 6,
     "recovery": false
   },
   "lastDay": {
-    "date": "2026-12-25",
-    "steps": 1174,
-    "sleepMin": null,
+    "date": "2026-12-26",
+    "steps": 1492,
+    "sleepMin": 611,
     "activeMin": 0,
-    "restingHr": null
+    "restingHr": 71
   },
   "boss": {
-    "name": "Autómata de Bronce",
-    "title": "Piso 2 de 4",
+    "name": "Salamandra de Yunque",
+    "title": "Piso 3 de 4",
     "act": "Forja Sumergida",
-    "hp": 172,
-    "maxHp": 950,
+    "hp": 965,
+    "maxHp": 1150,
     "status": "combate"
   },
   "dungeon": {
     "name": "Forja Sumergida",
-    "floor": 2,
+    "floor": 3,
     "floors": 4
   },
   "age": {
     "real": 31,
-    "phys": 36
+    "phys": 35.9
   },
   "sage": {
-    "greeting": "Saludos, aventurero. Las fiestas te han frenado el paso y el Autómata de Bronce aguanta con 172 PV, pero un autómata solo cae ante quien repite con constancia: esta semana, sé tú el incansable.",
+    "greeting": "Aventurero, la Salamandra de Yunque aún conserva 965 de 1150 PV: se alimenta del calor que tu cuerpo no genera. Esta semana caminaste menos y tu sueño fue irregular, pero cada paso aviva tu propia forja.",
     "tip": {
-      "title": "Cardio suave, corazón tranquilo",
-      "action": "Haz 5 sesiones de 30 minutos de caminata rápida o bici suave (ritmo en el que puedas hablar, pero no cantar). Así cubres los 150 min activos de tu meta."
+      "title": "Forja tu corazón",
+      "action": "Reúne 150 minutos activos repartidos en 5 sesiones de 30 minutos de intensidad moderada, como caminar rápido, bici o trote suave, en días alternos o seguidos."
     },
-    "mission": "Golpe final al Autómata: encadena 4 días seguidos con al menos 6.000 pasos y 20 minutos de actividad, y cierra cada uno de esos días con 5 minutos de respiración lenta antes de dormir."
+    "mission": "Misión del Yunque: elige un día y logra 8.000 pasos y 30 minutos activos en él, para infligir un golpe crítico a la Salamandra. Y si notas que tu FC en reposo sigue subiendo de forma sostenida, consulta a un profesional de la salud."
   },
-  "chapter": "El Bronce que no Duerme",
-  "generatedAt": "2026-12-25T18:00:25.795Z"
+  "chapter": "El Yunque Bajo las Aguas",
+  "generatedAt": "2026-12-26T17:01:53.737Z"
 }
